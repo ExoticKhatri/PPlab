@@ -5,10 +5,65 @@ import type { IdeaDetail } from "./details";
 
 export const DEV_MILESTONE: IdeaDetail = {
   status: "Deep dive in progress",
-  updated: "2026-11-05",
+  updated: "2026-12-07",
   summary:
     "A small developer runs each project as a chain of milestones: plinth, each slab, brickwork, possession. Each one should trigger three things at once: a demand letter to every buyer on a construction-linked plan, a withdrawal from the 70% RERA account backed by architect, engineer and CA certificates, and the quarterly progress report to RERA. Today these are done separately, in Excel and by a CA, and the regulator is punishing misses: MahaRERA flagged 8,212 projects for skipped quarterly reports in 2026 and suspended 4,812 lapsed projects in 2025. The product records each milestone once and produces the buyer demands, the certificates' inputs and the RERA filing from it.",
   sections: [
+    {
+      id: "problem",
+      title: "1. The problem we believe they will pay to fix",
+      lead: "Our hypothesis, to test on calls. The customer is the developer (owner / MD); the CA is a partner, not the buyer.",
+      facts: [
+        { kind: "assumption", text: "One construction milestone (\"slab 7 done\") has to drive four separate jobs: a demand letter to every buyer on that stage, a document pack for each buyer's home-loan bank, three certificates to withdraw construction money from the 70% RERA account, and the quarterly report to MahaRERA. Different people do them in Word, Excel, Tally and on the MahaCRITI portal, and nothing connects them. So demand letters go out late, money comes in late, and RERA deadlines are missed.", caveat: "The core claim to confirm in conversations." },
+        { kind: "confirmed", text: "Missing RERA work is costly: MahaRERA flagged 8,212 projects for the Jan–Mar 2026 quarterly report (₹50,000 penalty, possible abeyance), and a project in abeyance cannot register sales, its RERA account is frozen and marketing is barred.", source: "Outlook Money; 91acres", url: "https://www.outlookmoney.com/invest/maharera-flags-8212-projects-for-missing-qpr-deadline-gives-regulatory-warning" },
+        { kind: "confirmed", text: "Late or wrong paperwork delays buyers' home-loan money: banks release each instalment only against the developer's demand letter and the architect's stage certificate, and \"delays occur when builders lack stage completion certificates or provide incorrect ones\".", source: "Kotak home loan disbursement guide", url: "https://www.kotak.bank.in/en/stories-in-focus/loans/home-loan/home-loan-disbursement-process-guide.html" },
+        { kind: "our-data", text: "Sellers to developers lead with this exact pain: Buildesk's Meta ads say \"Still managing payment collections in Excel?… Manual payment tracking… Delayed demand letters… Customer document chaos\"; StrategicERP: \"Are your projects running on WhatsApp, Excel, and gut feeling?\"" },
+        { kind: "assumption", text: "Why they would pay: a late demand round delays crores of instalments (₹1 Cr collected a month earlier saves ~₹1 lakh of interest at 12%); one missed QPR costs ₹50,000 plus a possible sales freeze; and they already pay CAs ~₹15,000/month per project and consultants ~₹50,000 per extension for parts of this work.", caveat: "Ask what a late demand round and a missed filing actually cost them." },
+      ],
+    },
+    {
+      id: "current-flow",
+      title: "2. How they manage it today",
+      lead: "From job descriptions, practitioner guides and vendor case studies; the order and owners differ by firm size.",
+      facts: [
+        { kind: "assumption", text: "Bookings live in an Excel sheet per project: unit, buyer, price, payment plan, what has been paid. In small firms the owner or the accountant keeps it; mid-size firms have a post-sales / CRM executive.", caveat: "Confirm who owns it on calls." },
+        { kind: "confirmed", text: "When the site reports a stage done, the post-sales person makes demand letters, sends reminders, chases payments and loan paperwork, issues receipts and keeps MIS of collections and pending dues.", source: "CRM executive job listing", url: "https://app.qureos.com/jobs/crm-executive-real-estate-post-sales-possession-management-1761379507083" },
+        { kind: "confirmed", text: "In one documented case, instalments were logged in Tally by accounts while sales couldn't see who was overdue, and demand letters were written by hand in Word, often weeks late.", source: "GoClixy case study (vendor)", url: "https://saas.goclixy.com/blog/real-estate-builder-payment-schedule-management-india", caveat: "Vendor source." },
+        { kind: "confirmed", text: "For each withdrawal from the 70% account, the architect certifies % complete, the engineer the cost incurred and the CA the amount allowed; the bank then releases the money. Each relies on the others' numbers, so one can stall the money.", source: "Patron Accounting; practitioner slides", url: "https://www.patronaccounting.com/blog/rera-70-percent-escrow-rule" },
+        { kind: "confirmed", text: "Every quarter (by the 20th of Jan/Apr/Jul/Oct) the developer, usually through the CA, files the QPR on MahaCRITI: construction progress, Forms 1/2/3, flats and parking booked, money received and spent. Yearly, a second CA audits project money (Form 5, ~30 Sep).", source: "Outlook Money; CAclubindia", url: "https://www.caclubindia.com/articles/avoid-penalties-under-rera-quarterly-compliance-guide-52880.asp" },
+        { kind: "our-data", text: "Deadlines (QPR, Form 5, extension before the completion date) are tracked by the CA or not at all: 4,237 projects sit in MahaRERA's lapsed list, and a developer on Reddit asked: \"Didn't file Form 5 RERA for 3 years in a row. What can I do?\"" },
+      ],
+    },
+    {
+      id: "tools",
+      title: "3. The tools they use for this today, and what's wrong with them",
+      lead: "No tool links a milestone to both the buyer demands and the RERA filing. Prices are in the competitors table below.",
+      facts: [
+        { kind: "our-data", text: "Excel and WhatsApp are the default: competitors' ads target builders whose \"sites run on WhatsApp and Excel\" (Sitely) and \"projects running on WhatsApp, Excel, and gut feeling\" (StrategicERP). Nothing is shared, checked or reminded." },
+        { kind: "assumption", text: "Tally / Busy hold receipts and GST but don't know units, construction stages or payment plans, so they can't generate demand letters or show who is overdue by stage.", caveat: "To confirm: whether they use a Tally add-on for real estate." },
+        { kind: "our-data", text: "Buildesk (post-sales CRM, 10,000+ installs): 32 of 166 Play reviews are 3★ or lower. \"There is a lagging for every click… If you need to make a call from this CRM, you will have to 4 clicks\"; \"Poor understanding of Real Estate business… Excell sheet is better than this\"." },
+        { kind: "confirmed", text: "Sell.Do (sales + post-sales CRM): rated well, but reviewers cite limited customisation, unreliable calling and telephony, a steep learning curve, slowness and no WhatsApp integration.", source: "Capterra; G2; GetApp reviews", url: "https://www.capterra.com/p/151826/Sell-Do/reviews/" },
+        { kind: "confirmed", text: "Farvision ERP (Gamut): slow bulk uploads and reports, needs proper training, occasional server downtime; customer service rated 3.0 on Capterra (few reviews).", source: "G2; SelectHub; Capterra", url: "https://www.g2.com/products/farvision-erp/reviews" },
+        { kind: "our-data", text: "Leadrat (pre-sales CRM): \"crashed 10 times a day minimum, support is 0, no reports generated, customization not available\" (Aug 2026). Pre-sales CRMs stop at the booking." },
+        { kind: "our-data", text: "Site apps Powerplay and Onsite (1M+ installs each) track materials and labour, not buyers or RERA, and small builders complain about price: \"too expensive for small construction owners… yearly subscription has become monthly\" (👍132); Onsite: \"either pay 35k a year or we delete your data\" (👍46)." },
+        { kind: "confirmed", text: "ReraDesk files QPRs only (₹29,999 per project per year, beta): no demand letters, collections or buyer side.", source: "reradesk.pages.dev", url: "https://reradesk.pages.dev/pricing" },
+        { kind: "assumption", text: "The CA or RERA consultant does the filing but depends on the developer for progress, sales and cost figures; when those arrive late, the filing is late." },
+      ],
+    },
+    {
+      id: "stack",
+      title: "4. Everything else they use",
+      lead: "The developer's wider world: what our product must fit around, connect to or replace later.",
+      facts: [
+        { kind: "confirmed", text: "Government portals: MahaCRITI for RERA (old portal closed 10 May 2026); the GST portal; the income-tax TDS system, where buyers of ₹50 lakh+ flats file Form 26QB on every instalment and owe the developer a Form 16B; the sub-registrar for registering sale agreements; the municipal / planning authority for the commencement and occupancy certificates.", source: "IndiaLaw (MahaCRITI); Income Tax Dept (194-IA)", url: "https://incometaxindia.gov.in/Tutorials/69.TDS-from-sum-paid-to-buy-an-Immovable-Property.pdf" },
+        { kind: "confirmed", text: "Banks: the project's collection and 70% designated accounts; often a construction-finance lender; and buyers' home-loan lenders, each of which must first approve the project (an APF number, after checking title, approvals and the builder's record) before lending to its buyers.", source: "ICICI; Kotak APF", url: "https://www.icicibank.com/knowledge-hub/blog/what-are-bank-approved-projects" },
+        { kind: "our-data", text: "Sales: developers run their own Meta ads (~370 developer advertisers in our sample), hire lead-generation agencies (100+ advertising to them), recruit channel partners (brokers), and use pre-sales CRMs (~20 advertising: Leadrat, Sell.Do, Paramantra and others)." },
+        { kind: "assumption", text: "Property portals (99acres, MagicBricks, Housing.com) for listings and leads.", caveat: "Not measured in our data; ask on calls." },
+        { kind: "our-data", text: "Site: Powerplay or Onsite for materials, labour and site expenses (1M+ installs each), or registers and WhatsApp." },
+        { kind: "assumption", text: "Outside professionals on every project: architect, structural / site engineer, the project CA, a separate auditor for Form 5, a lawyer for title and agreements, and often a RERA consultant." },
+        { kind: "assumption", text: "What this means for the product: import bookings from Excel and receipts from Tally, send on WhatsApp and email, produce bank-ready packs for each lender, and prepare RERA figures for the CA to file on MahaCRITI, rather than replacing these on day one." },
+      ],
+    },
     {
       id: "enforcement",
       title: "Enforcement is real and rising",
