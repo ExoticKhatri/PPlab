@@ -118,6 +118,13 @@ How we keep it safe:
 - **Run it second:** competitors are known only after Meta and Play, so add them to config and run `node run.mjs <slug> competitor-pricing`.
 - **Cost:** free.
 
+## RBI penalties (for lender groups)
+
+- **What it is:** every monetary penalty the RBI announced in the chosen years: the lender, its type (co-operative bank, NBFC, bank), the amount and the violation themes (KYC/CKYC, credit bureau reporting, asset classification, exposure limits, fair practices, deposits…). Shows which compliance failures cost lenders money, and names lenders with a fresh problem.
+- **How:** [scripts/collect/rbi-penalties.mjs](../scripts/collect/rbi-penalties.mjs) `node rbi-penalties.mjs <slug> [--years 2025,2026]` lists the year's press releases on rbi.org.in (headless Chromium; the newer website.rbi.org.in blocks automation), keeps titles with "penalty", opens each and parses amount and findings. Themes are keyword-matched only on the findings, not RBI's closing boilerplate.
+- **Output:** `analyses/<slug>/rbi-penalties.md` and `raw/rbi-penalties/penalties.json` (checkpointed every 20 releases).
+- **Cost:** free; ~3 seconds per release.
+
 ## RERA developer leads (MahaRERA)
 
 - **What it is:** a contact sheet of Maharashtra developers whose projects are in trouble right now, for the RERA milestone desk outreach.

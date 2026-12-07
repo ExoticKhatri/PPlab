@@ -1,0 +1,159 @@
+{
+  "group": "Small lenders: NBFCs, urban cooperative banks and credit cooperative societies (India)",
+  "platforms": "all",
+  "metaAds": {
+    "countries": ["IN"],
+    "keywords": [
+      "NBFC software",
+      "loan management software",
+      "loan management system",
+      "NBFC compliance",
+      "RBI compliance",
+      "NBFC registration",
+      "microfinance software",
+      "co-operative bank software",
+      "credit society software",
+      "cooperative society software",
+      "core banking software",
+      "gold loan software",
+      "lending software",
+      "loan origination software",
+      "collection software NBFC",
+      "CKYC",
+      "credit bureau reporting",
+      "NBFC audit",
+      "digital lending",
+      "co-lending",
+      "nidhi company software",
+      "loan collection agency",
+      "NBFC consultant"
+    ],
+    "maxAdsPerKeyword": 150,
+    "maxScrollRounds": 25,
+    "activeOnly": true,
+    "sellerTerms": ["NBFC", "lenders", "for banks", "co-operative bank", "credit society", "loan management", "lending platform", "RBI compliance", "microfinance institutions", "nidhi"],
+    "selfTerms": ["apply for loan", "instant loan", "gold loan at", "personal loan", "low interest", "FD rates", "fixed deposit", "loan in minutes"],
+    "concurrency": 2
+  },
+  "playStore": {
+    "country": "in",
+    "lang": "en",
+    "searchTerms": [
+      "NBFC loan management",
+      "loan management system",
+      "loan collection app",
+      "microfinance app field",
+      "credit society app",
+      "cooperative bank app",
+      "gold loan software",
+      "lending CRM",
+      "daily collection app",
+      "loan recovery agent app"
+    ],
+    "appIds": [],
+    "maxApps": 30,
+    "rankBy": "relevance",
+    "minReviews": 10,
+    "reviewsPerApp": 800,
+    "complaintMaxStars": 3,
+    "excludeGames": true,
+    "excludeTitles": ["instant loan", "personal loan app", "credit card", "upi", "paytm", "phonepe", "kreditbee", "moneyview", "navi", "cred"],
+    "concurrency": 4
+  },
+  "youtube": {
+    "queries": [
+      "NBFC compliance RBI returns",
+      "NBFC loan management software demo",
+      "NBFC business problems collection",
+      "cooperative bank RBI penalty",
+      "credit society software",
+      "NBFC RBI inspection",
+      "microfinance collection problems",
+      "NBFC kaise chalaye"
+    ],
+    "videosPerQuery": 8,
+    "maxCommentsPerVideo": 800,
+    "maxRepliesPerThread": 5,
+    "commentSort": "top",
+    "minViews": 0,
+    "titleMustMatch": false,
+    "concurrency": 3
+  },
+  "googleSearch": {
+    "hl": "en",
+    "gl": "in",
+    "seeds": [
+      "nbfc compliance",
+      "nbfc returns",
+      "nbfc software",
+      "loan management system",
+      "ckyc upload",
+      "credit bureau reporting",
+      "co operative bank compliance",
+      "credit society software"
+    ],
+    "expandAlphabet": true,
+    "questionPrefixes": ["how", "why", "what", "best", "is", "can", "which", "where"],
+    "resultsQueries": [
+      "nbfc rbi returns list due dates",
+      "best loan management software for nbfc in india",
+      "rbi penalty nbfc ckyc",
+      "cooperative bank rbi compliance software",
+      "nbfc compliance consultant fees"
+    ],
+    "maxResultsPages": 6,
+    "expandPeopleAlsoAsk": 3,
+    "captchaWaitSeconds": 180,
+    "bingFallback": true,
+    "pageGapSeconds": [15, 40]
+  },
+  "googleTrends": {
+    "geo": "IN",
+    "timeframe": "today 5-y",
+    "keywords": ["NBFC", "loan management software", "NBFC compliance", "CKYC", "co-lending", "microfinance", "gold loan", "credit society"],
+    "regionsResolution": "REGION"
+  },
+  "reddit": {
+    "subreddits": ["IndiaInvestments", "IndianStockMarket", "personalfinanceindia", "StartUpIndia", "IndiaBusiness", "CharteredAccountants", "fintech"],
+    "searchQueries": ["NBFC", "RBI penalty", "loan management system", "co-operative bank", "credit society", "NBFC compliance", "microfinance", "NBFC software"],
+    "searchAllReddit": true,
+    "searchSort": "relevance",
+    "searchTimeframe": "all",
+    "discoverSubreddits": true,
+    "discoveryQueries": ["NBFC", "microfinance", "cooperative bank", "lending business"],
+    "groupTerms": ["nbfc", "co-operative bank", "cooperative bank", "credit society", "microfinance", "loan management", "lending business", "nidhi", "urban co-operative"],
+    "postsPerSearch": 25,
+    "topPostsPerSub": 25,
+    "topTimeframe": "year",
+    "maxThreads": 60,
+    "commentsPerThread": 200,
+    "minPostScore": 0,
+    "relevanceFilter": true
+  },
+  "googleMaps": {
+    "hl": "en",
+    "queries": ["NBFC", "gold loan company", "co-operative bank", "credit co-operative society"],
+    "locations": ["Pune", "Ahmedabad", "Jaipur", "Coimbatore", "Lucknow", "Indore"],
+    "maxPlacesPerSearch": 30,
+    "reviewsPerPlace": 15,
+    "reviewSort": "lowest",
+    "maxReviewsPerBrand": 60,
+    "concurrency": 3
+  },
+  "competitorPricing": {
+    "products": [
+      { "name": "Nucleus Software FinnOne", "website": "https://www.nucleussoftware.com" },
+      { "name": "Cloudbankin", "website": "https://cloudbankin.com" },
+      { "name": "Finflux", "website": "https://finflux.co" },
+      { "name": "Perfios", "website": "https://www.perfios.com" },
+      { "name": "Vexil Infotech", "website": "https://www.vexilinfotech.com" },
+      { "name": "Allcloud", "website": "https://www.allcloud.in" },
+      { "name": "CloudNBFC", "website": "https://www.cloudnbfc.com" },
+      { "name": "Synoriq", "website": "https://www.synoriq.com" }
+    ],
+    "findWebsites": true,
+    "techjockey": true,
+    "maxPricingPages": 2,
+    "searchGapSeconds": [8, 15]
+  }
+}

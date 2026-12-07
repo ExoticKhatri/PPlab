@@ -13,6 +13,7 @@ import { COL_ACCRED } from "./col-accred";
 import { COL_ADM } from "./col-adm";
 import { DEV_MILESTONE } from "./dev-milestone";
 import { EXP_DESK } from "./exp-desk";
+import { SMALL_LENDERS } from "./small-lenders";
 
 export type FactKind ="confirmed" | "our-data" | "assumption";
 
@@ -170,4 +171,5 @@ export const DETAILS: Record<string, IdeaDetail> = {
   "col-adm": COL_ADM,
   "dev-milestone": DEV_MILESTONE,
   "col-accred": COL_ACCRED,
+  "small-lenders": SMALL_LENDERS,
 };
