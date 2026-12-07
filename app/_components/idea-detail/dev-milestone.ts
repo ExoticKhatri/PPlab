@@ -4,11 +4,11 @@
 import type { IdeaDetail } from "./details";
 
 export const DEV_MILESTONE: IdeaDetail = {
-  status: "Deep dive in progress",
+  status: "Hard to reach ₹50 Cr",
   updated: "2026-12-07",
   factsAdded: "2026-11-05",
   summary:
-    "A small developer runs each project as a chain of milestones: plinth, each slab, brickwork, possession. Each one should trigger three things at once: a demand letter to every buyer on a construction-linked plan, a withdrawal from the 70% RERA account backed by architect, engineer and CA certificates, and the quarterly progress report to RERA. Today these are done separately, in Excel and by a CA, and the regulator is punishing misses: MahaRERA flagged 8,212 projects for skipped quarterly reports in 2026 and suspended 4,812 lapsed projects in 2025. The product records each milestone once and produces the buyer demands, the certificates' inputs and the RERA filing from it.",
+    "A small developer runs each project as a chain of milestones: plinth, each slab, brickwork, possession. Each one should trigger three things at once: a demand letter to every buyer on a construction-linked plan, a withdrawal from the 70% RERA account backed by architect, engineer and CA certificates, and the quarterly progress report to RERA. Today these are done separately, in Excel and by a CA, and the regulator is punishing misses: MahaRERA flagged 8,212 projects for skipped quarterly reports in 2026 and suspended 4,812 lapsed projects in 2025. The product records each milestone once and produces the buyer demands, the certificates' inputs and the RERA filing from it. Verdict (7 Dec 2026): it is hard to make ₹50 Cr a year from this idea and this group. The subscription alone tops out around ₹25–30 Cr; ₹50 Cr would need ~1,800 paying developers plus a home-loan referral line, while the best-funded rival adds ~40 developers a year (see section 5). If calls don't show a faster route, we look at other groups.",
   sections: [
     {
       id: "problem",
@@ -83,6 +83,7 @@ export const DEV_MILESTONE: IdeaDetail = {
         { kind: "assumption", text: "Line 2, home-loan referrals: 1,500 developers × ~35 flats sold a year = 52,500 flats; ~60% use a home loan; if we route 10% of those loans to a partner bank at ~₹25,000 each (0.5% of a ₹50 lakh loan), that is ~₹8 Cr a year. At 2,000 developers and 20% of loans: ~₹21 Cr.", caveat: "Flats per developer, loan share and capture rate are guesses to test." },
         { kind: "assumption", text: "Line 3, compliance services: restoring lapsed projects and filing extensions at ~₹50,000 a job (RERA Vision's advertised price): 300–600 jobs a year = ₹1.5–3 Cr, and the entry point for the first customers." },
         { kind: "assumption", text: "Total: base ≈ ₹36 Cr (27 + 8 + 1.5); stretch ≈ ₹72 Cr (48 + 21 + 3). ₹50 Cr needs roughly 1,800 paying developers at ~₹18,000/month plus ~15% of their buyers' home loans." },
+        { kind: "assumption", text: "It is hard to make ₹50 Cr a year from this idea and this group. The subscription alone realistically reaches ₹25–30 Cr; anything more depends on a home-loan line and on signing developers far faster than any rival has." },
         { kind: "assumption", text: "Verdict: possible only as the category leader with a loan or payments line, not as a compliance tool. The biggest risk is customer count: getting to 1,500–2,000 developers when the best-funded rival adds ~40 a year. Test on calls: how many flats they sell a year, how many buyers take loans, and whether they would let us arrange loans for their buyers." },
       ],
     },

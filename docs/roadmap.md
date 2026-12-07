@@ -39,7 +39,7 @@ Enter with a **degree-2 product**, one painful job that is close to the money or
 
 | Idea | Status | Why |
 | --- | --- | --- |
-| Real estate milestone desk (RERA + demand letters) | **Testing next** | People already pay for it alone (CAs, consultants at ~₹50,000 per extension); public trigger (lapse dates); expands to the developer's full system |
+| Real estate milestone desk (RERA + demand letters) | **Below target** | **Hard to make ₹50 Cr a year from this idea and this group (7 Dec 2026):** subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 paying developers plus home-loan referrals, while the best-funded rival (Sell.Do) adds ~40 developers a year. Still the best-validated wedge (paid alone, public trigger) |
 | Exporters' compliance desk | Backup | Paid alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who's struggling |
 | College admissions CRM | Strong but crowded | Colleges pay ₹9.8 lakh/yr to Meritto; needs a sharp angle (small colleges) |
 | MSME receivables (45-day rule) | **Dropped** | No replies to 25 emails; nobody pays for this alone |

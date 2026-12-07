@@ -50,12 +50,12 @@ export const DID: string[] = [
 
 export interface IdeaStatus {
   idea: string;
-  status: "testing" | "backup" | "crowded" | "parked" | "dropped";
+  status: "testing" | "below target" | "backup" | "crowded" | "parked" | "dropped";
   why: string;
 }
 
 export const IDEA_STATUS: IdeaStatus[] = [
-  { idea: "Real estate milestone desk", status: "testing", why: "Paid for alone today (CAs, ~₹50,000 per extension); public trigger in lapse dates; expands to the developer's full system" },
+  { idea: "Real estate milestone desk", status: "below target", why: "Hard to make ₹50 Cr from this idea and group: subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 developers plus home-loan referrals, while the best-funded rival adds ~40 developers a year. Still the best-validated wedge" },
   { idea: "Exporters' compliance desk", status: "backup", why: "Paid for alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who is struggling" },
   { idea: "College admissions CRM", status: "crowded", why: "Colleges pay ₹9.8 lakh/yr to Meritto; needs a sharp angle such as small colleges" },
   { idea: "College accreditation desk", status: "parked", why: "Accreditation is voluntary; 9 competitors" },
@@ -70,6 +70,7 @@ export const LESSONS: string[] = [
   "Separate the payer, the user and the channel (developer pays, CA uses a seat and refers).",
   "Public lists go stale; deadlines don't. A live date is the best reason to call.",
   "A specific fact about their business beats a pitch.",
+  "Check the ₹50 Cr math against market evidence early: an idea can pass every validation test and still be too small for the goal (real estate, Dec 2026).",
 ];
 
 export const LADDER: { rung: string; what: string; proof: string }[] = [
