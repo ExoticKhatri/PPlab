@@ -23,26 +23,30 @@ function Stat({ label, value, sub }: { label: string; value: string; sub?: strin
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-// "2026-12-07" → "7 Dec 2026"
-function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  return `${d} ${MONTHS[m - 1]} ${y}`;
-}
-
-// When a fact or price was added; "New" when it came in a later update than the page's original research.
-function AddedDate({ date, first }: { date: string; first: string }) {
-  const isNew = date > first;
-  return (
-    <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-      <time dateTime={date} className={isNew ? "text-emerald-200/80" : "text-white/35"}>
-        Added {formatDate(date)}
-      </time>
-      {isNew && <span className="rounded-full bg-emerald-300/15 px-1.5 text-[9px] font-semibold tracking-wide text-emerald-200 uppercase">New</span>}
-    </span>
+// "2026-12-07" → "7 Dec 2026"; "2026-05" → "May 2026"; "2025" stays; ranges have each part formatted.
+function formatDate(value: string): string {
+  return value.replace(/\b(\d{4})-(\d{2})(?:-(\d{2}))?\b/g, (_, y: string, m: string, d?: string) =>
+    d ? `${Number(d)} ${MONTHS[Number(m) - 1]} ${y}` : `${MONTHS[Number(m) - 1]} ${y}`,
   );
 }
 
-function FactItem({ fact, added, first }: { fact: Fact; added: string; first: string }) {
+// How old a fact's information is: the source's own date first, then when we collected or read it.
+function SourceDate({ fact, added }: { fact: Fact; added: string }) {
+  let text: string;
+  if (fact.published && fact.published !== "undated") {
+    text = `Published ${formatDate(fact.published)}${fact.collected ? ` · collected ${formatDate(fact.collected)}` : ""}`;
+  } else if (fact.kind === "our-data") {
+    text = `Collected ${formatDate(fact.collected ?? added)}`;
+  } else if (fact.kind === "assumption") {
+    text = `Our estimate, ${formatDate(added)}`;
+  } else {
+    text = `Source undated · read ${formatDate(added)}`;
+  }
+  const undated = fact.kind === "confirmed" && (!fact.published || fact.published === "undated");
+  return <span className={`whitespace-nowrap ${undated ? "text-amber-200/60" : "text-white/50"}`}>{text}</span>;
+}
+
+function FactItem({ fact, added }: { fact: Fact; added: string }) {
   const k = KIND[fact.kind];
   return (
     <li className="grid gap-2 border-t border-white/5 py-3 first:border-t-0 sm:grid-cols-[6.5rem_1fr] sm:gap-4">
@@ -61,7 +65,7 @@ function FactItem({ fact, added, first }: { fact: Fact; added: string; first: st
           {fact.source && fact.caveat && " · "}
           {fact.caveat && <span className="text-amber-200/70">{fact.caveat}</span>}
           {(fact.source || fact.caveat) && " · "}
-          <AddedDate date={added} first={first} />
+          <SourceDate fact={fact} added={added} />
         </p>
       </div>
     </li>
@@ -121,13 +125,13 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
               <span className="self-center">
                 First researched {formatDate(first)}
                 {detail.updated !== first && <> · updated {formatDate(detail.updated)}</>}
-                {" · each fact shows the date it was added"}
+                {" · each fact shows when its source was published"}
               </span>
             </div>
 
             {detail.sections.map((s) => (
               <Block key={s.id} id={s.id} title={s.title} lead={s.lead}>
-                <ul>{s.facts.map((f, i) => <FactItem key={i} fact={f} added={f.added ?? s.added ?? first} first={first} />)}</ul>
+                <ul>{s.facts.map((f, i) => <FactItem key={i} fact={f} added={f.added ?? s.added ?? first} />)}</ul>
               </Block>
             ))}
 
@@ -142,9 +146,7 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
                       <span className="block text-[11px] text-white/35">
                         {c.url ? <a href={c.url} target="_blank" rel="noreferrer" className="underline decoration-white/20 underline-offset-2 hover:text-white">{c.source}</a> : c.source}
                       </span>
-                      <span className="block text-[11px]">
-                        <AddedDate date={c.added ?? detail.competitorsAdded ?? first} first={first} />
-                      </span>
+                      <span className="block text-[11px] text-white/50">Price checked {formatDate(c.added ?? detail.competitorsAdded ?? first)}</span>
                     </p>
                   </div>
                 ))}
@@ -160,7 +162,7 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
                   </li>
                 ))}
               </ul>
-              <ul className="mt-4">{detail.product.pricing.map((f, i) => <FactItem key={i} fact={f} added={f.added ?? detail.product.added ?? first} first={first} />)}</ul>
+              <ul className="mt-4">{detail.product.pricing.map((f, i) => <FactItem key={i} fact={f} added={f.added ?? detail.product.added ?? first} />)}</ul>
             </Block>
 
             <Block id="open" title="Open questions">
