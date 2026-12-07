@@ -43,7 +43,9 @@ const THEMES = [
   ["Credit bureau (CIC) reporting", /credit information|cic|credit bureau/i],
   ["Loans to directors / related parties", /director|relative|related part/i],
   ["Exposure / lending limits", /exposure|limit|prudential norm|unsecured/i],
-  ["Interest rate / charges / fair practices", /interest rate|penal charge|penal interest|fair practices|charges/i],
+  ["Interest rate / charges / fair practices", /interest rate|penal charge|penal interest|fair practices|levy of charges/i],
+  ["Capital adequacy / supervisory action", /capital adequacy|supervisory action framework|\bSAF\b/i],
+  ["Internal ombudsman / customer service", /ombudsman|customer service|grievance/i],
   ["Deposits (DEA fund, unclaimed, deposit rules)", /depositor education|deaf|unclaimed|deposit/i],
   ["Asset classification / NPA / provisioning", /\bnpa\b|asset classification|provisioning|income recognition|\bsma\b|non-performing/i],
   ["Fraud reporting / monitoring", /fraud/i],
@@ -53,15 +55,22 @@ const THEMES = [
   ["Cyber / IT / security", /cyber|information technology|it framework|security/i],
 ];
 
+// The "All Months" view sometimes loads only part of a year, so read each month separately.
 async function listYear(page, year) {
-  await page.goto(BASE, { waitUntil: "domcontentloaded", timeout: 90_000 });
-  await page.waitForTimeout(2000);
-  await page.evaluate((y) => window.GetYearMonth?.(String(y), "0"), year);
-  await page.waitForLoadState("domcontentloaded");
-  await page.waitForTimeout(4000);
-  return page.evaluate(() =>
-    [...document.querySelectorAll("a[href*='prid=']")].map((a) => ({ title: a.innerText.trim(), url: a.href })).filter((r) => /penalty/i.test(r.title)),
-  );
+  const found = new Map();
+  for (let month = 1; month <= 12; month++) {
+    await page.goto(BASE, { waitUntil: "domcontentloaded", timeout: 90_000 });
+    await page.waitForTimeout(1500);
+    await page.evaluate(([y, m]) => window.GetYearMonth?.(String(y), String(m)), [year, month]);
+    await page.waitForLoadState("domcontentloaded");
+    await page.waitForTimeout(3000);
+    const rows = await page.evaluate(() =>
+      [...document.querySelectorAll("a[href*='prid=']")].map((a) => ({ title: a.innerText.trim(), url: a.href })).filter((r) => /penalty/i.test(r.title)),
+    );
+    for (const r of rows) found.set(r.url, r);
+    await pause(500, 1000);
+  }
+  return [...found.values()];
 }
 
 async function readRelease(page, url) {
@@ -116,7 +125,7 @@ function summary(slug, rows) {
   const md = [
     `# RBI penalties — ${slug}`,
     "",
-    `Collected ${new Date().toISOString().slice(0, 10)} from RBI's press-release archive by \`scripts/collect/rbi-penalties.mjs\`: ${rows.length} monetary penalty releases. Themes are keyword-matched from each release's stated violations (one release can have several). Raw: \`raw/rbi-penalties/penalties.json\`.`,
+    `Collected ${new Date().toISOString().slice(0, 10)} from RBI's press-release archive by \`scripts/collect/rbi-penalties.mjs\`: ${rows.length} monetary penalty releases. Themes come from the names of the RBI directions each release says were breached (one release can name several). Raw: \`raw/rbi-penalties/penalties.json\`.`,
     "",
     "## Who gets fined",
     "",
@@ -170,6 +179,9 @@ async function main() {
   } finally {
     await browser.close();
   }
+  // Themes come from the names of the RBI directions each notice says were breached
+  // ("non-compliance with … directions on 'Know Your Customer (KYC)'…"), the most reliable part.
+  for (const r of Object.values(saved)) r.themes = THEMES.filter(([, re]) => re.test(r.basis ?? "")).map(([name]) => name);
   writeJson(file, saved);
   const rows = Object.values(saved).sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
   summary(slug, rows);

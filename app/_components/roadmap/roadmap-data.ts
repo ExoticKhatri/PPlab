@@ -50,11 +50,12 @@ export const DID: string[] = [
 
 export interface IdeaStatus {
   idea: string;
-  status: "testing" | "below target" | "backup" | "crowded" | "parked" | "dropped";
+  status: "researching" | "testing" | "below target" | "backup" | "crowded" | "parked" | "dropped";
   why: string;
 }
 
 export const IDEA_STATUS: IdeaStatus[] = [
+  { idea: "Small lenders: RBI-compliance desk → loan system", status: "researching", why: "Picked 7 Dec 2026 with the ₹50 Cr test: RBI fined 367 small lenders in 2025–26 (36% for KYC); no focused compliance product; ₹50 Cr needs ~420 lenders at ₹1 lakh/month as their loan system" },
   { idea: "Real estate milestone desk", status: "below target", why: "Hard to make ₹50 Cr from this idea and group: subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 developers plus home-loan referrals, while the best-funded rival adds ~40 developers a year. Still the best-validated wedge" },
   { idea: "Exporters' compliance desk", status: "backup", why: "Paid for alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who is struggling" },
   { idea: "College admissions CRM", status: "crowded", why: "Colleges pay ₹9.8 lakh/yr to Meritto; needs a sharp angle such as small colleges" },

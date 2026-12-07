@@ -50,7 +50,7 @@ export const PAID_ALONE: Record<string, PaidAlone> = {
   "ph-gmp": { level: 3, evidence: "Entry eQMS ≈$1,460/month; GMP gap-assessment from ₹24,999; Schedule M upgrades cost MSMEs ₹50 lakh–2.5 Cr" },
   "ph-ebmr": { level: 3, evidence: "AmpleLogic, Caliber and Körber sell eBMR alone" },
   "ph-gdp": { level: 2, evidence: "QMS training modules and LMS tools" },
-  "small-lenders": { level: 3, evidence: "Lenders pay ₹30–50 lakh/yr (vendor estimate) for loan systems; Nucleus earns ₹876 Cr from lenders; RBI fines for compliance misses (169 in 2026)" },
+  "small-lenders": { level: 3, evidence: "Lenders pay ₹30–50 lakh/yr (vendor estimate) for loan systems; Nucleus earns ₹876 Cr from lenders; RBI fined 367 small lenders in 2025–26 (36% for KYC)" },
   "ca-status": { level: 2, evidence: "Zoho Practice, TaxDome-style tools sold alone to CA firms" },
 };
 

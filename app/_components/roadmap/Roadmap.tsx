@@ -5,6 +5,7 @@ import type { IdeaStatus, Step } from "./roadmap-data";
 import { CHOOSER, CHOOSER_TESTS, DID, IDEA_STATUS, LADDER, LESSONS, NEXT, STEPS, UPDATED } from "./roadmap-data";
 
 const STATUS_TONE: Record<IdeaStatus["status"], string> = {
+  researching: "border-sky-300/40 bg-sky-300/10 text-sky-200",
   testing: "border-emerald-300/40 bg-emerald-300/10 text-emerald-200",
   "below target": "border-orange-300/40 bg-orange-300/10 text-orange-200",
   backup: "border-sky-300/30 bg-sky-300/10 text-sky-200",
