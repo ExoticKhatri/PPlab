@@ -1,6 +1,6 @@
 # Small lenders (India): group analysis
 
-Collected 7 Dec 2026 ([config.json](config.json)). Per-source detail: [RBI penalties](rbi-penalties.md) · [Meta ads](meta-ads.md) · [Play Store](play-store.md) · [YouTube](youtube.md) · [Google search](google-search.md) · [Google Trends](google-trends.md) · [Competitor pricing](competitor-pricing.md) · Reddit and Google Maps (running; added when finished).
+Collected 7 Dec 2026 ([config.json](config.json)). Per-source detail: [RBI penalties](rbi-penalties.md) · [Meta ads](meta-ads.md) · [Play Store](play-store.md) · [YouTube](youtube.md) · [Google search](google-search.md) · [Google Trends](google-trends.md) · [Competitor pricing](competitor-pricing.md) · [Reddit](reddit.md) · [Google Maps](google-maps.md).
 
 **Data collected:**
 - RBI penalties: 466 monetary penalty notices, 2025–2026 (new collector: `scripts/collect/rbi-penalties.mjs`)
@@ -10,6 +10,8 @@ Collected 7 Dec 2026 ([config.json](config.json)). Per-source detail: [RBI penal
 - Google search: autocomplete, "People also ask" and related searches for 8 seeds
 - Google Trends: 8 terms
 - Competitor pricing: 19 vendors (all demo-led)
+- Reddit: 1,390 posts, 60 threads, 1,984 comments (7 Indian and fintech subreddits)
+- Google Maps: 620 places in 6 cities (NBFCs, gold-loan companies, co-op banks, credit societies), 2,096 lowest-rated reviews
 
 ## 1. The group
 
@@ -35,8 +37,8 @@ Lenders too small for enterprise software but fully regulated by the RBI:
 | 1 | **KYC compliance, especially uploading customer KYC records to the Central KYC Records Registry (CKYCR) on time** | **RBI:** 132 of 367 small-lender penalties (36%) cite KYC directions, e.g. Nabapalli Co-op Bank fined ₹3 lakh for late CKYCR uploads (Jun 2026). **Trends:** CKYC +125% in 12 months; "ckyc 2.0" +1,000%. **Google:** "how to upload ckyc", "what is the ckyc upload frequency for banks". |
 | 2 | **Lending-rule breaches found in their own loan data:** exposure limits, loans to directors, asset classification | **RBI:** exposure/limits 54, director/related-party loans 29, NPA classification 18 penalties. |
 | 3 | **Credit bureau (CIC) membership and reporting** | **RBI:** 28 penalties. **Google:** "credit bureau reporting" searches. |
-| 4 | **Fragile, crashing loan and collection tools at the small end** | **Play:** 360 of 1,184 lender-app reviews are 3★ or lower; crashes 74, missing features 34, support 22 ("not working since 23 June… i will lose a lot of money"). |
-| 5 | **New regulation to keep up with** | **Meta:** "RBI UCB Directions 2026" vendor governance (ShieldByte). **Trends:** "scale based regulation nbfc" breakout. **Google:** "What are the compliance requirements for NBFC?", "nbfc rbi returns list due dates". |
+| 4 | **Old, fragile systems: outages and crashing tools** | **Maps:** "system / server down / no online banking" is the top theme in 510 low reviews (93), 24 at co-op banks ("Server problem… slowest working process"; "does not provide UPI"). Only 32% of 210 co-op lenders have a website, owners reply to 6% of reviews. **Play:** 360 of 1,184 lender-app reviews are 3★ or lower; crashes 74, missing features 34. |
+| 5 | **New regulation to keep up with, tracked by hand** | **Reddit:** "small ones mostly do it by hand, someone checks the RBI notifications page" (Oct 2026). **Meta:** "RBI UCB Directions 2026" vendor governance (ShieldByte). **Trends:** "scale based regulation nbfc" breakout. **Google:** "What are the compliance requirements for NBFC?", "nbfc rbi returns list due dates". |
 
 ## 4. Competitors and pricing
 
@@ -91,7 +93,8 @@ Customers needed for **₹50 Cr/year** = ₹50 Cr ÷ (price × 12); share of ~9,
 
 ## 6. Data gaps
 
-- **Reddit and Google Maps:** still running at the time of writing. Reddit skews US and global; expect little lender-operator talk.
+- **Reddit:** 215 of 1,390 posts are on topic, nearly all from borrowers and investors; only a handful of operator threads. Not where lender staff talk.
+- **Google Maps:** NBFC and gold-loan searches are dominated by big chains (Muthoot, Manappuram, IIFL); reviews come from customers, so they show outages and charges, not compliance pain (KYC in only 13 of 510 low reviews).
 - **YouTube:** mostly borrowers and aspiring founders; only 69 of 2,419 comments are from people running a lender.
 - **Play Store:** half the apps are consumer loan apps (noise); the paying lenders use desktop and web systems that aren't on Play.
 - **Counts:** the NBFC total is derived, not published. How many base-layer NBFCs actually lend is unknown.
