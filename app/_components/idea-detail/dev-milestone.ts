@@ -6,11 +6,13 @@ import type { IdeaDetail } from "./details";
 export const DEV_MILESTONE: IdeaDetail = {
   status: "Deep dive in progress",
   updated: "2026-12-07",
+  factsAdded: "2026-11-05",
   summary:
     "A small developer runs each project as a chain of milestones: plinth, each slab, brickwork, possession. Each one should trigger three things at once: a demand letter to every buyer on a construction-linked plan, a withdrawal from the 70% RERA account backed by architect, engineer and CA certificates, and the quarterly progress report to RERA. Today these are done separately, in Excel and by a CA, and the regulator is punishing misses: MahaRERA flagged 8,212 projects for skipped quarterly reports in 2026 and suspended 4,812 lapsed projects in 2025. The product records each milestone once and produces the buyer demands, the certificates' inputs and the RERA filing from it.",
   sections: [
     {
       id: "problem",
+      added: "2026-12-07",
       title: "1. The problem we believe they will pay to fix",
       lead: "Our hypothesis, to test on calls. The customer is the developer (owner / MD); the CA is a partner, not the buyer.",
       facts: [
@@ -23,6 +25,7 @@ export const DEV_MILESTONE: IdeaDetail = {
     },
     {
       id: "current-flow",
+      added: "2026-12-07",
       title: "2. How they manage it today",
       lead: "From job descriptions, practitioner guides and vendor case studies; the order and owners differ by firm size.",
       facts: [
@@ -36,6 +39,7 @@ export const DEV_MILESTONE: IdeaDetail = {
     },
     {
       id: "tools",
+      added: "2026-12-07",
       title: "3. The tools they use for this today, and what's wrong with them",
       lead: "No tool links a milestone to both the buyer demands and the RERA filing. Prices are in the competitors table below.",
       facts: [
@@ -52,6 +56,7 @@ export const DEV_MILESTONE: IdeaDetail = {
     },
     {
       id: "stack",
+      added: "2026-12-07",
       title: "4. Everything else they use",
       lead: "The developer's wider world: what our product must fit around, connect to or replace later.",
       facts: [

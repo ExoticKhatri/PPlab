@@ -2,6 +2,9 @@
 // Every fact carries its kind: "confirmed" (official source, news or published
 // price, with a link), "our-data" (counted by our collectors, see analyses/), or
 // "assumption" (our estimate or proposal, not yet verified).
+// Every fact and price row also shows the date it was added (YYYY-MM-DD), so newer
+// information is easy to tell from older, re-checkable information. A fact without its
+// own `added` takes its section's, then the detail's `factsAdded`, then its `updated` date.
 
 import { COL_ACCRED } from "./col-accred";
 import { COL_ADM } from "./col-adm";
@@ -16,12 +19,14 @@ export interface Fact {
   source?: string;
   url?: string;
   caveat?: string;
+  added?: string;
 }
 
 export interface FactSection {
   id: string;
   title: string;
   lead?: string;
+  added?: string;
   facts: Fact[];
 }
 
@@ -31,15 +36,19 @@ export interface PriceRow {
   price: string;
   source: string;
   url?: string;
+  added?: string;
 }
 
 export interface IdeaDetail {
   status: string;
   updated: string;
+  /** When the original facts were written, if the page was updated later. */
+  factsAdded?: string;
   summary: string;
   sections: FactSection[];
   competitors: PriceRow[];
-  product: { features: string[]; pricing: Fact[] };
+  competitorsAdded?: string;
+  product: { features: string[]; pricing: Fact[]; added?: string };
   openQuestions: string[];
   nextSteps: { text: string; done: boolean }[];
 }
@@ -47,6 +56,7 @@ export interface IdeaDetail {
 const MSME_RECV: IdeaDetail = {
   status: "Dropped",
   updated: "2026-11-06",
+  factsAdded: "2026-11-03",
   summary:
     "Small manufacturers sell to bigger companies and wait months to be paid. Indian law already says buyers must pay micro and small suppliers within 45 days, with penalty interest and a lost tax deduction if they don't. Yet only 14,814 cases had reached the government's dispute portal by March 2026. The product tracks every invoice against the 45-day clock and turns the law into reminders, notices and filings.",
   sections: [

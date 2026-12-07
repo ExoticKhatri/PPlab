@@ -21,27 +21,48 @@ function Stat({ label, value, sub }: { label: string; value: string; sub?: strin
   );
 }
 
-function FactItem({ fact }: { fact: Fact }) {
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// "2026-12-07" → "7 Dec 2026"
+function formatDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+// When a fact or price was added; "New" when it came in a later update than the page's original research.
+function AddedDate({ date, first }: { date: string; first: string }) {
+  const isNew = date > first;
+  return (
+    <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+      <time dateTime={date} className={isNew ? "text-emerald-200/80" : "text-white/35"}>
+        Added {formatDate(date)}
+      </time>
+      {isNew && <span className="rounded-full bg-emerald-300/15 px-1.5 text-[9px] font-semibold tracking-wide text-emerald-200 uppercase">New</span>}
+    </span>
+  );
+}
+
+function FactItem({ fact, added, first }: { fact: Fact; added: string; first: string }) {
   const k = KIND[fact.kind];
   return (
     <li className="grid gap-2 border-t border-white/5 py-3 first:border-t-0 sm:grid-cols-[6.5rem_1fr] sm:gap-4">
       <span className={`h-fit w-fit rounded-full border px-2 py-0.5 text-[10px] font-medium ${k.tone}`}>{k.label}</span>
       <div>
         <p className="text-sm leading-relaxed text-white/85">{fact.text}</p>
-        {(fact.source || fact.caveat) && (
-          <p className="mt-1 text-[11px] leading-relaxed text-white/40">
-            {fact.source &&
-              (fact.url ? (
-                <a href={fact.url} target="_blank" rel="noreferrer" className="underline decoration-white/20 underline-offset-2 transition hover:text-white">
-                  {fact.source}
-                </a>
-              ) : (
-                fact.source
-              ))}
-            {fact.source && fact.caveat && " · "}
-            {fact.caveat && <span className="text-amber-200/70">{fact.caveat}</span>}
-          </p>
-        )}
+        <p className="mt-1 text-[11px] leading-relaxed text-white/40">
+          {fact.source &&
+            (fact.url ? (
+              <a href={fact.url} target="_blank" rel="noreferrer" className="underline decoration-white/20 underline-offset-2 transition hover:text-white">
+                {fact.source}
+              </a>
+            ) : (
+              fact.source
+            ))}
+          {fact.source && fact.caveat && " · "}
+          {fact.caveat && <span className="text-amber-200/70">{fact.caveat}</span>}
+          {(fact.source || fact.caveat) && " · "}
+          <AddedDate date={added} first={first} />
+        </p>
       </div>
     </li>
   );
@@ -61,6 +82,8 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
   const g = GLOBAL[idea.id] ?? null;
   const share = shareNeeded(idea, "india") ?? 0;
   const globalShare = shareNeeded(idea, "global");
+  // Date of the page's original research; facts added after it are marked "New".
+  const first = detail ? (detail.factsAdded ?? detail.updated) : "";
 
   return (
     <div className="h-full w-full overflow-y-auto bg-[#07080a] px-4 pt-8 pb-28 text-white sm:px-8">
@@ -95,12 +118,16 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
               {(Object.keys(KIND) as FactKind[]).map((k) => (
                 <span key={k} className={`rounded-full border px-2 py-0.5 ${KIND[k].tone}`}>{KIND[k].label}</span>
               ))}
-              <span className="self-center">Updated {detail.updated}</span>
+              <span className="self-center">
+                First researched {formatDate(first)}
+                {detail.updated !== first && <> · updated {formatDate(detail.updated)}</>}
+                {" · each fact shows the date it was added"}
+              </span>
             </div>
 
             {detail.sections.map((s) => (
               <Block key={s.id} id={s.id} title={s.title} lead={s.lead}>
-                <ul>{s.facts.map((f, i) => <FactItem key={i} fact={f} />)}</ul>
+                <ul>{s.facts.map((f, i) => <FactItem key={i} fact={f} added={f.added ?? s.added ?? first} first={first} />)}</ul>
               </Block>
             ))}
 
@@ -114,6 +141,9 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
                       {c.price}
                       <span className="block text-[11px] text-white/35">
                         {c.url ? <a href={c.url} target="_blank" rel="noreferrer" className="underline decoration-white/20 underline-offset-2 hover:text-white">{c.source}</a> : c.source}
+                      </span>
+                      <span className="block text-[11px]">
+                        <AddedDate date={c.added ?? detail.competitorsAdded ?? first} first={first} />
                       </span>
                     </p>
                   </div>
@@ -130,7 +160,7 @@ export default function IdeaDetailView({ idea, detail }: { idea: Idea; detail?: 
                   </li>
                 ))}
               </ul>
-              <ul className="mt-4">{detail.product.pricing.map((f, i) => <FactItem key={i} fact={f} />)}</ul>
+              <ul className="mt-4">{detail.product.pricing.map((f, i) => <FactItem key={i} fact={f} added={f.added ?? detail.product.added ?? first} first={first} />)}</ul>
             </Block>
 
             <Block id="open" title="Open questions">
