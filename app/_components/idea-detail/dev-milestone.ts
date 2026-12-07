@@ -70,6 +70,23 @@ export const DEV_MILESTONE: IdeaDetail = {
       ],
     },
     {
+      id: "fifty-crore",
+      added: "2026-12-07",
+      title: "5. Can this reach ₹50 Cr a year?",
+      lead: "Only with more than a subscription. Model below; every input is sourced or marked as our estimate.",
+      facts: [
+        { kind: "confirmed", text: "Developers do spend at scale, but mostly on selling homes: Aurum PropTech (Sell.Do's listed parent) reported FY26 total income of ₹424 crore (up from ₹285 crore) and over ₹500 crore of annualised recurring revenue, largely from its home-sales distribution business (PropTiger). Profit was thin: ₹0.72 crore.", source: "Trendlyne; Free Press Journal (Q4 FY26 results)", url: "https://www.freepressjournal.in/business/aurum-proptech-reports-135-crore-q4-income-growth-crosses-500-crore-arr", published: "2026-04" },
+        { kind: "confirmed", text: "Even with a listed parent, Sell.Do onboarded about 40 new developer customers in FY26 (600+ licences in all). Winning developers one by one is slow.", source: "Aurum PropTech results coverage", url: "https://www.onlinemarketplaces.com/articles/aurum-proptech-fy2026-proptiger-acquisition-powers-second-consecutive-profitable-quarter/", published: "2026-04" },
+        { kind: "confirmed", text: "About 3.96 lakh homes sold in the top 7 cities in 2025 (down 14%), with homes above ₹1 crore close to half of sales; all-India totals are higher but not published in one figure.", source: "Anarock via Business Today; Knight Frank", url: "https://www.businesstoday.in/real-estate/story/housing-sales-fall-14-in-2025-amid-sky-high-prices-it-layoffs-anarock-research-508242-2025-12-26", published: "2025-12-26" },
+        { kind: "confirmed", text: "Banks pay loan agents (DSAs) roughly 0.25%–1% of each home loan disbursed (e.g. up to 0.40–0.50% at some lenders), paid on the disbursed amount.", source: "DSA platform guides (MyMudra, MyMoneyMantra)", url: "https://www.mymudra.com/blog/dsa-commission-in-india", published: "2026", caveat: "Banks don't publish these rates; platform figures are indicative." },
+        { kind: "assumption", text: "Line 1, subscription: 1,500 developers × ₹15,000/month = ₹27 Cr a year. Stretch: 2,000 developers at an average ₹20,000 (after expansion) = ₹48 Cr.", caveat: "1,500 is ~3% of ~50,000 developers, or 5–7% of the 20,000–30,000 on construction-linked plans." },
+        { kind: "assumption", text: "Line 2, home-loan referrals: 1,500 developers × ~35 flats sold a year = 52,500 flats; ~60% use a home loan; if we route 10% of those loans to a partner bank at ~₹25,000 each (0.5% of a ₹50 lakh loan), that is ~₹8 Cr a year. At 2,000 developers and 20% of loans: ~₹21 Cr.", caveat: "Flats per developer, loan share and capture rate are guesses to test." },
+        { kind: "assumption", text: "Line 3, compliance services: restoring lapsed projects and filing extensions at ~₹50,000 a job (RERA Vision's advertised price): 300–600 jobs a year = ₹1.5–3 Cr, and the entry point for the first customers." },
+        { kind: "assumption", text: "Total: base ≈ ₹36 Cr (27 + 8 + 1.5); stretch ≈ ₹72 Cr (48 + 21 + 3). ₹50 Cr needs roughly 1,800 paying developers at ~₹18,000/month plus ~15% of their buyers' home loans." },
+        { kind: "assumption", text: "Verdict: possible only as the category leader with a loan or payments line, not as a compliance tool. The biggest risk is customer count: getting to 1,500–2,000 developers when the best-funded rival adds ~40 a year. Test on calls: how many flats they sell a year, how many buyers take loans, and whether they would let us arrange loans for their buyers." },
+      ],
+    },
+    {
       id: "enforcement",
       title: "Enforcement is real and rising",
       facts: [
