@@ -11,7 +11,7 @@ export interface Step {
   points?: string[];
 }
 
-export const UPDATED = "2026-11-26";
+export const UPDATED = "2026-12-12";
 
 export const STEPS: Step[] = [
   {
@@ -21,21 +21,26 @@ export const STEPS: Step[] = [
     summary: "₹50 Cr of revenue a year (≈ ₹4.17 Cr a month) from a stable business, built as a SaaS product.",
     points: [
       "High-paying business groups only: a cheap ticket needs a huge share of the market.",
+      "Global later: India is the proving ground, but the product we grow into must also sell in other countries.",
       "Research before building; no money spent until a test justifies it.",
       "Personal data stays out of the repo; no captchas bypassed; every change pushed.",
     ],
   },
   {
     id: "strategy",
-    title: "Strategy: degree 2, then degree 1",
+    title: "Strategy: a paid-for wedge, then degree 1, then global",
     status: "done",
-    summary: "Enter with one painful job close to money or compliance (degree 2), then expand into the system the business runs on (degree 1).",
+    summary: "Enter with a job the customer already pays someone for today (degree 2), do it better, expand into the system the business runs on (degree 1), then take that system to other countries.",
+    points: [
+      "Not a problem we found plus a service we invented: start from what they already buy.",
+      "Four gates before any test: paid for today, ₹50 Cr math, leads to degree 1, can go global.",
+    ],
   },
   {
     id: "wedge",
     title: "Pick the industry and the wedge",
     status: "current",
-    summary: "Many ideas, each with its own problems. The blocker is validating an idea before a product exists.",
+    summary: "Find the job they already pay for, inside a group big enough for ₹50 Cr and present abroad. Current group: small lenders (NBFCs, co-op banks).",
   },
 ];
 
@@ -45,7 +50,9 @@ export const DID: string[] = [
   "Added the \"pays alone\" test: does anyone already pay a service or tool for exactly this job? It is 25% of the score.",
   "Deep dives with sourced facts on five ideas (MSME receivables, real estate, exporters, admissions CRM, accreditation).",
   "First outreach test: 25 MSME factories emailed, no replies. Idea dropped on 6 Nov.",
-  "Real estate milestone desk chosen to test: the developer pays, the CA is a partner; workflows mapped; leads built from MahaRERA's live data; call guide written.",
+  "Real estate milestone desk chosen to test: the developer pays, the CA is a partner; workflows mapped; leads built from MahaRERA's live data; call guide written. Then found too small for ₹50 Cr (7 Dec).",
+  "Small lenders researched (7–9 Dec): 466 RBI penalty notices, all collectors, offer, workflow and tools mapped.",
+  "Method changed (12 Dec): the wedge must be a job they already pay for; four gates added to the selection guide.",
 ];
 
 export interface IdeaStatus {
@@ -55,7 +62,7 @@ export interface IdeaStatus {
 }
 
 export const IDEA_STATUS: IdeaStatus[] = [
-  { idea: "Small lenders: RBI-compliance desk → loan system", status: "researching", why: "Picked 7 Dec 2026 with the ₹50 Cr test: RBI fined 367 small lenders in 2025–26 (36% for KYC); no focused compliance product; ₹50 Cr needs ~420 lenders at ₹1 lakh/month as their loan system" },
+  { idea: "Small lenders: RBI-compliance desk → loan system", status: "researching", why: "RBI fined 367 small lenders in 2025–26 (36% for KYC). Wedge moved to KYC cleanup and upload, which lenders already buy from vendors; ₹50 Cr as their loan system (~420 lenders at ₹1 lakh/month); same lenders exist in Indonesia, Nigeria, Kenya. Risk: NUCFDC's shared platform for co-op banks" },
   { idea: "Real estate milestone desk", status: "below target", why: "Hard to make ₹50 Cr from this idea and group: subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 developers plus home-loan referrals, while the best-funded rival adds ~40 developers a year. Still the best-validated wedge" },
   { idea: "Exporters' compliance desk", status: "backup", why: "Paid for alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who is struggling" },
   { idea: "College admissions CRM", status: "crowded", why: "Colleges pay ₹9.8 lakh/yr to Meritto; needs a sharp angle such as small colleges" },
@@ -72,6 +79,8 @@ export const LESSONS: string[] = [
   "Public lists go stale; deadlines don't. A live date is the best reason to call.",
   "A specific fact about their business beats a pitch.",
   "Check the ₹50 Cr math against market evidence early: an idea can pass every validation test and still be too small for the goal (real estate, Dec 2026).",
+  "Enter through a job they already pay for: a proven pain plus an invented service is still a guess (small lenders, Dec 2026). Ask \"what do you pay outsiders for today?\" first.",
+  "Plan for global from the start: compliance wedges rarely travel (each country has its own regulator); the degree-1 product must.",
 ];
 
 export const LADDER: { rung: string; what: string; proof: string }[] = [
@@ -82,18 +91,24 @@ export const LADDER: { rung: string; what: string; proof: string }[] = [
   { rung: "Payment", what: "Paid pilot, deposit or the next job paid", proof: "Validated" },
 ];
 
-export const CHOOSER: { idea: string; checks: [boolean | "weak", boolean | "weak", boolean | "weak", boolean | "weak"] }[] = [
-  { idea: "Real estate milestone desk", checks: [true, true, true, true] },
-  { idea: "Exporters' compliance desk", checks: [true, "weak", true, true] },
-  { idea: "College admissions CRM", checks: [true, "weak", "weak", true] },
+type Check = boolean | "weak";
+
+export const CHOOSER: { idea: string; checks: [Check, Check, Check, Check, Check, Check] }[] = [
+  { idea: "Small lenders: KYC cleanup → loan system", checks: [true, true, true, "weak", true, "weak"] },
+  { idea: "Real estate milestone desk", checks: [true, false, true, false, true, true] },
+  { idea: "Exporters' compliance desk", checks: [true, "weak", true, "weak", "weak", true] },
+  { idea: "College admissions CRM", checks: [true, "weak", true, "weak", "weak", "weak"] },
 ];
 
-export const CHOOSER_TESTS = ["Paid alone today", "Public trigger", "Deliverable by hand", "Leads to degree 1"];
+// The first four are gates (must pass); the last two make the test fast.
+export const CHOOSER_TESTS = ["Paid for today", "₹50 Cr math", "Leads to degree 1", "Can go global", "Public trigger", "Deliverable by hand"];
+export const GATE_COUNT = 4;
 
 export const NEXT: string[] = [
-  "Build the call sheet from the lapse-date scan: soonest deadlines, no extension, Pune, Mumbai and Thane first.",
-  "One warm-up call to a RERA consultant to learn their process and price.",
-  "10 calls using the call guide; send the free diagnosis to everyone who engages.",
-  "Do at least one extension or completion upload by hand, with the developer's CA.",
-  "Ask for payment on the next job. Decide by 10 Dec 2026: continue, change the angle, or switch to exporters.",
+  "Map what small lenders already pay for: core and loan software, CKYC upload vendors, CA compliance packages, auditors, credit bureaus; price and proof for each.",
+  "Check NUCFDC's Bank in a Box (which compliance jobs, what price) before calling any co-op bank.",
+  "Build the call list: fined small NBFCs first; public contacts only, kept out of git.",
+  "10 no-pitch calls: \"What do you pay outsiders for today? Who does your KYC uploads, what goes wrong, what does it cost?\"",
+  "Pick the wedge from their answers (KYC cleanup and upload is the lead candidate); do one job by hand, then ask for payment. Decide by 26 Dec 2026.",
+  "Global check: confirm the loan-system need in one country abroad (Indonesia's BPRs or Nigeria's microfinance banks).",
 ];

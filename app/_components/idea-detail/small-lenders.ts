@@ -5,7 +5,7 @@ import type { IdeaDetail } from "./details";
 
 export const SMALL_LENDERS: IdeaDetail = {
   status: "Researching",
-  updated: "2026-12-09",
+  updated: "2026-12-12",
   factsAdded: "2026-12-07",
   summary:
     "Small lenders (urban co-operative banks with deposits under ₹1,000 Cr and base-layer NBFCs) are fully regulated by the RBI but have no compliance department: the RBI requires a Chief Compliance Officer only from bigger lenders. The RBI fined 367 small lenders in 2025–26, naming each one and the breach; more than a third were for KYC failures such as late uploads to the central KYC registry. The offer: a compliance desk that checks their own data against the RBI rules they are most often fined for, fixes the gaps and keeps the deadlines, done by hand first and then as software; later their loan system. The fines and the deadlines are proven; that they will pay us to fix them is not. The biggest risk: the co-op banks' new national body (NUCFDC) is rolling out a shared \"Bank in a Box\" that includes compliance, and ~650 banks have joined.",
@@ -117,6 +117,20 @@ export const SMALL_LENDERS: IdeaDetail = {
         { kind: "assumption", text: "Compliance desk: ₹25,000/month to start, ₹40,000 after expansion → 1,667 or 1,042 lenders (18.5% or 11.6% of ~9,000). Likely to stall around ₹10–20 Cr on its own." },
         { kind: "assumption", text: "Loan system with compliance built in (degree 1): ~₹1 lakh/month, inside the ₹30–50 lakh/year band lenders already pay → 417 lenders (4.6%) for ₹50 Cr." },
         { kind: "assumption", text: "Verdict: reachable as the lender's loan system, with the compliance desk as the entry; needs far fewer customers than real estate (~420 vs ~1,800). Main risks: NUCFDC's shared platform takes the co-op banks, lenders switch core systems slowly, data migration, and RBI rules for technology vendors." },
+      ],
+    },
+    {
+      id: "global",
+      added: "2026-12-12",
+      title: "9. Does this have a future outside India?",
+      lead: "The rules are local (RBI, CKYC); the type of lender, and its need for a loan system, exists in many countries.",
+      facts: [
+        { kind: "confirmed", text: "Indonesia: 1,345 rural banks (BPRs) at March 2025, shrinking through mergers pushed by the regulator (OJK); OJK issued a new IT regulation for BPRs (POJK 34/2025), effective one year after issue.", source: "Bisnis.com (OJK data); OJK press release", url: "https://finansial.bisnis.com/read/20250617/90/1885460/jumlah-bpr-terus-menurun-ojk-catat-ada-1345-bank-rakyat-hingga-maret-2025", published: "2025-06-17" },
+        { kind: "confirmed", text: "Nigeria: the central bank revoked the licences of 46 microfinance banks for regulatory breaches in July 2026, leaving about 785; their loans grew from ₦2.30 trillion to ₦4.43 trillion during 2025.", source: "Leadership; AllAfrica", url: "https://allafrica.com/stories/202607020089.html", published: "2026-07-02", caveat: "Sources differ on the count before the revocations (831 or 962)." },
+        { kind: "confirmed", text: "Kenya: 176–178 deposit-taking savings co-operatives (SACCOs) are licensed each year by the regulator SASRA (345 including non-deposit-taking ones in 2025).", source: "The Kenya Times", url: "https://thekenyatimes.com/latest-kenya-times-news/govt-publishes-list-of-345-licensed-and-authorized-saccos-in-2025/", published: "2026-11-30" },
+        { kind: "confirmed", text: "United States: 4,455 credit unions at end-2024, shrinking through mergers; a mature market with large incumbent vendors.", source: "Federal Reserve Bank of Philadelphia", url: "https://www.philadelphiafed.org/-/media/FRBP/Assets/Community-Development/Briefs/CDRO_25-09_Credit-Union-Brief.pdf", published: "2025" },
+        { kind: "confirmed", text: "Indian lending software already sells abroad: Nucleus Software serves 200+ institutions in 50+ countries; Veefin has customers in Africa, Saudi Arabia, Vietnam, Bangladesh and Bahrain.", source: "IBS Intelligence", url: "https://ibsintelligence.com/ibsi-news/3-indian-companies-revolutionising-the-lending-landscape", published: "undated" },
+        { kind: "assumption", text: "Verdict: the KYC / RBI compliance wedge does not travel; each country has its own regulator and registry. The degree-1 loan system does, with each country's rules as a module. Emerging markets like India's (Indonesia, Nigeria, Kenya, Bangladesh, the Philippines) add roughly 2,500+ small regulated lenders with the same pattern: regulators tightening, lenders consolidating, old systems. The US is bigger but crowded and slow to sell into." },
       ],
     },
   ],

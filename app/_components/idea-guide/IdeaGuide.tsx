@@ -40,7 +40,7 @@ export default function IdeaGuide() {
             <p className="text-xs tracking-[0.2em] text-emerald-300/70 uppercase">Idea selection guide</p>
             <h1 className="mt-2 max-w-3xl text-3xl font-semibold tracking-tight sm:text-5xl">From a researched group to the one product worth building</h1>
             <p className="mt-3 max-w-2xl text-sm text-white/50">
-              The central reference for choosing what to build toward ₹50 Cr revenue a year. Source: docs/product-degrees.md.
+              The central reference for choosing what to build toward ₹50 Cr revenue a year: enter with a job they already pay for, grow into the system they run on, then take it global. Source: docs/product-degrees.md.
             </p>
           </header>
           <TargetSection index={1} />

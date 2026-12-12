@@ -1,6 +1,8 @@
 # Idea selection guide
 
-How to go from a researched customer group to the one product worth building, for a specific target: **₹50 Cr in revenue per year, reached as fast as possible.**
+How to go from a researched customer group to the one product worth building, for a specific target: **₹50 Cr in revenue per year, reached as fast as possible, from a product that can later sell outside India.**
+
+**The method in one line:** enter with a job the customer **already pays for today** (degree 2), do it better, grow into the system they run on (degree 1), then take that system to other countries.
 
 This is the central reference for idea selection in pplab. Group research lives in `analyses/<group>/`. This guide explains how to turn that research into a decision, and records what the research has shown so far.
 
@@ -97,19 +99,35 @@ Every idea found inside a group falls into one of three degrees.
 | --- | --- | --- | --- |
 | **A. New idea** | Build something that doesn't exist yet | The pain may not be worth paying for | Degree 3, sometimes 2 |
 | **B. Better rebuild** | Rebuild an existing tool with the fixes users ask for | Customers won't switch unless the pain is severe; the new tool must be clearly better (often "10×") | Degree 1 or 2 |
-| **C. Wedge, then expand** | Enter with a 2nd-degree product that fixes a severe pain and runs *beside* the existing system, then grow into the full system from inside | Choosing a wedge that doesn't lead anywhere | Starts at degree 2, grows into degree 1 |
+| **C. Wedge, then expand** | Enter with a 2nd-degree job the customer **already pays someone for** (a vendor, consultant, CA or a staff hire), do it better and *beside* the existing system, then grow into the full system from inside | Choosing a wedge that doesn't lead anywhere | Starts at degree 2, grows into degree 1 |
 
 **Approach C is preferred.** It avoids A's "not worth paying for" risk, because the pain is severe and cash-linked, and B's switching risk, because nothing is replaced on day one. Many large vertical-software companies grew this way: Toast (payments → full restaurant software), ServiceTitan (dispatch → full trades software), Veeva (pharma CRM → industry cloud).
 
-A good wedge has three properties:
+A good wedge has four properties:
 
-1. **Severe, frequent pain**, ideally tied to cash or compliance.
-2. **No switching:** it works alongside the current system and data.
-3. **An expand path:** the data it holds naturally leads toward the full system.
+1. **Already paid for today (proven):** someone in the group already pays a vendor, consultant or staff member for exactly this job. A pain with no payment behind it is still a guess, however big the pain looks (MSME receivables, Nov 2026; the small-lender "compliance desk", Dec 2026).
+2. **Severe, frequent pain**, ideally tied to cash or compliance.
+3. **No switching:** it works alongside the current system and data.
+4. **An expand path:** the data it holds naturally leads toward the full system, and that system can be sold in other countries.
+
+**How to find a wedge that is already paid for:** list everything the group pays outsiders for today (software, consultants, CAs, agencies, outsourced staff, government-mandated services), mark which are proven (public prices, vendors, job posts, ads) and which are guesses, then pick the wedge only from the proven list. Do not start from a problem and invent a service for it.
 
 ---
 
 ## 4. Selection rules
+
+### The four gates (pass all before scoring)
+
+| Gate | Question | Proof needed |
+| --- | --- | --- |
+| **1. Paid for today** | Does someone in the group already pay for exactly this job? | Vendors or consultants selling it with customers, public prices, job posts for it, or buyers saying what they pay |
+| **2. ₹50 Cr math** | At the price after expansion, are the customers needed under ~5% of the group? | Section 1 table with a sourced group count |
+| **3. Leads to degree 1** | Does the wedge's data lead naturally into the system they run on? | The degree-1 system is named and the path is written down |
+| **4. Can go global** | Does the same kind of customer exist in other countries, and does the degree-1 product travel? | Counts of the same customer type in at least 2 other countries; rules that are country-specific are kept to a module |
+
+An idea that fails gate 1 goes back to research, not to calls about our invented service: find out what they *do* pay for and enter there. Gate 4 does not need the wedge itself to travel (compliance wedges usually don't); the degree-1 product must.
+
+### Rules
 
 1. **Prefer a wedge over the full system.** In every business group researched so far, the 1st degree is crowded (25–85 vendors competing on price).
 2. **Follow the money.** Rank pains by how directly they affect cash coming in, or by whether a rule forces them.
@@ -160,13 +178,13 @@ What each source reliably shows, based on twelve business-group analyses (K-12 s
 
 ## 7. Process: from group to decision
 
-1. **Pick the group** from the group list (India groups paying ₹2,000+/month, or a clear global group).
+1. **Pick the group** from the group list (India groups paying ₹2,000+/month, or a clear global group). Check early that the same customer type exists in other countries (gate 4).
 2. **Collect** with the group-analysis skill (`node run.mjs <group>`; all 7 platforms, about 40 minutes).
-3. **Map the degrees:** name the 1st-degree system the group runs on, then list 2nd- and 3rd-degree pains.
-4. **Filter:** keep pains with evidence from 3+ platforms that are tied to cash or compliance.
-5. **Score** the remaining ideas (section 5).
-6. **Check the target math** (section 1) for the top idea.
-7. **Validate:** 5 buyer conversations on what the pain costs and what they pay today.
+3. **Map what they already pay for:** every outside vendor, consultant, CA, agency or outsourced job, with the proof and the price. Label each "proven" or "guess".
+4. **Map the degrees:** name the 1st-degree system the group runs on, then list 2nd- and 3rd-degree pains.
+5. **Pick wedge candidates only where a paid job (step 3) meets a severe pain (step 4)** with evidence from 3+ platforms, tied to cash or compliance.
+6. **Run the four gates** (section 4), then **score** what passes (section 5).
+7. **Validate without pitching:** 10 buyer conversations asking what they pay outsiders for today, who does this job, what goes wrong and what it costs. Only then offer to do the job.
 8. **Record** the result in section 8 and the change log.
 
 ---
@@ -188,6 +206,7 @@ Customer counts are for **₹50 Cr/year**. "Wedge only" uses the entry price; "a
 | Private colleges (India) | College ERPs (Camu, MasterSoft, Linways), admissions CRMs (LeadSquared, Meritto) | Accreditation evidence desk: year-round evidence, CO-PO attainment, NAAC/NBA/NIRF reports from one record | 2 | Accreditation kept or improved, so admissions are protected | ₹20,000/mo | 2,084 (7.0%) | ₹40,000/mo (+ fee ledger, review responses, ERP sync) | 1,042 | 3.5% of ~29.7K | 35 colleges advertise their NAAC grade; NAAC targets 90%+ accredited in 5 years; 243 IQAC searches; no accreditation tool advertised; but NAAC searches -47% and little staff voice | Research more (high ability to pay; staff evidence thin) |
 | Freight forwarders & customs brokers (India) | Forwarding systems (CargoWise, Logi-Sys, Magaya; Shipthis $89/user) | Client status and charges portal: shipment milestones, free-day countdowns, charges shown up front | 2 | Fewer disputes over surprise charges; detention avoided | ₹10,000/mo | 4,167 (16.7%) | ₹25,000/mo (+ quote desk, job costing, billing) | 1,667 | 6.7% of ~25K (estimate) | No response is the top Maps complaint (57 of 164); 284 bill-of-entry status + 215 detention searches; CargoWise called clunky on Reddit | Below target math in India (group too small; viable only as a global product) |
 | Pharma & nutraceutical manufacturers (India + global) | eQMS (MasterControl, Veeva, Qualio; SimplerQMS from $17,500/yr), Indian QMS (AmpleLogic, Caliber) | Lightweight GMP compliance desk: version-locked documents, logbooks, deviation/CAPA/change control, training, Schedule M gap analysis | 2 | Audits passed; licence kept (revised Schedule M) | ₹15,000/mo ($500 global) | 2,778 (26.5% of India) | ₹35,000/mo ($1,200 global) | 1,191 India / 414 global | 11.3% of ~10.5K India; 0.7% of ~60K global (estimate) | Only ~26% of MSME units had Schedule M upgrade plans before the 1 Jan 2026 deadline; Schedule M searches +103%, data integrity +162%; "fired for signing an outdated batch record" (⬆143) | Global-first (India too small; India as proving ground) |
+| Small lenders: base-layer NBFCs and Tier 1–2 urban co-op banks (India; similar lenders abroad) | Core banking / loan systems (Nucleus, Infrasoft, Finacle, Perfios, Finflux…); NUCFDC "Bank in a Box" for co-op banks | KYC cleanup and upload to the central KYC registry (paid today: CKYC upload vendors exist; 132 of 367 RBI fines in 2025–26 were for KYC), then credit-bureau files and other RBI checks | 2 | RBI fines and public naming avoided | ₹25,000/mo (to confirm) | 1,667 (18.5%) | ₹1,00,000/mo as their loan system | 417 | 4.6% of ~9K (estimate) | RBI fined 367 small lenders in 2025–26; CKYC searches +125%; NBFC compliance filing already sold at ₹30,000–1,00,000/yr; same lender types abroad: ~1,345 BPRs in Indonesia, ~785 microfinance banks in Nigeria, ~176 deposit-taking SACCOs in Kenya | Researching: confirm what they pay for today with 10 no-pitch calls; NUCFDC is a risk for co-op banks |
 | CA firms (India) | Practice management (Zoho, ICAI entering) | Client status and document collection | 2 | Indirect (client retention) | ₹2,500/mo | 16,667 (16.7%) | ₹6,000/mo | 6,945 | 6.9% of ~1L | Communication the top Maps complaint; reconciliation the top search cluster | Below target math: group too small at this price |
 
 Prices and group sizes are estimates until buyer conversations and sourced counts confirm them.
@@ -225,3 +244,4 @@ Prices and group sizes are estimates until buyer conversations and sourced count
 | 2026-11-06 | MSME receivables (45-day rule) dropped: 25 factories emailed with no replies, and the willingness-to-pay check found nobody paying for this alone (cheap tools, free government portal). Focus moves to the real estate RERA milestone desk and the exporters' compliance desk |
 | 2026-12-07 | Real estate milestone desk: **hard to make ₹50 Cr a year from this idea and this group.** Subscription realistically tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 paying developers at ~₹18,000/month plus a home-loan referral line (banks pay agents ~0.25–1% per loan), while Sell.Do, with a listed parent (Aurum PropTech, ₹424 Cr FY26 income, mostly home-sales distribution), added only ~40 developer customers in FY26. If calls don't show a faster route, look at other groups |
 | 2026-12-07 | Small lenders (NBFCs, urban co-op banks) added outside the original list, picked with the new ₹50 Cr test after real estate fell short. RBI fined 367 small lenders in 2025–26 (297 co-op banks, 70 NBFCs; ₹13.9 Cr), 36% for KYC failures (late CKYCR uploads); CKYC searches +125%. No focused compliance product exists; lending software is demo-priced at ~₹30–50 lakh/yr; credit societies pay only ₹5,000–80,000, so they are out. ₹50 Cr looks reachable as the loan system (~420 lenders at ₹1 lakh/month) with a compliance desk as the wedge (₹25,000 → ₹40,000/month) |
+| 2026-12-12 | **Method changed: the wedge must be a job the customer already pays for today.** New "four gates" before scoring: paid for today, ₹50 Cr math, leads to degree 1, can go global. Process gains a "map what they already pay for" step and no-pitch validation calls. Why: the small-lender "compliance desk" was built from proven fines but an unproven service; the wedge there moves to KYC cleanup and upload, which lenders already buy. Global added as a goal: the degree-1 product must sell abroad (India first) |

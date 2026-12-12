@@ -1,5 +1,5 @@
 import Section from "./Section";
-import { APPROACHES, DEGREES, METER_LABELS, RULES, WEDGE_EXAMPLES, WEDGE_PROPERTIES } from "./guide-data";
+import { APPROACHES, DEGREES, GATES, METER_LABELS, RULES, WEDGE_EXAMPLES, WEDGE_PROPERTIES } from "./guide-data";
 
 const DEGREE_TONES = ["from-sky-400/25", "from-violet-400/25", "from-fuchsia-400/25"];
 
@@ -98,7 +98,7 @@ export function ApproachesSection({ index }: { index: number }) {
       <div className="mt-5 grid items-center gap-5 rounded-3xl border border-white/10 bg-white/[0.02] p-6 lg:grid-cols-[1.3fr_1fr]">
         <WedgeDiagram />
         <div>
-          <p className="text-sm font-medium text-white">A good wedge has three properties</p>
+          <p className="text-sm font-medium text-white">A good wedge has four properties</p>
           <ol className="mt-3 space-y-2">
             {WEDGE_PROPERTIES.map((p, i) => (
               <li key={p} className="flex gap-3 text-sm text-white/65">
@@ -123,7 +123,20 @@ export function ApproachesSection({ index }: { index: number }) {
 export function RulesSection({ index }: { index: number }) {
   return (
     <Section id="rules" index={index} title="Selection rules">
-      <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <p className="text-sm font-medium text-white">Four gates: pass all before scoring</p>
+      <p className="mt-1 text-xs text-white/45">An idea that fails the first gate goes back to research: find what they already pay for and enter there.</p>
+      <ol className="mt-3 mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {GATES.map((g, i) => (
+          <li key={g.title} className="rounded-2xl border border-emerald-300/25 bg-emerald-300/[0.04] p-4">
+            <span className="text-[10px] tracking-[0.18em] text-emerald-300/70 uppercase">Gate {i + 1}</span>
+            <p className="mt-1 text-sm font-medium text-white">{g.title}</p>
+            <p className="mt-1 text-xs leading-relaxed text-white/60">{g.question}</p>
+            <p className="mt-2 text-[11px] leading-relaxed text-white/40">Proof: {g.proof}</p>
+          </li>
+        ))}
+      </ol>
+      <p className="text-sm font-medium text-white">Rules</p>
+      <ol className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {RULES.map((r, i) => (
           <li key={r.title} className="rounded-2xl border border-white/10 bg-white/[0.02] p-4 transition hover:border-white/25 hover:bg-white/[0.04]">
             <span className="font-mono text-2xl font-semibold text-white/15">{i + 1}</span>

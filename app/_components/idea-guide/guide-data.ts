@@ -83,13 +83,22 @@ export const METER_LABELS: { key: keyof (typeof DEGREES)[number]["meters"]; labe
 export const APPROACHES = [
   { id: "A", title: "New idea", what: "Build something that doesn't exist yet", risk: "The pain may not be worth paying for", lands: "Degree 3, sometimes 2", preferred: false },
   { id: "B", title: "Better rebuild", what: "Rebuild an existing tool with the fixes users ask for", risk: "Customers won't switch unless the pain is severe; must be clearly (often 10×) better", lands: "Degree 1 or 2", preferred: false },
-  { id: "C", title: "Wedge, then expand", what: "Enter with a 2nd-degree product that runs beside the existing system, then grow into the full system", risk: "Choosing a wedge that doesn't lead anywhere", lands: "Starts at 2, grows into 1", preferred: true },
+  { id: "C", title: "Wedge, then expand", what: "Enter with a 2nd-degree job the customer already pays someone for, do it better beside the existing system, then grow into the full system", risk: "Choosing a wedge that doesn't lead anywhere", lands: "Starts at 2, grows into 1", preferred: true },
 ];
 
 export const WEDGE_PROPERTIES = [
+  "Already paid for today: someone in the group already pays a vendor, consultant or staff member for exactly this job",
   "Severe, frequent pain, ideally tied to cash or compliance",
   "No switching: works alongside the current system and data",
-  "An expand path: its data leads toward the full system",
+  "An expand path: its data leads toward the full system, and that system can sell in other countries",
+];
+
+// Gates: an idea must pass all four before it is scored or tested.
+export const GATES = [
+  { title: "Paid for today", question: "Does someone in the group already pay for exactly this job?", proof: "Vendors or consultants with customers, public prices, job posts, buyers saying what they pay" },
+  { title: "₹50 Cr math", question: "At the price after expansion, are the customers needed under ~5% of the group?", proof: "The target table with a sourced group count" },
+  { title: "Leads to degree 1", question: "Does the wedge's data lead into the system they run on?", proof: "The degree-1 system named and the path written down" },
+  { title: "Can go global", question: "Does the same customer exist abroad, and does the degree-1 product travel?", proof: "Counts in 2+ other countries; country rules kept to a module" },
 ];
 
 export const WEDGE_EXAMPLES = ["Toast: payments → restaurant software", "ServiceTitan: dispatch → trades software", "Veeva: pharma CRM → industry cloud"];
@@ -134,13 +143,13 @@ export const SIGNALS = [
 ] as const;
 
 export const PROCESS = [
-  { title: "Pick the group", body: "India groups paying ₹2,000+/month" },
-  { title: "Collect", body: "node run.mjs <group> — 7 platforms, ~40 min" },
+  { title: "Pick the group", body: "Pays ₹2,000+/month; also exists abroad" },
+  { title: "Collect", body: "node run.mjs <group>: 7 platforms, ~40 min" },
+  { title: "Map what they pay for", body: "Every vendor, consultant, CA, outsourced job: proven or guess" },
   { title: "Map the degrees", body: "Name the system, list 2nd/3rd-degree pains" },
-  { title: "Filter", body: "3+ platforms, tied to cash or compliance" },
-  { title: "Score", body: "Weighted rubric, out of 100" },
-  { title: "Check the math", body: "Customers needed for ₹50 Cr/year" },
-  { title: "Validate", body: "5 buyer conversations" },
+  { title: "Pick wedge candidates", body: "Where a paid job meets a severe pain (3+ platforms)" },
+  { title: "Gates, then score", body: "Four gates, then the weighted rubric" },
+  { title: "Validate, no pitch", body: "10 calls: what do you pay outsiders for today?" },
   { title: "Record", body: "Candidates table and change log" },
 ];
 
@@ -329,6 +338,21 @@ export const CANDIDATES: Candidate[] = [
     statusNote: "Global-first (India too small)",
   },
   {
+    group: "Small lenders (NBFCs, co-op banks)",
+    firstDegree: "Core banking / loan systems (Nucleus, Infrasoft, Finacle…); NUCFDC shared platform",
+    wedge: "KYC cleanup and upload to the central KYC registry",
+    degree: 2,
+    cashLink: "RBI fines and public naming avoided",
+    wedgePrice: 25_000,
+    expandedPrice: 1_00_000,
+    expansion: "+ credit-bureau files, RBI checks, then their loan system",
+    groupSize: 9_000,
+    groupSizeLabel: "~9K (estimate)",
+    evidence: ["RBI fined 367 small lenders in 2025–26, 36% for KYC", "CKYC upload vendors already sell to lenders", "Same lender types abroad: Indonesia ~1,345, Nigeria ~785, Kenya ~176"],
+    status: "conditional",
+    statusNote: "Researching: confirm what they pay for today",
+  },
+  {
     group: "CA firms",
     firstDegree: "Practice management (Zoho, ICAI entering)",
     wedge: "Client status and document collection",
@@ -359,4 +383,8 @@ export const CHANGELOG = [
   { date: "2026-11-02", text: "Private colleges added: accreditation evidence desk (₹20,000 → ₹40,000/month); research more, since staff evidence is thin and compliance interest is falling" },
   { date: "2026-11-03", text: "Freight forwarders & customs brokers added: client status and charges portal (₹10,000 → ₹25,000/month); below target math in India, viable only as a global product" },
   { date: "2026-11-03", text: "Pharma & nutraceutical manufacturers added: GMP compliance desk (₹15,000 → ₹35,000/month; $500 → $1,200 global); global-first" },
+  { date: "2026-11-05", text: "Willingness-to-pay test added: does anyone already pay a service or tool for exactly this task? 25% of the idea score" },
+  { date: "2026-11-06", text: "MSME receivables dropped: 25 factories emailed, no replies; nobody pays for this alone" },
+  { date: "2026-12-07", text: "Real estate milestone desk: hard to reach ₹50 Cr a year from this idea and group. Small lenders (NBFCs, co-op banks) added" },
+  { date: "2026-12-12", text: "Method changed: the wedge must be a job the customer already pays for today. Four gates before scoring (paid for today, ₹50 Cr math, leads to degree 1, can go global); a \"map what they pay for\" step and no-pitch calls added. Small-lender wedge moved to KYC cleanup and upload" },
 ];

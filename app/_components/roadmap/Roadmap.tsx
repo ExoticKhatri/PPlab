@@ -2,7 +2,7 @@
 
 import type { ReactNode } from "react";
 import type { IdeaStatus, Step } from "./roadmap-data";
-import { CHOOSER, CHOOSER_TESTS, DID, IDEA_STATUS, LADDER, LESSONS, NEXT, STEPS, UPDATED } from "./roadmap-data";
+import { CHOOSER, CHOOSER_TESTS, DID, GATE_COUNT, IDEA_STATUS, LADDER, LESSONS, NEXT, STEPS, UPDATED } from "./roadmap-data";
 
 const STATUS_TONE: Record<IdeaStatus["status"], string> = {
   researching: "border-sky-300/40 bg-sky-300/10 text-sky-200",
@@ -108,12 +108,15 @@ function CurrentStepDetail() {
       </Card>
       <Card title="Choosing the wedge to test" wide>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[34rem] text-left text-xs">
+          <table className="w-full min-w-[44rem] text-left text-xs">
             <thead>
               <tr className="text-white/40">
                 <th className="py-1.5 pr-2 font-normal">Idea</th>
-                {CHOOSER_TESTS.map((t) => (
-                  <th key={t} className="px-2 py-1.5 text-center font-normal">{t}</th>
+                {CHOOSER_TESTS.map((t, n) => (
+                  <th key={t} className={`px-2 py-1.5 text-center font-normal ${n < GATE_COUNT ? "text-white/70" : ""}`}>
+                    {t}
+                    {n < GATE_COUNT && <span className="block text-[9px] uppercase tracking-wide text-emerald-300/60">gate</span>}
+                  </th>
                 ))}
               </tr>
             </thead>
@@ -131,7 +134,7 @@ function CurrentStepDetail() {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs text-white/45">Only the real estate desk passes all four today, so it is the first test.</p>
+        <p className="mt-3 text-xs text-white/45">The first four are gates: an idea must pass all of them. Small lenders is the only one that does today (global and by-hand still weak); real estate fails the ₹50 Cr gate.</p>
       </Card>
       <Card title="Next actions" wide>
         <ol className="space-y-2">
