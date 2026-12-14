@@ -4,11 +4,11 @@
 import type { IdeaDetail } from "./details";
 
 export const SMALL_LENDERS: IdeaDetail = {
-  status: "Researching",
-  updated: "2026-12-12",
+  status: "Parked: wedge is India-only",
+  updated: "2026-12-14",
   factsAdded: "2026-12-07",
   summary:
-    "Small lenders (urban co-operative banks with deposits under ₹1,000 Cr and base-layer NBFCs) are fully regulated by the RBI but have no compliance department: the RBI requires a Chief Compliance Officer only from bigger lenders. The RBI fined 367 small lenders in 2025–26, naming each one and the breach; more than a third were for KYC failures such as late uploads to the central KYC registry. The offer: a compliance desk that checks their own data against the RBI rules they are most often fined for, fixes the gaps and keeps the deadlines, done by hand first and then as software; later their loan system. The fines and the deadlines are proven; that they will pay us to fix them is not. The biggest risk: the co-op banks' new national body (NUCFDC) is rolling out a shared \"Bank in a Box\" that includes compliance, and ~650 banks have joined.",
+    "Parked on 14 Dec 2026: the wedge (KYC / RBI compliance) works only in India, so it fails our rule that the wedge must not be India-exclusive. Small lenders (urban co-operative banks with deposits under ₹1,000 Cr and base-layer NBFCs) are fully regulated by the RBI but have no compliance department: the RBI requires a Chief Compliance Officer only from bigger lenders. The RBI fined 367 small lenders in 2025–26, naming each one and the breach; more than a third were for KYC failures such as late uploads to the central KYC registry. The offer: a compliance desk that checks their own data against the RBI rules they are most often fined for, fixes the gaps and keeps the deadlines, done by hand first and then as software; later their loan system. The fines and the deadlines are proven; that they will pay us to fix them is not. The biggest risk: the co-op banks' new national body (NUCFDC) is rolling out a shared \"Bank in a Box\" that includes compliance, and ~650 banks have joined.",
   sections: [
     {
       id: "offer",

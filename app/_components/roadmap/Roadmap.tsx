@@ -134,7 +134,7 @@ function CurrentStepDetail() {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs text-white/45">The first four are gates: an idea must pass all of them. Small lenders is the only one that does today (global and by-hand still weak); real estate fails the ₹50 Cr gate.</p>
+        <p className="mt-3 text-xs text-white/45">The first four are gates: an idea must pass all of them. Pharma GMP and freight forwarders pass all four on earlier research; every India-compliance wedge (small lenders, real estate, exporters) fails the worldwide gate.</p>
       </Card>
       <Card title="Next actions" wide>
         <ol className="space-y-2">

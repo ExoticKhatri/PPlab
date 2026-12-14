@@ -11,7 +11,7 @@ export interface Step {
   points?: string[];
 }
 
-export const UPDATED = "2026-12-12";
+export const UPDATED = "2026-12-14";
 
 export const STEPS: Step[] = [
   {
@@ -21,26 +21,27 @@ export const STEPS: Step[] = [
     summary: "₹50 Cr of revenue a year (≈ ₹4.17 Cr a month) from a stable business, built as a SaaS product.",
     points: [
       "High-paying business groups only: a cheap ticket needs a huge share of the market.",
-      "Global later: India is the proving ground, but the product we grow into must also sell in other countries.",
+      "Worldwide from the wedge: the first product must already be a job customers in many countries pay for; it cannot be India-only.",
       "Research before building; no money spent until a test justifies it.",
       "Personal data stays out of the repo; no captchas bypassed; every change pushed.",
     ],
   },
   {
     id: "strategy",
-    title: "Strategy: a paid-for wedge, then degree 1, then global",
+    title: "Strategy: a paid-for, worldwide wedge, then degree 1",
     status: "done",
-    summary: "Enter with a job the customer already pays someone for today (degree 2), do it better, expand into the system the business runs on (degree 1), then take that system to other countries.",
+    summary: "Enter with a job customers already pay for, in many countries (degree 2); do it better; expand into the system the business runs on (degree 1); sell both worldwide.",
     points: [
-      "Not a problem we found plus a service we invented: start from what they already buy.",
-      "Four gates before any test: paid for today, ₹50 Cr math, leads to degree 1, can go global.",
+      "Rule 1: the idea must be expandable to ₹50 Cr a year.",
+      "Rule 2: the wedge is a job customers already pay for, and products for it exist.",
+      "Rule 3: the wedge is not India-exclusive; a job tied to one country's regulator (RERA, RBI, GST) fails.",
     ],
   },
   {
     id: "wedge",
     title: "Pick the industry and the wedge",
     status: "current",
-    summary: "Find the job they already pay for, inside a group big enough for ₹50 Cr and present abroad. Current group: small lenders (NBFCs, co-op banks).",
+    summary: "Find a wedge that passes all three rules. Small lenders parked on 14 Dec (India-only wedge); next group to be picked from the shortlist below.",
   },
 ];
 
@@ -53,6 +54,7 @@ export const DID: string[] = [
   "Real estate milestone desk chosen to test: the developer pays, the CA is a partner; workflows mapped; leads built from MahaRERA's live data; call guide written. Then found too small for ₹50 Cr (7 Dec).",
   "Small lenders researched (7–9 Dec): 466 RBI penalty notices, all collectors, offer, workflow and tools mapped.",
   "Method changed (12 Dec): the wedge must be a job they already pay for; four gates added to the selection guide.",
+  "Rule tightened (14 Dec): the wedge itself must work worldwide. Small lenders parked: its KYC / RBI wedge is India-only.",
 ];
 
 export interface IdeaStatus {
@@ -62,7 +64,7 @@ export interface IdeaStatus {
 }
 
 export const IDEA_STATUS: IdeaStatus[] = [
-  { idea: "Small lenders: RBI-compliance desk → loan system", status: "researching", why: "RBI fined 367 small lenders in 2025–26 (36% for KYC). Wedge moved to KYC cleanup and upload, which lenders already buy from vendors; ₹50 Cr as their loan system (~420 lenders at ₹1 lakh/month); same lenders exist in Indonesia, Nigeria, Kenya. Risk: NUCFDC's shared platform for co-op banks" },
+  { idea: "Small lenders: RBI-compliance desk → loan system", status: "parked", why: "Parked 14 Dec 2026: the wedge (KYC / RBI compliance) is India-only, so it fails the worldwide rule. Research kept: RBI fined 367 small lenders in 2025–26 (36% for KYC); ₹50 Cr only as their loan system" },
   { idea: "Real estate milestone desk", status: "below target", why: "Hard to make ₹50 Cr from this idea and group: subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 developers plus home-loan referrals, while the best-funded rival adds ~40 developers a year. Still the best-validated wedge" },
   { idea: "Exporters' compliance desk", status: "backup", why: "Paid for alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who is struggling" },
   { idea: "College admissions CRM", status: "crowded", why: "Colleges pay ₹9.8 lakh/yr to Meritto; needs a sharp angle such as small colleges" },
@@ -80,7 +82,7 @@ export const LESSONS: string[] = [
   "A specific fact about their business beats a pitch.",
   "Check the ₹50 Cr math against market evidence early: an idea can pass every validation test and still be too small for the goal (real estate, Dec 2026).",
   "Enter through a job they already pay for: a proven pain plus an invented service is still a guess (small lenders, Dec 2026). Ask \"what do you pay outsiders for today?\" first.",
-  "Plan for global from the start: compliance wedges rarely travel (each country has its own regulator); the degree-1 product must.",
+  "The wedge itself must work worldwide: compliance tied to one regulator (RBI, RERA, GST) fails even when the later system could travel (small lenders, Dec 2026).",
 ];
 
 export const LADDER: { rung: string; what: string; proof: string }[] = [
@@ -94,21 +96,21 @@ export const LADDER: { rung: string; what: string; proof: string }[] = [
 type Check = boolean | "weak";
 
 export const CHOOSER: { idea: string; checks: [Check, Check, Check, Check, Check, Check] }[] = [
-  { idea: "Small lenders: KYC cleanup → loan system", checks: [true, true, true, "weak", true, "weak"] },
+  { idea: "Pharma & nutraceutical GMP desk", checks: [true, true, true, true, true, "weak"] },
+  { idea: "Freight forwarders: status and charges portal", checks: [true, true, true, true, "weak", "weak"] },
+  { idea: "Small lenders: KYC cleanup → loan system", checks: [true, true, true, false, true, "weak"] },
   { idea: "Real estate milestone desk", checks: [true, false, true, false, true, true] },
-  { idea: "Exporters' compliance desk", checks: [true, "weak", true, "weak", "weak", true] },
+  { idea: "Exporters' compliance desk", checks: [true, "weak", true, false, "weak", true] },
   { idea: "College admissions CRM", checks: [true, "weak", true, "weak", "weak", "weak"] },
 ];
 
 // The first four are gates (must pass); the last two make the test fast.
-export const CHOOSER_TESTS = ["Paid for today", "₹50 Cr math", "Leads to degree 1", "Can go global", "Public trigger", "Deliverable by hand"];
+export const CHOOSER_TESTS = ["Paid for today", "₹50 Cr math", "Leads to degree 1", "Wedge works worldwide", "Public trigger", "Deliverable by hand"];
 export const GATE_COUNT = 4;
 
 export const NEXT: string[] = [
-  "Map what small lenders already pay for: core and loan software, CKYC upload vendors, CA compliance packages, auditors, credit bureaus; price and proof for each.",
-  "Check NUCFDC's Bank in a Box (which compliance jobs, what price) before calling any co-op bank.",
-  "Build the call list: fined small NBFCs first; public contacts only, kept out of git.",
-  "10 no-pitch calls: \"What do you pay outsiders for today? Who does your KYC uploads, what goes wrong, what does it cost?\"",
-  "Pick the wedge from their answers (KYC cleanup and upload is the lead candidate); do one job by hand, then ask for payment. Decide by 26 Dec 2026.",
-  "Global check: confirm the loan-system need in one country abroad (Indonesia's BPRs or Nigeria's microfinance banks).",
+  "Pick the next group from ideas that pass all three rules (pharma GMP and freight forwarders pass on earlier research).",
+  "Map what that group already pays for, worldwide: products, prices, countries; proven vs guess.",
+  "Deep dive on the chosen wedge: the problem, how they handle it today, their tools and everything else they use, with dates on every fact.",
+  "10 no-pitch calls (India first, then one other country) before building anything.",
 ];

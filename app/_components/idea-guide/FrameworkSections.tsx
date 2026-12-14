@@ -98,7 +98,7 @@ export function ApproachesSection({ index }: { index: number }) {
       <div className="mt-5 grid items-center gap-5 rounded-3xl border border-white/10 bg-white/[0.02] p-6 lg:grid-cols-[1.3fr_1fr]">
         <WedgeDiagram />
         <div>
-          <p className="text-sm font-medium text-white">A good wedge has four properties</p>
+          <p className="text-sm font-medium text-white">A good wedge has five properties</p>
           <ol className="mt-3 space-y-2">
             {WEDGE_PROPERTIES.map((p, i) => (
               <li key={p} className="flex gap-3 text-sm text-white/65">

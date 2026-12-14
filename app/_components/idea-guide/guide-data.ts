@@ -90,7 +90,8 @@ export const WEDGE_PROPERTIES = [
   "Already paid for today: someone in the group already pays a vendor, consultant or staff member for exactly this job",
   "Severe, frequent pain, ideally tied to cash or compliance",
   "No switching: works alongside the current system and data",
-  "An expand path: its data leads toward the full system, and that system can sell in other countries",
+  "An expand path: its data leads toward the full system",
+  "Works worldwide: the same job is done and paid for in many countries, not tied to one country's regulator",
 ];
 
 // Gates: an idea must pass all four before it is scored or tested.
@@ -98,7 +99,7 @@ export const GATES = [
   { title: "Paid for today", question: "Does someone in the group already pay for exactly this job?", proof: "Vendors or consultants with customers, public prices, job posts, buyers saying what they pay" },
   { title: "₹50 Cr math", question: "At the price after expansion, are the customers needed under ~5% of the group?", proof: "The target table with a sourced group count" },
   { title: "Leads to degree 1", question: "Does the wedge's data lead into the system they run on?", proof: "The degree-1 system named and the path written down" },
-  { title: "Can go global", question: "Does the same customer exist abroad, and does the degree-1 product travel?", proof: "Counts in 2+ other countries; country rules kept to a module" },
+  { title: "Wedge works worldwide", question: "Is the wedge itself a job customers in many countries do and pay for?", proof: "Products for this job sold in 2+ other countries; country rules only a small module" },
 ];
 
 export const WEDGE_EXAMPLES = ["Toast: payments → restaurant software", "ServiceTitan: dispatch → trades software", "Veeva: pharma CRM → industry cloud"];
@@ -349,8 +350,8 @@ export const CANDIDATES: Candidate[] = [
     groupSize: 9_000,
     groupSizeLabel: "~9K (estimate)",
     evidence: ["RBI fined 367 small lenders in 2025–26, 36% for KYC", "CKYC upload vendors already sell to lenders", "Same lender types abroad: Indonesia ~1,345, Nigeria ~785, Kenya ~176"],
-    status: "conditional",
-    statusNote: "Researching: confirm what they pay for today",
+    status: "below",
+    statusNote: "Parked: the wedge is India-only (RBI / CKYC)",
   },
   {
     group: "CA firms",
@@ -387,4 +388,5 @@ export const CHANGELOG = [
   { date: "2026-11-06", text: "MSME receivables dropped: 25 factories emailed, no replies; nobody pays for this alone" },
   { date: "2026-12-07", text: "Real estate milestone desk: hard to reach ₹50 Cr a year from this idea and group. Small lenders (NBFCs, co-op banks) added" },
   { date: "2026-12-12", text: "Method changed: the wedge must be a job the customer already pays for today. Four gates before scoring (paid for today, ₹50 Cr math, leads to degree 1, can go global); a \"map what they pay for\" step and no-pitch calls added. Small-lender wedge moved to KYC cleanup and upload" },
+  { date: "2026-12-14", text: "Gate 4 tightened: the wedge itself must work worldwide, not only the later system. Small lenders parked (KYC / RBI wedge is India-only)" },
 ];
