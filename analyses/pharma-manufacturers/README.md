@@ -10,7 +10,7 @@
 - YouTube: 183 videos, 4,565 comments
 - Competitor pricing: 15 vendors, prices published by 5
 - Play Store: 35 apps (off-target)
-- Google Maps: **still running**; added when it finishes
+- Google Maps: 743 listings from 27 searches; 315 places read with 1,309 reviews (stopped early on purpose: too slow)
 
 ## 1. The group
 
@@ -68,7 +68,7 @@ Drug, API, supplement and cosmetic manufacturers that must follow GMP. Every pla
 
 ## 6. Data gaps
 
-- **Google Maps** still running (pharma and supplement makers in Baddi, Ahmedabad, Hyderabad, Vadodara, Aurangabad, New Jersey, Utah, Southern California, Ireland).
+- **Google Maps** stopped at 315 of 600 places (supplement-maker searches have lists only). Maps shows 83% of plants have a website (India 77%, abroad 95%) and owners reply to 19% of reviews; low reviews are about orders, payments and delivery from third-party manufacturers, not quality systems. Use it as a call list, not for sizing.
 - **Reddit** stopped early on rate limits (41 of up to 120 threads); re-run later to resume.
 - **Job-site scan** (Naukri for QA, QMS, document control, CSV roles) runs after Maps; US/EU job counts by web search.
 - **Prices:** Matrix One, Veeva QuickVault, MasterControl, AmpleLogic and Caliber are not public.
