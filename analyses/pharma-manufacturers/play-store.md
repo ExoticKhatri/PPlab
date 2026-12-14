@@ -1,6 +1,6 @@
-# Google Play Store — Pharma & nutraceutical manufacturers (India + global)
+# Google Play Store — Pharma, API & supplement manufacturers (global, eQMS / GMP quality-records focus)
 
-Collected 2026-11-03 · store: IN / en · 35 apps (8 dropped) · 9417 reviews fetched · 2041 complaints (≤3★)
+Collected 2026-12-14 · store: IN / en · 35 apps (8 dropped) · 13601 reviews fetched · 4188 complaints (≤3★)
 
 Raw data: `raw/play-store/apps.json`, `raw/play-store/reviews.json`
 
@@ -8,130 +8,130 @@ Raw data: `raw/play-store/apps.json`, `raw/play-store/reviews.json`
 
 | App | Developer | Downloads | Model | Rating | Ratings | Category | Updated |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Truemeds Pharmacy & Diagnostic | Truemeds - Healthcare & Medicine Delivery App | 10M+ | Free | 4.5 | 6,30,460 | Medical | 2026-10-28 |
-| Pharmarack-Retailer 2.0 | Pharmarack Technologies Pvt Ltd | 100K+ | Free | 4.4 | 26,923 | MEDICAL | 2026-11-01 |
+| All Document Reader - One Read | Simple Design Ltd. | 50M+ | Free · IAP ₹1,000.00 - ₹4,150.00 per item · ads | 4.8 | 9,14,544 | Productivity | 2026-11-19 |
+| Truemeds Pharmacy & Diagnostic | Truemeds - Healthcare & Medicine Delivery App | 10M+ | Free | 4.5 | 6,47,995 | Medical | 2026-12-07 |
+| All Document Reader & Viewer | EZTech Apps | 10M+ | Free · IAP ₹900.00 - ₹5,800.00 per item · ads | 4.1 | 1,21,856 | Productivity | 2026-10-30 |
+| All Document Reader & Viewer | SaffronTech | 10M+ | Free · IAP ₹50.00 - ₹1,250.00 per item · ads | 4.5 | 1,00,830 | Productivity | 2026-09-26 |
+| OpenDocument Reader - view ODT | Stefl und Taschauer OG | 5M+ | Free · IAP ₹110.00 - ₹490.00 per item · ads | 4.5 | 67,302 | Productivity | 2026-12-12 |
+| Pharmarack-Retailer 2.0 | Pharmarack Technologies Pvt Ltd | 100K+ | Free | 4.5 | 27,914 | MEDICAL | 2026-11-16 |
 | ESC Pocket Guidelines | European Society of Cardiology | 100K+ | Free · ads | 4.8 | 8,676 | Medical | 2026-09-01 |
-| IPO GMP Watch: Allotment | InnovationStudio | 50K+ | Free · IAP ₹40.00 - ₹500.00 per item · ads | 4.7 | 4,233 | Finance | 2026-09-19 |
-| Runo Call Management CRM | Rutakshi Technologies Private Limited | 100K+ | Free | 4.9 | 2,548 | Business | 2026-10-26 |
-| NCCN Guidelines® | National Comprehensive Cancer Network (NCCN) | 100K+ | Free | 4.6 | 1,594 | Medical | 2026-10-15 |
-| Pharmaguideline | Pharmaguideline | 100K+ | Free · ads | 4.5 | 1,579 | Education | 2023-08-22 |
-| Pharmacy Medical Store Billing | LocalWell Healthtech Pvt Ltd | 100K+ | Free | 4.2 | 1,544 | Business | 2026-10-29 |
-| IPO Trend: IPO Allotment & GMP | IPO Trend | 100K+ | Free | 4.4 | 1,277 | Finance | 2026-09-21 |
-| eVitalRx : Pharmacy Software | Equality Healthcare Pvt. Ltd. | 100K+ | Free | 4.2 | 1,261 | Medical | 2026-10-27 |
-| Pharmarack - Distributor 2.0 | Pharmarack Technologies Pvt Ltd | 10K+ | Free | 3.9 | 1,254 | MEDICAL | 2026-10-29 |
-| IPO Master: Allotment, IPO GMP | Urtiqa Softwares LLP | 10K+ | Free | 4.6 | 878 | Finance | 2026-09-10 |
-| GoAudits Inspections & Audits | GoAudits | 100K+ | Free | 4.8 | 750 | Business | 2026-10-01 |
-| Pharma Sapience India Online | Education Root Media | 50K+ | Free | 4.8 | 680 | EDUCATION | 2026-09-04 |
-| ACP Clinical Guidelines | American College of Physicians | 100K+ | Free | 2.8 | 636 | Medical | 2026-10-28 |
-| AMS ERP | SparkIT Techno Solutions Pvt. Ltd. | 100K+ | Free | 3.9 | 596 | Education | 2026-06-17 |
-| AlignBooks: ERP & Accounting | Align Info Solutions Pvt. Ltd. | 10K+ | Free | 4.3 | 555 | Business | 2026-11-02 |
-| Clinical Practice Guidelines | Endocrine Society | 10K+ | Free | 4.7 | 524 | Medical | 2024-03-04 |
-| SSMS - School ERP Software | Amsoft IT Solution | 50K+ | Free | 4.6 | 406 | Education | 2026-08-03 |
-| PharmaNxt - Pharmacy Helpline | Marg ERP Limited | 10K+ | Free · ads | 3.6 | 320 | Medical | 2026-10-31 |
-| Basic Manufacturing Process | Engineering Wale Baba | 10K+ | Free · IAP ₹150.00 - ₹1,450.00 per item · ads | 3.2 | 296 | Communication | 2026-09-21 |
-| Pharma Drug Classification | Clean Tec | 10K+ | Free · ads | 3.8 | 247 | Education | 2025-05-29 |
-| ePharmacy | AMNIL Technologies | 100K+ | Free | 3.0 | 223 | Medical | 2026-06-04 |
-| ERPNext Mobile | CodesSoft | 10K+ | Free · ads | 3.8 | 161 | Business | 2026-10-08 |
-| Book With Teachers- D Pharma | Fast Source LLP | 10K+ | Free | 4.0 | 159 | Education | 2025-08-12 |
-| Pharmoice: Pharma GST Billing | Ova Animations | 5K+ | Free · IAP ₹6.00 - ₹700.00 per item · ads | 4.4 | 134 | Productivity | 2026-10-24 |
-| Pharmajini-Medical Representa. | Pharmajini | 10K+ | Free | 3.9 | 132 | Tools | 2026-09-13 |
+| ONLYOFFICE Documents | Ascensio System SIA | 1M+ | Free | 4.0 | 6,415 | Productivity | 2026-10-26 |
+| All Document Reader 2026 | Brain Trust | 1M+ | Free · IAP ₹2,000.00 per item · ads | 4.6 | 5,537 | Productivity | 2026-10-15 |
+| All Document Reader & Viewer | Galaxy studio apps | 1M+ | Free · IAP ₹90.00 - ₹9,000.00 per item · ads | 4.7 | 5,445 | Productivity | 2026-10-13 |
+| Document Editor:Word,Sheet,PDF | Palmmob Inc. | 1M+ | Free · IAP ₹160.00 - ₹2,950.00 per item | 3.1 | 5,183 | Productivity | 2026-12-08 |
+| Zoho Writer - Document Editor | Zoho Corporation | 500K+ | Free | 4.3 | 4,309 | Productivity | 2026-12-03 |
+| MyDocs : Documents Organizer | Opale Mobile | 100K+ | Free · IAP ₹180.00 per item · ads | 4.5 | 3,538 | Tools | 2025-12-08 |
+| Pulse - Audits & Inspections | Pulse Business Solutions Inc | 50K+ | Free | 4.7 | 3,427 | Business | 2026-12-08 |
+| Document Reader & Manager | Apps for Anybody | 1M+ | Free · IAP ₹380.00 - ₹5,100.00 per item · ads | 3.7 | 2,441 | Business | 2026-07-31 |
+| NCCN Guidelines® | National Comprehensive Cancer Network (NCCN) | 100K+ | Free | 4.6 | 1,603 | Medical | 2026-12-01 |
+| Pharmaguideline | Pharmaguideline | 100K+ | Free · ads | 4.5 | 1,578 | Education | 2023-08-22 |
+| Pharmarack - Distributor 2.0 | Pharmarack Technologies Pvt Ltd | 10K+ | Free | 4.3 | 1,455 | MEDICAL | 2026-12-02 |
+| AHA Guidelines On-the-Go | American Heart Association, Inc | 100K+ | Free | 4.6 | 1,222 | Medical | 2024-07-15 |
+| Document Keeper - Save Docs | Lilly Inc Pvt Ltd | 50K+ | Free · IAP ₹10.00 - ₹220.00 per item · ads | 4.3 | 1,114 | Productivity | 2025-08-12 |
+| DOCUMENT MANAGEMENT SYSTEM-DMS | ICICI Life Insurance Limited | 50K+ | Free | 3.2 | 1,106 | Finance | 2026-12-05 |
+| OpenDocument Reader Pro | Stefl und Taschauer OG | 5K+ | Paid ₹1,500.00 | 3.7 | 820 | Business | 2026-12-06 |
+| Inspection checklist audit app | Checkbuster | 100K+ | Free | 3.3 | 388 | Business | 2026-09-11 |
 | QCS : Queue Management System | Opale Mobile | 10K+ | Free | 4.1 | 130 | PRODUCTIVITY | 2026-05-09 |
-| TRIZ crossover QMS | Matej Biberovic | 10K+ | Free | 4.4 | 86 | Education | 2025-07-27 |
-| Quality Management | Intelitech | 10K+ | Free · ads | 4.5 | 72 | Education | 2026-07-16 |
+| Quality Management | Intelitech | 10K+ | Free · ads | 4.5 | 73 | Education | 2026-07-16 |
+| CMS Audit | CMS INFO SYSTEMS | 5K+ | Free | 3.8 | 55 | BUSINESS | 2026-09-21 |
 | Total Quality Management : TQM | Engineering Wale Baba | 1K+ | Free · IAP ₹150.00 - ₹1,050.00 per item · ads | 3.5 | 52 | Communication | 2026-10-07 |
-| Total Quality Management Quiz | Sana Edutech | 1K+ | Free · IAP ₹100.00 - ₹500.00 per item · ads | 4.5 | 46 | Education | 2023-09-11 |
-| ICH Guidelines\|Pharmaceutical | Front Brighter | 1K+ | Free · ads | 3.7 | 25 | Education | 2025-04-21 |
-| Pharmahopers B2B Marketplace | WebHopers | 5K+ | Free | 4.3 | 18 | BUSINESS | 2026-09-30 |
-| Audit360° Pro | Sumeru Technology Solutions Pvt Ltd | 1K+ | Free | 3.9 | 17 | Finance | 2026-08-21 |
+| Total Quality Management Quiz | Sana Edutech | 1K+ | Free · IAP ₹100.00 - ₹500.00 per item · ads | 4.5 | 48 | Education | 2023-09-11 |
+| EQMS Haryana | NIC Hisar - Haryana | 5K+ | Free | 3.0 | 40 | Productivity | 2024-07-11 |
+| ICH Guidelines\|Pharmaceutical | mahesh bhuva | 1K+ | Free · ads | 3.7 | 25 | Education | 2026-12-14 |
+| Pharma Cure | PHARMA CURE | 100+ | Free · IAP | 4.9 | 23 | HEALTH_AND_FITNESS | 2026-10-19 |
+| Auditing | Softecks | 5K+ | Free · IAP ₹200.00 per item · ads | 1.9 | 19 | Education | 2026-07-05 |
+| Audit360° Pro | Sumeru Technology Solutions Pvt Ltd | 1K+ | Free | 3.9 | 18 | Finance | 2026-12-03 |
+| Pharmahopers B2B Marketplace | WebHopers | 10K+ | Free | 4.3 | 18 | BUSINESS | 2026-12-08 |
+| QMS | NRIDA | 1K+ | Free | 4.2 | 10 | Tools | 2026-09-15 |
 
 ## Business models
 
-- Free: 35 · Paid upfront: 0
-- With in-app purchases: 5 · With ads: 12
+- Free: 34 · Paid upfront: 1
+- With in-app purchases: 14 · With ads: 16
 
 ## Reviews per app
 
 | App | Reviews fetched | Complaints | Complaint share | 1★ share (all-time) |
 | --- | --- | --- | --- | --- |
 | ICH Guidelines\|Pharmaceutical | 20 | 8 | 40% | 25% |
+| DOCUMENT MANAGEMENT SYSTEM-DMS | 324 | 180 | 56% | 41% |
 | Quality Management | 12 | 2 | 17% | 0% |
 | QCS : Queue Management System | 21 | 4 | 19% | — |
 | Total Quality Management : TQM | 11 | 5 | 45% | 16% |
 | Total Quality Management Quiz | 11 | 0 | 0% | 0% |
+| QMS | 3 | 0 | 0% | 10% |
 | Pharmaguideline | 507 | 44 | 9% | 3% |
-| eVitalRx : Pharmacy Software | 788 | 109 | 14% | 14% |
-| TRIZ crossover QMS | 15 | 0 | 0% | 0% |
+| Inspection checklist audit app | 24 | 7 | 29% | 17% |
+| CMS Audit | 19 | 8 | 42% | — |
+| EQMS Haryana | 18 | 11 | 61% | 38% |
+| Pharma Cure | 19 | 0 | 0% | — |
+| Auditing | 3 | 0 | 0% | 78% |
+| Audit360° Pro | 6 | 3 | 50% | 18% |
 | Pharmahopers B2B Marketplace | 7 | 0 | 0% | — |
-| Audit360° Pro | 6 | 3 | 50% | 19% |
-| Truemeds Pharmacy & Diagnostic | 1000 | 180 | 18% | 5% |
-| Pharmarack-Retailer 2.0 | 1000 | 398 | 40% | — |
+| All Document Reader - One Read | 1000 | 64 | 6% | 2% |
+| Truemeds Pharmacy & Diagnostic | 1000 | 218 | 22% | 5% |
+| All Document Reader & Viewer | 1000 | 275 | 28% | 12% |
+| All Document Reader & Viewer | 1000 | 106 | 11% | 6% |
+| OpenDocument Reader - view ODT | 1000 | 463 | 46% | 6% |
+| Pharmarack-Retailer 2.0 | 1000 | 389 | 39% | — |
 | ESC Pocket Guidelines | 662 | 309 | 47% | 0% |
-| IPO GMP Watch: Allotment | 351 | 49 | 14% | 3% |
-| Runo Call Management CRM | 1000 | 19 | 2% | 2% |
+| ONLYOFFICE Documents | 999 | 488 | 49% | 13% |
+| All Document Reader 2026 | 574 | 93 | 16% | 6% |
+| All Document Reader & Viewer | 547 | 90 | 16% | 2% |
+| Document Editor:Word,Sheet,PDF | 1000 | 434 | 43% | 44% |
+| Zoho Writer - Document Editor | 1000 | 409 | 41% | 8% |
+| MyDocs : Documents Organizer | 378 | 54 | 14% | 3% |
+| Pulse - Audits & Inspections | 209 | 32 | 15% | 4% |
+| Document Reader & Manager | 356 | 123 | 35% | 25% |
 | NCCN Guidelines® | 230 | 88 | 38% | 3% |
-| Pharmacy Medical Store Billing | 870 | 110 | 13% | 14% |
-| IPO Trend: IPO Allotment & GMP | 512 | 79 | 15% | 6% |
-| Pharmarack - Distributor 2.0 | 129 | 67 | 52% | — |
-| IPO Master: Allotment, IPO GMP | 94 | 12 | 13% | 3% |
-| GoAudits Inspections & Audits | 215 | 35 | 16% | 0% |
-| Pharma Sapience India Online | 217 | 13 | 6% | — |
-| ACP Clinical Guidelines | 90 | 55 | 61% | 45% |
-| AMS ERP | 316 | 84 | 27% | 19% |
-| AlignBooks: ERP & Accounting | 370 | 119 | 32% | 16% |
-| Clinical Practice Guidelines | 32 | 2 | 6% | 2% |
-| SSMS - School ERP Software | 263 | 14 | 5% | 5% |
-| PharmaNxt - Pharmacy Helpline | 148 | 46 | 31% | 24% |
-| Basic Manufacturing Process | 70 | 31 | 44% | 27% |
-| Pharma Drug Classification | 65 | 15 | 23% | 12% |
-| ePharmacy | 90 | 52 | 58% | 38% |
-| ERPNext Mobile | 64 | 36 | 56% | 13% |
-| Book With Teachers- D Pharma | 87 | 14 | 16% | 19% |
-| Pharmoice: Pharma GST Billing | 79 | 14 | 18% | 7% |
-| Pharmajini-Medical Representa. | 65 | 25 | 38% | 18% |
+| Pharmarack - Distributor 2.0 | 150 | 76 | 51% | — |
+| AHA Guidelines On-the-Go | 203 | 134 | 66% | 6% |
+| Document Keeper - Save Docs | 221 | 39 | 18% | 7% |
+| OpenDocument Reader Pro | 67 | 32 | 48% | 26% |
 
 ## Most-upvoted complaints
 
+- **Document Editor:Word,Sheet,PDF** · 1★ · 👍134 — “👎👎 This is a waste of time. I edited my document only to realize I can't share or export until I subscribed. They should at least make it clear the app isn't free.”
+- **OpenDocument Reader - view ODT** · 1★ · 👍123 — “I've been using libre for years on my PC and just re-downloaded the app to edit and sign an official application and the download file option does not work. Opening the edited file from one drive removes all previously applied text to the appropriate boxes. I see no option to cr…”
+- **OpenDocument Reader - view ODT** · 1★ · 👍110 — “Why do some people people rate crappy aps so highly. This app is a dog. Its almost impossible to use. They are desperately trying to monetize it and its just horrible. I have a large Android Note 8 and I can hardly see the document with all the incessant popups, ads, support pop…”
+- **Document Reader & Manager** · 1★ · 👍108 — “I just paid for it the full price £6.49 for 20 years in order to prevent annoying disturbing ads. I am been rubbed. Nothing has changed. I am still receiving the same disturbing annoying ads.😡 Please refund my money.”
+- **OpenDocument Reader - view ODT** · 2★ · 👍97 — “The free version has intrusive ads -- and I feel very uncomfortable trusting confidential docs to an app stuffed with adware. I'm also uncomfortable that it seems like it has cloud functions for formatting, and -- again -- not something I want in confidential docs. The pay versi…”
+- **OpenDocument Reader - view ODT** · 3★ · 👍90 — “Works, kinda, but broken. Opened an ODT file, and everything worked perfectly. Wrote about two pages into it, saved it. Found the save was name (Invalid).ODT instead of the old filename. Tried to open it with with Word for Android, and it's corrupt. Reopened it with this, and it…”
+- **All Document Reader 2026** · 3★ · 👍89 — “The app I great! But when I delete some documents I my file manager this app will still be showing them and when I try to delete or open them on the app it throws an error. I just don't like useless documents clustering on my files.”
+- **All Document Reader & Viewer** · 1★ · 👍85 — “popping up with notifications 7-8 times a day for no reason. when in use, runs 2-3 minutes of ads which are hard to switch off. works too average to keep installed when the Libre office does everything 150x better for free without advertising. easy decision to uninstall. forever”
+- **Truemeds Pharmacy & Diagnostic** · 1★ · 👍83 — “This app used to provide good service, but unfortunately, those days are gone. Now the service has become pathetic! Even after 5 days of order confirmation and successful payment, the status is still stuck at “Order received” or “Forwarded to warehouse.” Seriously, where exactly…”
 - **Pharmaguideline** · 3★ · 👍78 — “Your platform is good but remember one thing... Maximum users are respected pharma professionals who work in reputed pharmaceutical companies. Give them respect by not showing advertisements in between reading else instead of growing, you'll loose your users... It is irritating …”
-- **eVitalRx : Pharmacy Software** · 1★ · 👍56 — “Very bad experience with your support team. There are many glitches and errors in your application for which I complaint about a month ago and still no response from your team. So guys just send a email saying support staff will contact you withing 24 hours, that time never came…”
+- **AHA Guidelines On-the-Go** · 1★ · 👍74 — “Would have given it full marks except the app is buggy. The window that makes you select your role and speciality doesn't let you move from there. Occasionally it will allow you to move forward and actually look at the algorithms. The apple version of the app works fine on my iP…”
+- **All Document Reader 2026** · 3★ · 👍74 — “Good app but one issue... if you delete any file from your original file manager...then open the app ..you will still found the file that was deleted... and that can not be deleted from the app. I had to uninstall and then reinstall it to fix it. If any developer sees this msg p…”
+- **Document Editor:Word,Sheet,PDF** · 2★ · 👍73 — “It is great and all but they should try to reduce the amount of ads that they put on this app whenever i save my documents and i try to share or send it somewhere, it would refuse and tell me to first subscribe and not just any subscribe, i even have to pay money for the app bef…”
+- **ONLYOFFICE Documents** · 1★ · 👍59 — “I've had my problems with this app before, but adding AI features that I can't disable is the final nail in the coffin. Had I thought to read the patch notes, I wouldn't have updated this app. It's such a shame, too; this app so far had been the best free alternative to Google D…”
+- **Document Editor:Word,Sheet,PDF** · 1★ · 👍58 — “this app is really disgusting, full of expectations but annoying because you just waste your time writing something you'll never use. You can't download your documents without paying , neither can you share them. and paying isn't the problem, I'd pay with no complains since I ca…”
+- **Document Reader & Manager** · 1★ · 👍58 — “Not good always shows error report and some pdf files doesn't open. Not recommended and doesn't like it.”
+- **Zoho Writer - Document Editor** · 3★ · 👍57 — “I love the app, I can upload pictures, Write stories,other Amazing features. But there's one thing that I don't like, and you definitely need to fix. Might just be me but whenever I try to create a new document or open a previous one, it always says I need permission and I don't…”
+- **Truemeds Pharmacy & Diagnostic** · 1★ · 👍56 — “Update (Dec 2026): Gave this 1 star in Feb 2025 and the exact same issues remain almost two years later. Still takes 2–3 days to deliver despite high minimum order limits and packaging fees. Orders vanish from the app, support falsely marks them as cancelled by customer, and the…”
 - **ESC Pocket Guidelines** · 2★ · 👍56 — “Last update is very disappointing, the app always crash, i can't access the data After my in-app download is complete, it crashes and closes, again and again”
-- **ePharmacy** · 1★ · 👍45 — “Service and pricing has degraded. Now they charge delivery fees which was not charged before. Also they offer less discount as compared to other ones like Jevee. I switched to Jevee although had been the customer of epharmacy since long due to their deliveries delay and higher p…”
-- **ePharmacy** · 1★ · 👍44 — “The service is absolutely horrible. I ordered a product in the morning and recieved it in the evening and apparently the price had increased within that timeframe and i was not informed about this before the delivery. The price was not updated in the mail i recieved.”
-- **AlignBooks: ERP & Accounting** · 1★ · 👍35 — “Good software, useful to small business, but have many bugs, not bugs some minor problems making this software work slow, need some minor improvement, which can make it work very smoothly. But the technical department does not respond properly to it, they just say that it can't …”
-- **eVitalRx : Pharmacy Software** · 1★ · 👍33 — “Never purchase this app ..i have complain many times but still no solution..I have purchased this application but it's functions are not good for mobile..You have to add sceem details with free quantity from desktop version only not from mobile example q-4.5 / 0. 5 free qty.and …”
-- **IPO Trend: IPO Allotment & GMP** · 1★ · 👍33 — “Don't trust this app. It shows the wrong GMP. Siddhi Costpin shows 92% GMP, and another app shows 0%. It provides wrong IPO info and incomplete information.”
-- **ESC Pocket Guidelines** · 1★ · 👍33 — “Worest update ever , crashes every time I open it , can't download any guidelines , this app is not working any more , please fix it”
-- **NCCN Guidelines®** · 3★ · 👍32 — “The previous version was much better..the program is slow and many downloaded files don't open and keep saying opening error and I do not know why!!”
-- **ESC Pocket Guidelines** · 1★ · 👍29 — “The last update is the worst I lost all downloaded data.. Even the available guidelines are not complete with many missing guidelines released before 2023.. Also, the apps runs slowly with very bad experience I hope to fix this as soon as possible.. ESC pocket Guidelines app is …”
-- **ESC Pocket Guidelines** · 1★ · 👍29 — “After the latest update, the app is too slow with less guidelines to reach and decreased screen to read. It isn't usable. Before the last update it was near perfect the only downside that the complete text of the guidelines weren't available in the app.”
-- **ePharmacy** · 3★ · 👍29 — “Search function should show loading when it's loading. Not say no results and pop up results later on. Otherwise it's great”
-- **eVitalRx : Pharmacy Software** · 1★ · 👍28 — “Don't understand the logic behind making it mandatory to share contacts. The flow doesn't allow to navigate through the app without letting it access contacts. Edit:1) Found a reply by the company to someone who raised this issue earlier. Apparently they want access to contacts …”
-- **AMS ERP** · 1★ · 👍28 — “Till mid June ...I guess this App worked quite fine. We could pay the fees hassle free. But now whenever we open the App..an update notification is popping up and when we proceed...it takes us to the playstore where we get only Uninstall and Open options... This just goes on in …”
-- **ePharmacy** · 3★ · 👍28 — “No option to cancel the order or any pre noted payment options. Was checking for the payment options before I know it, it was already ordered.”
-- **Pharmacy Medical Store Billing** · 1★ · 👍27 — “Worst app I think it's not user friendly very tuff to use there is no how to view invoices, on home page invoice will not showing like vyapar app. There is no option for credit invoice, and one sample invoice is showing and that is not able to delete. Other setting option is the…”
-- **Pharmacy Medical Store Billing** · 1★ · 👍27 — “Worst billing app I've ever seen. I cannot even make one sales invoice. It shows Internet Not Available error while I'm on 40mbps internet where YouTube is working fine. You're showing most sold items in the suggestions but those items are not even in my inventory. What should I…”
-- **ESC Pocket Guidelines** · 1★ · 👍27 — “The App is not working at all after the last 2 updates. Whenever I open it, it immediately crashes and closes... Samsung Galaxt Note 8”
-- **ePharmacy** · 1★ · 👍25 — “In app there was a medicine I was looking for and i placed an order but later on they call and state that the medicine was not available. Why to waste a time of a customer and a patient if the medicine is not available . You guys should have just noted not available in the websi…”
-- **ePharmacy** · 1★ · 👍25 — “Installed. Ordered. Received call after 2 days saying they don't have the product. Cancelled. Uninstalled. Don't list the item if you don't have it. It's about medicines idiots.”
-- **ePharmacy** · 1★ · 👍25 — “Complicated , Not user friendly. No response for order. I think these guys just made app with no delivery , and back office facility . Do not download.”
-- **ePharmacy** · 1★ · 👍23 — “I don't know what kind of people are operating it...must be a group of delusional ones...First they accept your order and even call you to confirm your order...And out of nowhere after about 3-4 days they message you saying that your order is cancelled because we don't have the …”
-- **ESC Pocket Guidelines** · 2★ · 👍23 — “For all the good that it is in terms of convenience it feels extremely cluttered. For some reason it is also stuck (or not available, perhaps?) in landscape mode for tablets. AMAZING work with the app, and I am ever thankful for it, but if you could de-clutter the categories pol…”
-- **Pharmaguideline** · 1★ · 👍23 — “what happening? its crashed just on opening. pl. resolve matter its crashing dont able to use it for a sec.”
+- **All Document Reader & Viewer** · 1★ · 👍56 — “Way to many ads which forces one to look for alternatives. A pity.”
+- **Zoho Writer - Document Editor** · 3★ · 👍54 — “I have downloaded this app just now because I am looking for an alternative to Google Docs, and it seems like it will work just fine for what I need. But unfortunately it has one huge flaw for me, it has very few fonts, I would like it to have a function to download cool and cra…”
+- **Document Editor:Word,Sheet,PDF** · 1★ · 👍53 — “This app deserves less than a star. It is literally useless. You can't even save the document you edited to your phone. It is time and data consuming. Too many ads and very very slow. I am uninstalling it immediately. I have never been so frustrated by an app before. It is typic…”
+- **Document Editor:Word,Sheet,PDF** · 1★ · 👍50 — “Now I understand why it got lower than 4 stars review. At first I thought I could create my own document, dan save it on my device, but in fact I cannot make anything at all without subscription. It's slow and full of adds, impossible to be used offline.”
+- **Document Editor:Word,Sheet,PDF** · 1★ · 👍50 — “Worst app I have ever used. Developer is such a gold digger, you need premium to even save documents to your device. If you have more than gan enough money, then also don't use this app, rather get the office 365 premium, that's better. Worst app ever”
+- **ONLYOFFICE Documents** · 1★ · 👍49 — “On desktop, ONLYOFFICE is easily the best MS Office alternative, with incredible compatibility and features, even if it's a bit sluggish opening. On mobile, however, it just lacks everything that makes the desktop version great. It often doesn't open files at all, and almost as …”
 
 ## Filtered out
 
 | App | Category | Why |
 | --- | --- | --- |
+| Pharmacy Crack: Rx Drug Trivia | Educational | game |
+| 21 | Action | game |
 | 21 Blitz | Card | game |
-| Blackjack 21: Blackjackist | Card | game |
-| Blackjack Masters - Play 21 | Casino | game |
-| Score! Hero | Sports | game |
-| Real Cricket™: Cricket Games | Sports | title matches "game" |
+| SoPo Poker - Social Poker | Card | game |
+| Options Trading Simulator | Finance | title matches "simulator" |
+| Kids Cooking Games for toddler | Educational | title matches "game" |
+| ABC Phonics Games Kids Tracing | Educational | title matches "game" |
 | QMS for Tata1mg | MEDICAL | title matches "1mg" |
-| 21 Academy: Blackjack Trainer | GAME_CASINO | game |
-| 21 | GAME_CASINO | game |
 
 ## Insights
 
-**Off-target.** 289 candidate apps were found and 35 kept. They are pharmacy and retail apps (Truemeds, Pharmarack, eVitalRx, Marg PharmaNxt), clinical guideline apps (ESC, NCCN), pharma learning apps (Pharmaguideline, Pharma Sapience), and IPO "GMP" apps, where GMP means "grey market premium" in finance. The only plant-adjacent tool is GoAudits (inspections, 100K+, 4.8★). Plants run QMS, LIMS and batch records on desktop and web systems, so Play has no meaningful competitor or complaint data.
+**Off-target for this group.** The 35 apps are mostly document readers (All Document Reader, 50M+ downloads), pharmacy delivery and medical guideline apps. Quality systems are desktop or web products, and no eQMS vendor's app showed up for "eqms", "document control" or "audit management". The only related apps are generic audit checklists (Pulse – Audits & Inspections, 50K+ downloads, 4.7★; Checkbuster, 100K+, 3.3★) and reference apps that QA students use (Pharmaguideline, 100K+). "EQMS Haryana" is an unrelated government app.
 
-**Takeaway:** Play Store is not a useful source for this group. The pain signal is on YouTube, Google and Reddit.
+Nothing here about what breaks in the tools this group pays for. Skip Play Store for this group in future runs.

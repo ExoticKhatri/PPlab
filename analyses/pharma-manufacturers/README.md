@@ -1,91 +1,81 @@
-# Pharma & nutraceutical manufacturers (India + global): group analysis
+# Pharma, API & supplement manufacturers (global): group analysis
 
-Collected 3 Nov 2026 across all 8 sources in 41 minutes ([config.json](config.json)). Meta covers India and the US, and Trends is worldwide. Per-platform detail: [Meta ads](meta-ads.md) · [Play Store](play-store.md) · [YouTube](youtube.md) · [Reddit](reddit.md) · [Google search](google-search.md) · [Google Trends](google-trends.md) · [Google Maps](google-maps.md) · [Competitor pricing](competitor-pricing.md).
+**Second, deeper run: 14 Dec 2026**, focused on the chosen wedge (a lightweight quality system, eQMS, for small GMP plants). Meta covers the US, India and the UK; Google search is US; Trends is worldwide. The first run (3 Nov 2026, India-led) is summarised under "Earlier run" below. Config: [config.json](config.json). Per-platform detail: [Meta ads](meta-ads.md) · [Reddit](reddit.md) · [Google search](google-search.md) · [Google Trends](google-trends.md) · [YouTube](youtube.md) · [Competitor pricing](competitor-pricing.md) · [Play Store](play-store.md) · [Google Maps](google-maps.md).
 
-**Data collected:**
-- Meta: 1,718 ads from 941 advertisers (India + US)
+**Data collected (14 Dec):**
+- Meta: 3,922 ads from 1,863 advertisers (US, India, UK), 41 keywords
+- Reddit: 1,864 posts, 41 threads, 1,444 comments (stopped early: Reddit rate limits)
+- Google search: 1,312 autocomplete suggestions, 8 result pages
+- Google Trends: 12 terms, worldwide
+- YouTube: 183 videos, 4,565 comments
+- Competitor pricing: 15 vendors, prices published by 5
 - Play Store: 35 apps (off-target)
-- YouTube: 74 videos, 1,869 comments
-- Google search: 1,459 autocomplete suggestions, 6 result pages
-- Google Trends: 8 terms, worldwide
-- Reddit: 480 posts, 2,122 comments
-- Google Maps: 144 manufacturers in Baddi, Ahmedabad, Hyderabad, Vadodara and Aurangabad
-- Competitor pricing: 9 QMS vendors
+- Google Maps: **still running**; added when it finishes
 
 ## 1. The group
 
-Drug, API, nutraceutical and cosmetic manufacturers that must follow GMP. To pass audits (state FDA/CDSCO, WHO-GMP, USFDA, EU), every plant runs:
-- document control and SOPs;
-- batch manufacturing records;
-- deviations, CAPA and change control;
-- training records;
-- data-integrity controls.
+Drug, API, supplement and cosmetic manufacturers that must follow GMP. Every plant must keep controlled SOPs and forms, batch records, deviations, CAPA, change control and training records, and show them to inspectors (US FDA, EU, WHO-GMP, India's CDSCO and revised Schedule M). The QA head or plant head owns this.
 
-The QA head or plant head owns this, and most small plants still do it on paper and Excel.
+**Sourced counts so far:** ~10,500 units in India (Business Standard, 29 Dec 2025); 4,676 drug manufacturing sites in FDA's catalogue (FY2018, RAPS); ~1,300–1,600 pharma manufacturers in China (IBISWorld 2025). Not yet counted: EU, US supplement and cosmetic makers. Detail and dates: the [idea page](../../app/_components/idea-detail/ph-gmp.ts).
 
-**India:** **~10,500 manufacturing units**, 6,500–8,500 of them MSMEs ([India Briefing](https://www.india-briefing.com/news/india-extends-gmp-compliance-deadline-to-december-2025-35679.html), [Business Standard](https://www.business-standard.com/industry/news/schedule-m-extension-for-msme-pharma-firms-unlikely-125122901058_1.html)). The **revised Schedule M** (India's upgraded GMP) applies to all units from **1 January 2026**. Before the deadline, only **~26% of MSME units had submitted upgrade plans** ([Vision IAS / Business Standard](https://visionias.in/current-affairs/upsc-daily-news-summary/article/2025-12-26/business-standard/science-and-technology/just-1-in-4-msme-pharma-units-set-for-gmp-transition-as-deadline-nears)).
+## 2. Can we reach them? Not through Meta
 
-**Global (estimate):** **~60K GMP-regulated manufacturers** across pharma, API, nutraceutical and cosmetics (unsourced).
-
-## 2. Can we reach them? Through industry channels, not Meta
-
-- **Meta:** almost no quality-software sellers in India or the US, and **zero Schedule M ads**. Enterprise vendors sell through demos, LinkedIn, CPHI trade shows and GMP consultants.
-- **Clusters (India):** Baddi (Himachal), Ahmedabad and Vadodara (Gujarat), Hyderabad, Aurangabad. CDSCO and state licence lists name every unit.
-- **Search:** buying searches exist ("qms software pharma", "How much does QMS software cost?"), plus Schedule M checklists and gap-analysis searches.
+- **Meta:** none of the big eQMS vendors (MasterControl, Qualio, Veeva, Greenlight Guru, SimplerQMS, Scilife, QT9) run a single ad. Only one challenger, **Matrix One**, advertises: "500 life science companies… live in 2 to 6 weeks… paying enterprise prices for an eQMS everyone works around". In India there are no eQMS ads at all, only SOP-library sellers, GMP licence consultants and training courses.
+- **Google search is where buyers are:** "QMS software cost per month", "MasterControl alternative", "best eQMS for small pharma company", "Qualio pricing reddit", "is sharepoint an eqms".
+- **Communities:** r/MedicalDevices and r/biotech hold the buyer conversations; LinkedIn, trade shows (CPHI) and consultants are the usual channels (not collected).
 
 ## 3. Top pain points (ranked by evidence)
 
 | # | Pain | Evidence |
 | --- | --- | --- |
-| 1 | **Revised Schedule M compliance** (Indian MSMEs) | **News:** ~26% of MSMEs had upgrade plans before the 1 Jan 2026 deadline. **Trends:** "schedule M" +103%. **Google:** 110 Schedule M suggestions ("gap analysis format", "audit checklist", "extension notification 2026"). **YouTube:** "where does your facility currently stand? 1️⃣ Fully upgraded 2️⃣ Partially…" |
-| 2 | **Paper documents and batch records cause data-integrity failures** | **Reddit:** "Fired for signing an outdated batch record attachment… QA had to *assume data falsification*" (⬆143); "This is also a QMS issue… Why is the legacy non-effective document even available?". **Trends:** "data integrity" +162%. **YouTube:** 596K views on data integrity; advice on thermal-paper records fading. |
-| 3 | **CAPA, deviation and audit workload on overstretched QA staff** | **YouTube:** "CAPA in pharma" 667K views; "zero savings, hard work, Harsh work pressure"; "sirf stress hi stress" (only stress). **Google:** 151 GMP-audit suggestions; PAA "What is 483 in the USFDA audit?" |
-| 4 | **Fragmented or expensive QMS software** | **Reddit:** "split into 3 softwares and they're all just ok… Others were strictly manual and awful." **Pricing:** entry eQMS ≈$1,460/month (SimplerQMS). |
+| 1 | **eQMS is too expensive or too heavy for small teams** | **Reddit:** "Greenlight Guru is ok but expensive… the cost is starting to hurt" (Mar 2026); "Qualio no quoted me for being too small"; "They are all expensive… not to mention the validation effort"; "Veeva is crazy expensive". **Pricing:** dedicated eQMS starts at $12,000–25,000/year. **Meta:** Matrix One's pitch "paying enterprise prices for an eQMS everyone works around". |
+| 2 | **Paper, Excel and shared folders lose version control** | **Reddit:** "Fired for signing an outdated batch record attachment… QA had to assume data falsification" (142⬆, 120 comments); paper, Excel, SharePoint and Drive named 87 times vs 51 for the most-named eQMS. **Trends:** "document control" +77%, "data integrity" +102%. **FDA:** quality-unit procedures the most cited Form 483 rule in FY2025 (see idea page). |
+| 3 | **Validation (Part 11) is a burden and a fear** | **Reddit:** "Why do we trust calculators in GMP but demand extensive validation of other software?" (94 comments); doubts about "prevalidated" claims. **Google:** "Which software is FDA 21 CFR Part 11 compliant?", "21 cfr part 11 compliant document control checklist". |
+| 4 | **Choosing is overwhelming; systems are fragmented** | **Reddit:** "Are all eQMS pretty much the same? Overwhelmed choosing"; "split into 3 softwares and they're all just ok"; "MedTech companies seem overwhelmed by modern eQMS implementations". |
+| 5 | **QA staff carry heavy manual workload (India)** | **YouTube:** CAPA (376K views), data integrity (225K), deviations (77K) teaching videos in Hindi; "Pharma job me bahut pressure hota hai" ("pharma jobs have a lot of pressure"). |
 
 ## 4. Competitors and pricing
 
-Prices were checked on 3 Nov 2026 by the competitor-pricing collector ([competitor-pricing.md](competitor-pricing.md)).
-
 | Product | What it does | Plan and price | Source |
 | --- | --- | --- | --- |
-| **SimplerQMS** | eQMS for life sciences | **From USD 17,500/year** (≈$1,460/month), up to 15 users | Published |
-| **MasterControl** | Enterprise QMS and manufacturing | Quote-only | Checked |
-| **Qualio, QT9, Scilife, ComplianceQuest, Dot Compliance** | eQMS | Quote-only ("book a demo") | Demo-led |
-| **Veeva Vault QMS** | Enterprise QMS | Quote-only (enterprise) | Reddit / market knowledge |
-| **AmpleLogic, Caliber** (India) | QMS, LIMS, eBMR for Indian plants | Quote-only | Demo-led |
-| GMP consultants | Schedule M gap analysis and upgrade | Not public | Google / YouTube |
+| **Qualio** | eQMS for life sciences | **From $25,000/year** (≈$2,083/month), annual contract | Published (14 Dec 2026) |
+| **SimplerQMS** | eQMS for life sciences | **From $17,500/year** (≈$1,458/month), up to 15 users | Published |
+| **Greenlight Guru** | eQMS for medical devices | **From $12,000/year** ($1,000/month) | Published |
+| **Intellect** | No-code QMS | **From $2,000/month**; $2,600; $4,000 enterprise | Published |
+| **Effivity** | Generic ISO QMS | **$217/month** billed yearly | Published |
+| **Matrix One** | eQMS for life sciences, "live in 2 to 6 weeks", 500 companies | Not public | From ads |
+| **Veeva QuickVault** | Pre-configured eQMS for device start-ups, monthly plans | Not public | From Reddit |
+| MasterControl (1,200+ customers), QT9 (1,200+), Scilife, ZenQMS (per user), ComplianceQuest, Dot Compliance, Ideagen, Veeva Vault QMS | eQMS | Not public (demo-led) | Checked |
+| AmpleLogic, Caliber (India) | QMS, LIMS, eBMR suites | Not public (demo-led) | Checked |
+| Free / DIY | OpenRegulatory (free), Confluence + Comala (free to 10 users), SharePoint, Google Drive, paper | $0 + staff time | From Reddit |
 
-**What this means:** an entry eQMS costs ≈$1,000–1,500/month globally, and enterprise systems cost far more. That is the highest published ticket of any group so far. Indian MSME plants mostly can't afford enterprise systems, which is why paper and Excel persist.
+**Price band:** small life-science firms pay **$1,000–2,100/month** for a dedicated eQMS; many pay $0 and use paper or SharePoint instead.
 
-## 5. Opportunities spotted in the data
+## 5. Opportunity: lightweight eQMS for small GMP plants (the chosen wedge)
 
-Customers needed are for **₹50 Cr/year** (≈ $5.95M), as a share of ~10,500 Indian units or ~60K GMP manufacturers worldwide (estimate).
-
-1. **Lightweight GMP compliance desk:** document control with version locking (so outdated forms can't be issued), digital logbooks, deviation, CAPA and change control, training records, an audit-ready pack, and a Schedule M gap-analysis template for India.
-   - **Suggested price (India): ₹15,000/month to start; ₹35,000/month after expansion** (+ electronic batch records, LIMS-lite, supplier audits).
-     - **Customers needed:** 2,778 (26.5% of Indian units) at the entry price; 1,191 (11.3%) after expansion. **India alone is too small.**
-   - **Suggested price (global): $500/month to start; $1,200/month after expansion.**
-     - **Customers needed:** 992 (1.7% of ~60K) at the entry price; 414 (0.7%) after expansion.
-     - **Why this price:** about a third of SimplerQMS's entry price, for small plants that can't justify enterprise eQMS.
-   - **Risks:**
-     - Computer-system validation (21 CFR Part 11, Annex 11) adds build cost and liability.
-     - Sales cycles are long, and buyers are conservative.
-     - Many eQMS vendors already exist globally.
-     - The global count is unsourced.
-2. **Electronic batch records (eBMR) for small plants.**
-   - **Suggested price: ₹25,000/month (India), $800/month (global).**
-     - **Customers needed:** 1,667 (15.9%) in India; 620 (1.0%) globally.
-   - **Risks:** hard to build (validation, shop-floor integration); AmpleLogic, Caliber, Körber and MasterControl compete.
-3. **Training and document-control (GDP) module for QA staff.**
-   - **Suggested price: ₹5,000/month (India), $200/month (global).**
-     - **Customers needed:** 8,334 (79% of Indian units); 2,480 (4.1%) globally.
-   - Fails in India. Better as the entry module of opportunity 1.
-
-**Verdict: global-first.** The pain is real and urgent: Schedule M deadline pressure, data-integrity findings, overstretched QA staff. The ability to pay is the highest seen (entry eQMS ≈$1,460/month). But 10,500 Indian units are too few for ₹50 Cr. **Use Indian MSMEs as the proving ground** (Schedule M urgency, Baddi and Gujarat clusters), and sell globally to small GMP manufacturers at $500–1,200/month.
+- **What:** version-locked SOPs and forms, deviations, CAPA, change control, training records, an audit pack, and a validation pack included. Pharma and supplement GMP templates (plus Schedule M for India) ready on day one.
+- **Evidence:** pains 1–4 above; standalone eQMS products have hundreds to 1,200+ paying customers each.
+- **Suggested price (global): $800/month to start** (below Greenlight Guru's $1,000 and well below Qualio's $2,083); **$2,000/month after expansion** (batch records, equipment and calibration).
+  - **Customers needed for ₹50 Cr/year:** 620 at $800 (≈3.9% of ~16,000 counted plants); 248 at $2,000 (≈1.6%).
+- **Suggested price (India): ₹20,000/month to start; ₹50,000/month after expansion.**
+  - **Customers needed:** 2,083 (19.8% of ~10,500 units) at entry; 833 (7.9%) after expansion. India alone is not enough; it is the proving ground.
+- **Main risks (from this run):**
+  - Small firms are price-sensitive and often choose paper on purpose ("For start ups and small companies, I highly recommend a paper based QMS").
+  - The low end is filling up: Matrix One, Veeva QuickVault, Effivity, free OpenRegulatory.
+  - Validation work and buyers' distrust of "prevalidated" claims.
+  - No Meta channel: we need search, communities and consultants.
+- **Angle the data suggests:** beat "paper + SharePoint" on audit-readiness with less effort (no outdated version can be used, audit pack in one click), for pharma and supplement plants specifically. Most low-cost rivals target medical devices.
 
 ## 6. Data gaps
 
-- **Global count:** ~60K is an estimate. FDA establishment registrations, EU manufacturing authorisations and WHO-GMP lists should be counted.
-- **Indian buyer voice:** YouTube has QA staff, not plant owners or QA heads deciding on purchases.
-- **Pricing:** only SimplerQMS publishes a price. Indian vendor quotes (AmpleLogic, Caliber) are unknown.
-- **Play and Maps** were off-target or low-signal for this group.
+- **Google Maps** still running (pharma and supplement makers in Baddi, Ahmedabad, Hyderabad, Vadodara, Aurangabad, New Jersey, Utah, Southern California, Ireland).
+- **Reddit** stopped early on rate limits (41 of up to 120 threads); re-run later to resume.
+- **Job-site scan** (Naukri for QA, QMS, document control, CSV roles) runs after Maps; US/EU job counts by web search.
+- **Prices:** Matrix One, Veeva QuickVault, MasterControl, AmpleLogic and Caliber are not public.
+- **Buyers in India:** no Indian buyer voice yet (r/IndianPharma is private; YouTube is staff).
+- **Counts:** EU manufacturers, US supplement (21 CFR 111) and cosmetic makers.
+- **Play Store** is off-target for this group; skip in future runs.
+
+## Earlier run (3 Nov 2026, India-led)
+
+1,718 Meta ads (India and US), 74 YouTube videos, 480 Reddit posts, 144 manufacturers on Google Maps, 9 vendors priced. Findings then: zero Schedule M software ads; "schedule M" +103% and "data integrity" +162% on Trends; CAPA videos 667K views; only SimplerQMS published a price. Those findings are kept on the [idea page](../../app/_components/idea-detail/ph-gmp.ts) with their dates.
