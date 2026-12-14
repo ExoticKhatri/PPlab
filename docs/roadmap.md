@@ -43,11 +43,13 @@ Then expand into the **degree-1 product**, the system the business runs on, and 
 6. **Real estate milestone desk chosen to test next, then found too small (7 Dec):** We decided the developer is the customer and the CA is a partner (free seat, referral fee); mapped the developer's workflows ([workflow-research.md](../analyses/rera-leads/workflow-research.md)); built lead tools from MahaRERA's public data; wrote a [call guide](../analyses/rera-leads/call-guide.md) around each project's lapse date. The ₹50 Cr check then showed it tops out around ₹25–30 Cr.
 7. **Small lenders researched (7–9 Dec):** NBFCs and urban co-op banks; 466 RBI penalty notices collected; offer, workflow and tools mapped on the [idea page](../app/_components/idea-detail/small-lenders.ts).
 8. **Method changed (12 Dec, tightened 14 Dec):** our small-lender "compliance desk" rested on proven fines but an invented service. New rule: the wedge must be a job they already pay for; the guide gained four gates and a "map what they already pay for" step. On 14 Dec the global gate was tightened to the wedge itself, and small lenders was parked because its KYC / RBI wedge is India-only.
+9. **Pharma GMP chosen (14 Dec):** deep dive on a lightweight quality system (eQMS) for small drug, API and supplement plants, on the [idea page](../app/_components/idea-detail/ph-gmp.ts): the wedge, the problem, what they use today, other tools, the 1st-degree product (QMS + batch records + equipment, as MasterControl did) and the revenue math (~200–500 plants for ₹50 Cr).
 
 ### Where each idea stands
 
 | Idea | Status | Why |
 | --- | --- | --- |
+| Pharma & supplement GMP (eQMS → plant system) | **Researching (14 Dec)** | Passes all three rules on public proof: standalone eQMS products have 250–1,000+ paying customers; same GMP rules worldwide; MasterControl grew from QMS into batch records and equipment. ₹50 Cr needs ~200–500 plants. Risks: many competitors, validation work |
 | Small lenders (NBFCs, co-op banks) | **Parked (14 Dec)**: the wedge is India-only. | RBI fined 367 small lenders in 2025–26 (36% for KYC). Wedge candidate moved to **KYC cleanup and upload**, which lenders already buy from vendors; ₹50 Cr reachable as their loan system (~420 lenders at ₹1 lakh/month); same lender types abroad (Indonesia, Nigeria, Kenya). Risk: NUCFDC's shared platform for co-op banks |
 | Real estate milestone desk (RERA + demand letters) | **Below target** | **Hard to make ₹50 Cr a year from this idea and this group (7 Dec 2026):** subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 paying developers plus home-loan referrals, while the best-funded rival (Sell.Do) adds ~40 developers a year. Still the best-validated wedge (paid alone, public trigger) |
 | Exporters' compliance desk | Backup | Paid alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who's struggling |
@@ -111,7 +113,6 @@ Pharma GMP and freight forwarders pass the four gates on our earlier research; b
 
 ## Next actions (from 14 Dec 2026)
 
-1. **Pick the next group** from ideas that pass all three core rules (shortlist on the Roadmap tab).
-2. **Map what that group already pays for, worldwide:** products, prices, countries; proven vs guess.
-3. **Deep dive** on the chosen wedge (problem, how they handle it today, tools, everything else they use), with dates on every fact.
-4. **10 no-pitch calls** (India first, then one other country) before building anything.
+1. **Pharma GMP: count plants worldwide** from public registers (FDA, EudraGMDP, CDSCO, supplement and cosmetic registrations).
+2. **Pharma GMP: real prices and a call list:** eQMS quotes (Qualio, Scilife, QT9, AmpleLogic); plants with recent FDA quality findings.
+3. **10 no-pitch calls** (India first, then one other country) before building anything.
