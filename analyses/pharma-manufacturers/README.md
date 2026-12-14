@@ -66,11 +66,31 @@ Drug, API, supplement and cosmetic manufacturers that must follow GMP. Every pla
   - No Meta channel: we need search, communities and consultants.
 - **Angle the data suggests:** beat "paper + SharePoint" on audit-readiness with less effort (no outdated version can be used, audit pack in one click), for pharma and supplement plants specifically. Most low-cost rivals target medical devices.
 
+## Job-site demand (Naukri, India, 14 Dec 2026)
+
+Live Naukri job counts for the people who do this work by hand (more jobs = more money already spent on the job). Naukri matches keywords loosely, so broad searches are inflated; the specific roles are the reliable signal.
+
+| Role searched | Jobs | Note |
+| --- | --- | --- |
+| QA executive pharma | 2,174 | reliable |
+| Quality assurance officer pharma | 1,257 | reliable |
+| Computer system validation | 6,577 | includes IT validation outside pharma |
+| CAPA | 3,616 | broad keyword |
+| Document controller pharma | 153 | reliable |
+| QMS executive | 139 | reliable |
+| eQMS | 58 | jobs naming eQMS as a skill |
+| Document control pharma | 37,110 | inflated: loose keyword match |
+| IPQA | 46,532 | inflated: loose keyword match |
+
+Google showed **no sponsored ads** for "eqms software price", "qms software for pharma india", "document control software pharma", "capa software" or "gmp consultant schedule m" (India). Autocomplete shows buying intent: "qms software price", "eqms software cost", "eqms software for pharmaceutical industry", "document control software for small business", "gmp consultants in india".
+
+**US (web search, no totals available):** job ads name eQMS products as required skills: MasterControl, Veeva Vault, QT9, ZenQMS. A GMP document-control specialist earns $64,064–70,304 a year and a GMP QA specialist $65,000–75,000 (published postings), several times our planned $9,600/year price.
+
 ## 6. Data gaps
 
 - **Google Maps** stopped at 315 of 600 places (supplement-maker searches have lists only). Maps shows 83% of plants have a website (India 77%, abroad 95%) and owners reply to 19% of reviews; low reviews are about orders, payments and delivery from third-party manufacturers, not quality systems. Use it as a call list, not for sizing.
 - **Reddit** stopped early on rate limits (41 of up to 120 threads); re-run later to resume.
-- **Job-site scan** (Naukri for QA, QMS, document control, CSV roles) runs after Maps; US/EU job counts by web search.
+- **US/EU job totals:** Indeed and LinkedIn totals are not reachable by our tools; only sample postings.
 - **Prices:** Matrix One, Veeva QuickVault, MasterControl, AmpleLogic and Caliber are not public.
 - **Buyers in India:** no Indian buyer voice yet (r/IndianPharma is private; YouTube is staff).
 - **Counts:** EU manufacturers, US supplement (21 CFR 111) and cosmetic makers.

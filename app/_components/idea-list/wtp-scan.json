@@ -174,10 +174,10 @@
   "intent": 4
  },
  "ph-gmp": {
-  "jobs": 40548,
-  "ads": 2,
-  "prices": 0,
-  "intent": 34
+  "jobs": 46532,
+  "ads": 0,
+  "prices": 1,
+  "intent": 74
  },
  "ph-ebmr": {
   "jobs": 6815,

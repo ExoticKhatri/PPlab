@@ -1,6 +1,6 @@
 # Willingness-to-pay scan
 
-Collected 2026-11-05 by `scripts/collect/wtp-scan.mjs` ([config.json](config.json)). Naukri job counts are for the role that does the task (the highest of the roles searched); ads and prices are from Google result pages for buyer searches; intent counts autocomplete suggestions with buying words. The hand-scored "paid alone" level and the combined score live in `app/_components/idea-list/wtp-data.ts`.
+Collected 2026-12-14 by `scripts/collect/wtp-scan.mjs` ([config.json](config.json)). Naukri job counts are for the role that does the task (the highest of the roles searched); ads and prices are from Google result pages for buyer searches; intent counts autocomplete suggestions with buying words. The hand-scored "paid alone" level and the combined score live in `app/_components/idea-list/wtp-data.ts`.
 
 | Idea | Naukri jobs | Google ads | ₹ prices seen | Intent suggestions | Examples |
 | --- | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Collected 2026-11-05 by `scripts/collect/wtp-scan.mjs` ([config.json](config.jso
 | ff-portal | customer service executive freight forwarding: 7307 | 0 | ₹3,000 | 17 | freight forwarding software; freight forwarding software india; freight forwarding software for small business; freight forwarding software companies |
 | ff-dnd | detention demurrage: 220 | 0 | — | 13 | detention demurrage charges meaning; detention and demurrage charges; detention demurrage cost; what is demurrage and detention charges |
 | ff-docs | documentation executive freight forwarding: 456 | 0 | — | 4 | freight documentation agency qatar; freight forwarding documentation price by companies; shipping documentation software; documentation consultant job description |
-| ph-gmp | qa executive pharma: 2078; document control pharma: 40548 | 2 | — | 34 | gmp consultants; gmp consultants in india; gmp consultant jobs; gmp consultants inc |
+| ph-gmp | qa executive pharma: 2174; document control pharma: 37110; qms executive: 139; document controller pharma: 153; capa: 3616; computer system validation: 6577; eqms: 58; quality assurance officer pharma: 1257; ipqa: 46532 | 0 | ₹1,05,994 l | 74 | gmp consultants; gmp consultant jobs; gmp consultants in india; gmp consultants inc |
 | ph-ebmr | batch record review: 6815 | 2 | — | 2 | ebmr software; what is modscan software |
 | ph-gdp | training coordinator pharma: 117 | 0 | — | 14 | gmp training price; gmp course price; gmp course fees; gmp training cost |
 | ca-status | ca firm article assistant: 4638 | 0 | — | 10 | ca practice software; ca practice management software; ca practice management software icai; ca practice management software free |
