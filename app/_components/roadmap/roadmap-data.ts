@@ -55,6 +55,7 @@ export const DID: string[] = [
   "Small lenders researched (7–9 Dec): 466 RBI penalty notices, all collectors, offer, workflow and tools mapped.",
   "Method changed (12 Dec): the wedge must be a job they already pay for; four gates added to the selection guide.",
   "Rule tightened (14 Dec): the wedge itself must work worldwide. Small lenders parked: its KYC / RBI wedge is India-only.",
+  "Pharma GMP chosen (14 Dec): deep dive on a lightweight quality system (eQMS) for small plants: wedge, problem, what they use today, other tools, the 1st-degree product and the revenue math.",
 ];
 
 export interface IdeaStatus {
@@ -64,6 +65,7 @@ export interface IdeaStatus {
 }
 
 export const IDEA_STATUS: IdeaStatus[] = [
+  { idea: "Pharma & supplement GMP: lightweight quality system (eQMS) → plant quality-and-manufacturing system", status: "researching", why: "Chosen 14 Dec 2026. Passes all three rules on public proof: standalone eQMS products have 250–1,000+ paying customers (Qualio, MasterControl, Greenlight Guru); same GMP rules worldwide; MasterControl grew from QMS into batch records and equipment. ₹50 Cr needs ~200–500 plants. Risks: many competitors, validation work" },
   { idea: "Small lenders: RBI-compliance desk → loan system", status: "parked", why: "Parked 14 Dec 2026: the wedge (KYC / RBI compliance) is India-only, so it fails the worldwide rule. Research kept: RBI fined 367 small lenders in 2025–26 (36% for KYC); ₹50 Cr only as their loan system" },
   { idea: "Real estate milestone desk", status: "below target", why: "Hard to make ₹50 Cr from this idea and group: subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 developers plus home-loan referrals, while the best-funded rival adds ~40 developers a year. Still the best-validated wedge" },
   { idea: "Exporters' compliance desk", status: "backup", why: "Paid for alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who is struggling" },
@@ -109,8 +111,7 @@ export const CHOOSER_TESTS = ["Paid for today", "₹50 Cr math", "Leads to degre
 export const GATE_COUNT = 4;
 
 export const NEXT: string[] = [
-  "Pick the next group from ideas that pass all three rules (pharma GMP and freight forwarders pass on earlier research).",
-  "Map what that group already pays for, worldwide: products, prices, countries; proven vs guess.",
-  "Deep dive on the chosen wedge: the problem, how they handle it today, their tools and everything else they use, with dates on every fact.",
+  "Pharma GMP: count plants worldwide from public registers (FDA, EudraGMDP, CDSCO, supplement and cosmetic registrations).",
+  "Pharma GMP: get real eQMS prices (Qualio, Scilife, QT9, AmpleLogic) and list plants with recent FDA quality findings as a call list.",
   "10 no-pitch calls (India first, then one other country) before building anything.",
 ];
