@@ -92,7 +92,7 @@ export const MARKET_WORK: Workstream[] = [
     why: "We must know the real workflow (who does what, on paper or in which tool) before we design ours.",
     tasks: [
       { text: "Pains and tools from public data: ads, Reddit, YouTube, Google, Maps, job sites (14 Dec run).", status: "done", who: "us" },
-      { text: "What FDA finds: read the 242 CGMP warning letters since 2025 and count the cited failures (document control, investigations, training, data integrity).", status: "doing", who: "us" },
+      { text: "What FDA finds: 242 CGMP warning letters since 2025 read; 76% cite a rule our first product covers (records 44%, quality-unit procedures 43%, written procedures 33%, investigations 29%). See analyses/pharma-leads.", status: "done", who: "us" },
       { text: "Map each workflow end to end: document lifecycle, deviation → CAPA, change control, training, batch-record review, inspection prep; roles (QA head, QA executive, IPQA, production, plant head).", status: "todo", who: "us" },
       { text: "Check the maps with the advisor and in the calls; note who decides and who pays.", status: "todo", who: "both" },
     ],
@@ -124,7 +124,7 @@ export const MARKET_WORK: Workstream[] = [
     why: "Lists of factories at a trigger moment, and the person to talk to in each.",
     tasks: [
       { text: "873 Indian factories registered with FDA (541 single-factory, 559 make APIs) from FDA's register.", status: "done", who: "us" },
-      { text: "242 factories with CGMP warning letters since Jan 2025 (224 drug, 18 supplement).", status: "doing", who: "us" },
+      { text: "242 factories with CGMP warning letters since Jan 2025: US 119 (18 supplement), India 39, China 37, 22 other countries.", status: "done", who: "us" },
       { text: "FDA inspection results (factories found with problems) and new FDA registrations as further trigger lists.", status: "todo", who: "us" },
       { text: "GMP consultants who handle warning-letter responses and audit prep (partner list).", status: "todo", who: "us" },
       { text: "Name the QA head or plant head at the first 50 factories (company sites, LinkedIn).", status: "todo", who: "you" },

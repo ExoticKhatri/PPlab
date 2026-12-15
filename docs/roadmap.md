@@ -135,7 +135,7 @@ Before designing anything: learn how a factory's quality team works today, how e
 
 ### 4.2 How factories' quality teams work today
 - [x] Pains and tools from public data: ads, Reddit, YouTube, Google, Maps, job sites (14 Dec run). *(research)*
-- [ ] **Doing:** read the 242 CGMP warning letters since 2025 and count the cited failures (document control, investigations, training, data integrity). *(research)*
+- [x] 242 CGMP warning letters since 2025 read: 76% cite a rule our first product covers (records 44%, quality-unit procedures 43%, written procedures 33%, investigations 29%) ([leads summary](../analyses/pharma-leads/README.md)). *(research)*
 - [ ] Map each workflow end to end: document lifecycle, deviation → CAPA, change control, training, batch-record review, inspection prep; roles (QA head, QA executive, IPQA, production, plant head). *(research)*
 - [ ] Check the maps with the advisor and in the calls; note who decides and who pays. *(together)*
 
@@ -152,7 +152,7 @@ Before designing anything: learn how a factory's quality team works today, how e
 
 ### 4.5 Find the people
 - [x] 873 Indian factories registered with FDA (541 single-factory, 559 make APIs). *(research)*
-- [ ] **Doing:** 242 factories with CGMP warning letters since Jan 2025 (224 drug, 18 supplement). *(research)*
+- [x] 242 factories with CGMP warning letters since Jan 2025: US 119 (18 supplement), India 39, China 37, 22 other countries. *(research)*
 - [ ] FDA inspection results and new FDA registrations as further trigger lists. *(research)*
 - [ ] GMP consultants who handle warning-letter responses and audit prep (partner list). *(research)*
 - [ ] Name the QA head or plant head at the first 50 factories. *(you)*
