@@ -2,6 +2,7 @@
 // Steps after the current one are not known yet; add them here as they are discovered.
 
 export type StepStatus = "done" | "current";
+export type TaskStatus = "done" | "doing" | "todo";
 
 export interface Step {
   id: string;
@@ -11,7 +12,7 @@ export interface Step {
   points?: string[];
 }
 
-export const UPDATED = "2026-12-14";
+export const UPDATED = "2026-12-15";
 
 export const STEPS: Step[] = [
   {
@@ -40,8 +41,106 @@ export const STEPS: Step[] = [
   {
     id: "wedge",
     title: "Pick the industry and the wedge",
+    status: "done",
+    summary: "Chosen on 15 Dec 2026: a lightweight quality-records system (eQMS) for small drug, API and supplement factories, sold foreign-first from $600 a month per factory, growing into the factory's quality-and-production system. Passes all three rules on public proof.",
+    points: [
+      "Paid for today: Qualio from $25,000/year, Greenlight Guru from $12,000, SimplerQMS from $17,500; MasterControl and QT9 have 1,200+ customers each.",
+      "₹50 Cr: ~420 factories at an average $1,200/month, about 1.8% of ~23,500 drug and API plants (FDA register: 7,197 sites in 80 countries, 90% of companies single-factory).",
+      "Degree 1 proven: MasterControl went from QMS to batch records (2019) and equipment (Qualer, 2025).",
+      "Worldwide: the same GMP rules apply under FDA, EU, WHO and India; FDA's CGMP warning letters to drug makers rose from 27 (2021) to 118 (2026).",
+    ],
+  },
+  {
+    id: "market",
+    title: "Know the market: how they work, how competitors build and sell, who to reach",
     status: "current",
-    summary: "Find a wedge that passes all three rules. Small lenders parked on 14 Dec (India-only wedge); next group to be picked from the shortlist below.",
+    summary: "Before designing anything: learn how a factory's quality team works today, how existing products work and how they are sold, build the lists of people to reach, and talk to them. Ends with a pass/fail gate.",
+    points: [
+      "Main obstacle to beat: factories stay on paper until something forces them to change.",
+      "Gate to the next step: 6 of 10 calls describe the pain in their own words, 3 would pay $600/month or take a paid pilot, and 1 consultant agrees to refer.",
+    ],
+  },
+];
+
+export interface Task {
+  text: string;
+  status: TaskStatus;
+  who: "us" | "you" | "both";
+}
+
+export interface Workstream {
+  id: string;
+  title: string;
+  why: string;
+  tasks: Task[];
+}
+
+// Step 4 work, in the order it should start. "us" = research Claude can do; "you" = needs a person.
+export const MARKET_WORK: Workstream[] = [
+  {
+    id: "advisor",
+    title: "1. Get a GMP quality advisor",
+    why: "QA heads trust people who have done the job. An ex-QA head opens doors, checks our understanding and keeps the product right.",
+    tasks: [
+      { text: "Find an ex-QA head from an Indian factory that exports to the US, ideally with FDA inspection experience (LinkedIn, consultants).", status: "todo", who: "you" },
+      { text: "Agree terms: small equity or a monthly fee for a few hours a week.", status: "todo", who: "you" },
+    ],
+  },
+  {
+    id: "how-they-work",
+    title: "2. How factories' quality teams work today",
+    why: "We must know the real workflow (who does what, on paper or in which tool) before we design ours.",
+    tasks: [
+      { text: "Pains and tools from public data: ads, Reddit, YouTube, Google, Maps, job sites (14 Dec run).", status: "done", who: "us" },
+      { text: "What FDA finds: read the 242 CGMP warning letters since 2025 and count the cited failures (document control, investigations, training, data integrity).", status: "doing", who: "us" },
+      { text: "Map each workflow end to end: document lifecycle, deviation → CAPA, change control, training, batch-record review, inspection prep; roles (QA head, QA executive, IPQA, production, plant head).", status: "todo", who: "us" },
+      { text: "Check the maps with the advisor and in the calls; note who decides and who pays.", status: "todo", who: "both" },
+    ],
+  },
+  {
+    id: "teardown",
+    title: "3. How competitors' products work",
+    why: "The product is proven; we learn from what exists and design around what users hate.",
+    tasks: [
+      { text: "Published prices for 15 vendors.", status: "done", who: "us" },
+      { text: "Read help centers, user guides and demo videos of Qualio, SimplerQMS, Greenlight Guru, Scilife, ZenQMS, MasterControl, Matrix One; free templates from OpenRegulatory.", status: "todo", who: "us" },
+      { text: "Sign up for free trials (SimplerQMS, Scilife, QT9, Effivity) and book 2–3 vendor demos as a buyer.", status: "todo", who: "you" },
+      { text: "Write the teardown: feature table per module, step-by-step document and CAPA flows per product, what users like and hate.", status: "todo", who: "us" },
+    ],
+  },
+  {
+    id: "how-they-sell",
+    title: "4. How competitors sell",
+    why: "Copy the channels that work, avoid the ones that don't.",
+    tasks: [
+      { text: "Meta: none of the big vendors advertise; Matrix One is the only eQMS ad.", status: "done", who: "us" },
+      { text: "Sales model from pricing pages: demo-led, annual contracts, a few free trials.", status: "done", who: "us" },
+      { text: "Map their channels: Google search ads and SEO pages, review sites (G2, Capterra), webinars, trade shows, consultant partners, content (templates, YouTube).", status: "todo", who: "us" },
+    ],
+  },
+  {
+    id: "people",
+    title: "5. Find the people",
+    why: "Lists of factories at a trigger moment, and the person to talk to in each.",
+    tasks: [
+      { text: "873 Indian factories registered with FDA (541 single-factory, 559 make APIs) from FDA's register.", status: "done", who: "us" },
+      { text: "242 factories with CGMP warning letters since Jan 2025 (224 drug, 18 supplement).", status: "doing", who: "us" },
+      { text: "FDA inspection results (factories found with problems) and new FDA registrations as further trigger lists.", status: "todo", who: "us" },
+      { text: "GMP consultants who handle warning-letter responses and audit prep (partner list).", status: "todo", who: "us" },
+      { text: "Name the QA head or plant head at the first 50 factories (company sites, LinkedIn).", status: "todo", who: "you" },
+    ],
+  },
+  {
+    id: "outreach",
+    title: "6. Reach out and learn",
+    why: "Only conversations tell us if they will pay; research can't.",
+    tasks: [
+      { text: "Call script: 6 no-pitch questions (in docs/pharma-eqms-product.md).", status: "done", who: "us" },
+      { text: "Free inspection-readiness report as the reason to talk (give first).", status: "todo", who: "us" },
+      { text: "Messages for LinkedIn, email and phone, opened with a fact about their factory (their letter, their FDA registration).", status: "todo", who: "us" },
+      { text: "10 calls: Indian export factories first, then recent warning-letter recipients abroad.", status: "todo", who: "you" },
+      { text: "Score the calls against the gate; decide go, change or stop.", status: "todo", who: "both" },
+    ],
   },
 ];
 
@@ -56,16 +155,18 @@ export const DID: string[] = [
   "Method changed (12 Dec): the wedge must be a job they already pay for; four gates added to the selection guide.",
   "Rule tightened (14 Dec): the wedge itself must work worldwide. Small lenders parked: its KYC / RBI wedge is India-only.",
   "Pharma GMP chosen (14 Dec): deep dive on a lightweight quality system (eQMS) for small plants: wedge, problem, what they use today, other tools, the 1st-degree product and the revenue math.",
+  "Pharma GMP researched in depth (14–15 Dec): second collector run, published competitor prices, factory counts from FDA's register, product document with modules, edges and pricing.",
+  "Decided (15 Dec): pharma GMP eQMS is the idea; foreign-first at $600/month per factory (≥ ₹50,000 per client); Indian export factories count as foreign.",
 ];
 
 export interface IdeaStatus {
   idea: string;
-  status: "researching" | "testing" | "below target" | "backup" | "crowded" | "parked" | "dropped";
+  status: "chosen" | "researching" | "testing" | "below target" | "backup" | "crowded" | "parked" | "dropped";
   why: string;
 }
 
 export const IDEA_STATUS: IdeaStatus[] = [
-  { idea: "Pharma & supplement GMP: lightweight quality system (eQMS) → plant quality-and-manufacturing system", status: "researching", why: "Chosen 14 Dec 2026. Passes all three rules on public proof: standalone eQMS products have 250–1,000+ paying customers (Qualio, MasterControl, Greenlight Guru); same GMP rules worldwide; MasterControl grew from QMS into batch records and equipment. ₹50 Cr needs ~200–500 plants. Risks: many competitors, validation work" },
+  { idea: "Pharma & supplement GMP: lightweight quality system (eQMS) → plant quality-and-manufacturing system", status: "chosen", why: "Chosen 15 Dec 2026, the idea we are working on. Paid for today (Qualio from $25,000/yr, Greenlight Guru from $12,000); ~420 factories at ~$1,200/month reach ₹50 Cr; MasterControl proved the path to batch records and equipment; same GMP rules worldwide. Foreign-first at $600/month. Main risk: factories stay on paper until forced to change" },
   { idea: "Small lenders: RBI-compliance desk → loan system", status: "parked", why: "Parked 14 Dec 2026: the wedge (KYC / RBI compliance) is India-only, so it fails the worldwide rule. Research kept: RBI fined 367 small lenders in 2025–26 (36% for KYC); ₹50 Cr only as their loan system" },
   { idea: "Real estate milestone desk", status: "below target", why: "Hard to make ₹50 Cr from this idea and group: subscription tops out ~₹25–30 Cr; ₹50 Cr needs ~1,800 developers plus home-loan referrals, while the best-funded rival adds ~40 developers a year. Still the best-validated wedge" },
   { idea: "Exporters' compliance desk", status: "backup", why: "Paid for alone (refund consultants, ₹6,999+/month services); new 9-month rule; no public list of who is struggling" },
@@ -110,8 +211,3 @@ export const CHOOSER: { idea: string; checks: [Check, Check, Check, Check, Check
 export const CHOOSER_TESTS = ["Paid for today", "₹50 Cr math", "Leads to degree 1", "Wedge works worldwide", "Public trigger", "Deliverable by hand"];
 export const GATE_COUNT = 4;
 
-export const NEXT: string[] = [
-  "Pharma GMP: count plants worldwide from public registers (FDA, EudraGMDP, CDSCO, supplement and cosmetic registrations).",
-  "Pharma GMP: get real eQMS prices (Qualio, Scilife, QT9, AmpleLogic) and list plants with recent FDA quality findings as a call list.",
-  "10 no-pitch calls (India first, then one other country) before building anything.",
-];

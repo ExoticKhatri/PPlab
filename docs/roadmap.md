@@ -1,12 +1,14 @@
 # Roadmap: from goal to first customers
 
-Where the search for our business stands, what we have learned, and what comes next. Written 26 Nov 2026, updated 14 Dec 2026. The detailed method lives in [product-degrees.md](product-degrees.md) (the selection guide and change log); this file is the map.
+Where the search for our business stands, what we have learned, and what comes next. Written 26 Nov 2026, updated 15 Dec 2026. The detailed method lives in [product-degrees.md](product-degrees.md) (the selection guide and change log); this file is the map.
 
 ```text
 Step 1  Goal and rules ............................ done
 Step 2  Strategy: paid-for, worldwide wedge → degree 1  done
-Step 3  Pick the industry and the wedge ........... IN PROGRESS (stuck on validation)
-Step 4+ Not known yet: written as we discover them
+Step 3  Pick the industry and the wedge ........... done (15 Dec): pharma GMP eQMS
+Step 4  Know the market: how they work, how
+        competitors build and sell, who to reach .. IN PROGRESS
+Step 5+ Not known yet: written once step 4's gate is passed
 ```
 
 Also shown in pplab's Roadmap tab (`app/_components/roadmap/roadmap-data.ts`); update both together.
@@ -31,7 +33,17 @@ Three core rules (14 Dec 2026):
 
 Then expand into the **degree-1 product**, the system the business runs on, and sell both worldwide. Before testing, an idea must pass **four gates**: paid for today, ₹50 Cr math, leads to degree 1, wedge works worldwide. See [the selection rules](product-degrees.md#4-selection-rules).
 
-## Step 3. Pick the industry and the wedge (in progress)
+## Step 3. Pick the industry and the wedge (done, 15 Dec 2026)
+
+**Chosen:** a lightweight quality-records system (eQMS) for small drug, API and supplement factories, sold foreign-first from $600 a month per factory (≥ ₹50,000 per client), growing into the factory's quality-and-production system. Indian factories that export to the US count as foreign customers. Details: [product document](pharma-eqms-product.md), [idea page](../app/_components/idea-detail/ph-gmp.ts), [group analysis](../analyses/pharma-manufacturers/README.md).
+
+Why it passed all three rules:
+- **Paid for today:** Qualio from $25,000/year, Greenlight Guru from $12,000, SimplerQMS from $17,500; MasterControl and QT9 have 1,200+ customers each.
+- **₹50 Cr:** ~420 factories at an average $1,200/month, about 1.8% of ~23,500 drug and API plants. FDA's register lists 7,197 drug and API sites in 80 countries; 90% of the companies have one factory.
+- **Degree 1 proven:** MasterControl went from QMS to batch records (2019) and equipment (Qualer, 2025).
+- **Worldwide:** the same GMP rules apply under FDA, EU, WHO and India; FDA's CGMP warning letters to drug makers rose from 27 (2021) to 118 (2026).
+
+The history of how we got here follows.
 
 ### What we did
 
@@ -111,8 +123,52 @@ The first four are gates (must pass); the last two make the test fast:
 
 Pharma GMP and freight forwarders pass the four gates on our earlier research; both need a deep dive. Every India-compliance wedge fails gate 4.
 
-## Next actions (from 14 Dec 2026)
+## Step 4. Know the market (in progress, from 15 Dec 2026)
 
-1. **Pharma GMP: count plants worldwide** from public registers (FDA, EudraGMDP, CDSCO, supplement and cosmetic registrations).
-2. **Pharma GMP: real prices and a call list:** eQMS quotes (Qualio, Scilife, QT9, AmpleLogic); plants with recent FDA quality findings.
-3. **10 no-pitch calls** (India first, then one other country) before building anything.
+Before designing anything: learn how a factory's quality team works today, how existing products work and how they are sold, build the lists of people to reach, and talk to them. The main obstacle to beat: factories stay on paper until something forces them to change.
+
+"Research" = work Claude can do from public sources; "you" = needs a person.
+
+### 4.1 Get a GMP quality advisor (you)
+- [ ] Find an ex-QA head from an Indian factory that exports to the US, ideally with FDA inspection experience (LinkedIn, consultants).
+- [ ] Agree terms: small equity or a monthly fee for a few hours a week.
+
+### 4.2 How factories' quality teams work today
+- [x] Pains and tools from public data: ads, Reddit, YouTube, Google, Maps, job sites (14 Dec run). *(research)*
+- [ ] **Doing:** read the 242 CGMP warning letters since 2025 and count the cited failures (document control, investigations, training, data integrity). *(research)*
+- [ ] Map each workflow end to end: document lifecycle, deviation → CAPA, change control, training, batch-record review, inspection prep; roles (QA head, QA executive, IPQA, production, plant head). *(research)*
+- [ ] Check the maps with the advisor and in the calls; note who decides and who pays. *(together)*
+
+### 4.3 How competitors' products work
+- [x] Published prices for 15 vendors. *(research)*
+- [ ] Read help centers, user guides and demo videos of Qualio, SimplerQMS, Greenlight Guru, Scilife, ZenQMS, MasterControl, Matrix One; free templates from OpenRegulatory. *(research)*
+- [ ] Sign up for free trials (SimplerQMS, Scilife, QT9, Effivity) and book 2–3 vendor demos as a buyer. *(you)*
+- [ ] Write the teardown: feature table per module, step-by-step document and CAPA flows per product, what users like and hate. *(research)*
+
+### 4.4 How competitors sell
+- [x] Meta: none of the big vendors advertise; Matrix One is the only eQMS ad. *(research)*
+- [x] Sales model from pricing pages: demo-led, annual contracts, a few free trials. *(research)*
+- [ ] Map their channels: Google search ads and SEO pages, review sites (G2, Capterra), webinars, trade shows, consultant partners, content (templates, YouTube). *(research)*
+
+### 4.5 Find the people
+- [x] 873 Indian factories registered with FDA (541 single-factory, 559 make APIs). *(research)*
+- [ ] **Doing:** 242 factories with CGMP warning letters since Jan 2025 (224 drug, 18 supplement). *(research)*
+- [ ] FDA inspection results and new FDA registrations as further trigger lists. *(research)*
+- [ ] GMP consultants who handle warning-letter responses and audit prep (partner list). *(research)*
+- [ ] Name the QA head or plant head at the first 50 factories. *(you)*
+
+Contact details stay in `analyses/pharma-leads/raw/` (not committed).
+
+### 4.6 Reach out and learn
+- [x] Call script: 6 no-pitch questions ([product document](pharma-eqms-product.md), section 10). *(research)*
+- [ ] Free inspection-readiness report as the reason to talk (give first). *(research)*
+- [ ] Messages for LinkedIn, email and phone, opened with a fact about their factory. *(research)*
+- [ ] 10 calls: Indian export factories first, then recent warning-letter recipients abroad. *(you)*
+- [ ] Score the calls against the gate; decide go, change or stop. *(together)*
+
+### Gate to step 5 (design and build)
+- 6 of 10 calls describe the pain (outdated documents, CAPA, training records) in their own words;
+- 3 would pay $600/month or take a paid pilot;
+- 1 GMP consultant agrees to refer clients.
+
+If most say "paper works fine" or nobody pays more than ~$100/month: change the offer or stop.

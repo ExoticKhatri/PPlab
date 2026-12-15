@@ -1,10 +1,11 @@
 "use client";
 
 import type { ReactNode } from "react";
-import type { IdeaStatus, Step } from "./roadmap-data";
-import { CHOOSER, CHOOSER_TESTS, DID, GATE_COUNT, IDEA_STATUS, LADDER, LESSONS, NEXT, STEPS, UPDATED } from "./roadmap-data";
+import type { IdeaStatus, Step, Task } from "./roadmap-data";
+import { CHOOSER, CHOOSER_TESTS, DID, GATE_COUNT, IDEA_STATUS, LADDER, LESSONS, MARKET_WORK, STEPS, UPDATED } from "./roadmap-data";
 
 const STATUS_TONE: Record<IdeaStatus["status"], string> = {
+  chosen: "border-emerald-300/60 bg-emerald-300/20 text-emerald-100",
   researching: "border-sky-300/40 bg-sky-300/10 text-sky-200",
   testing: "border-emerald-300/40 bg-emerald-300/10 text-emerald-200",
   "below target": "border-orange-300/40 bg-orange-300/10 text-orange-200",
@@ -61,10 +62,46 @@ function Check({ value }: { value: boolean | "weak" }) {
   return <span className="rounded-full bg-rose-300/15 px-2 py-0.5 text-xs text-rose-200">No</span>;
 }
 
-// Everything we know about the step we're on.
-function CurrentStepDetail() {
+const TASK_TONE: Record<Task["status"], string> = {
+  done: "border-emerald-300/50 bg-emerald-300 text-black",
+  doing: "border-amber-300/60 bg-amber-300/20 text-amber-100",
+  todo: "border-white/20 text-white/40",
+};
+const TASK_MARK: Record<Task["status"], string> = { done: "✓", doing: "…", todo: "" };
+const WHO: Record<Task["who"], string> = { us: "research", you: "you", both: "together" };
+
+// Step 4: the workstreams of the step we're on.
+function MarketStepDetail() {
   return (
     <div className="mt-5 grid gap-4 lg:grid-cols-2">
+      {MARKET_WORK.map((w) => (
+        <Card key={w.id} title={w.title}>
+          <p className="text-xs leading-relaxed text-white/50">{w.why}</p>
+          <ul className="mt-3 space-y-2">
+            {w.tasks.map((t) => (
+              <li key={t.text} className="flex gap-2.5 text-sm leading-relaxed text-white/75">
+                <span aria-label={t.status} className={`mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded border text-[10px] font-bold ${TASK_TONE[t.status]}`}>
+                  {TASK_MARK[t.status]}
+                </span>
+                <span>
+                  {t.text}
+                  <span className={`ml-2 rounded-full px-1.5 py-0.5 align-middle text-[10px] uppercase tracking-wide ${t.who === "you" ? "bg-sky-300/15 text-sky-200" : "bg-white/5 text-white/40"}`}>{WHO[t.who]}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      ))}
+    </div>
+  );
+}
+
+// Step 3 (done): how we picked the idea. Folded away by default.
+function WedgeStepDetail() {
+  return (
+    <details className="group mt-4">
+      <summary className="cursor-pointer text-xs text-emerald-300/80 hover:text-emerald-200">How we picked it: ideas, lessons and the chooser</summary>
+    <div className="mt-4 grid gap-4 lg:grid-cols-2">
       <Card title="What we did">
         <List items={DID} />
       </Card>
@@ -136,17 +173,8 @@ function CurrentStepDetail() {
         </div>
         <p className="mt-3 text-xs text-white/45">The first four are gates: an idea must pass all of them. Pharma GMP and freight forwarders pass all four on earlier research; every India-compliance wedge (small lenders, real estate, exporters) fails the worldwide gate.</p>
       </Card>
-      <Card title="Next actions" wide>
-        <ol className="space-y-2">
-          {NEXT.map((a, n) => (
-            <li key={a} className="flex gap-3 text-sm leading-relaxed text-white/75">
-              <span className="grid h-5 w-5 shrink-0 place-items-center rounded border border-white/20 font-mono text-[10px] text-white/50">{n + 1}</span>
-              {a}
-            </li>
-          ))}
-        </ol>
-      </Card>
     </div>
+    </details>
   );
 }
 
@@ -177,7 +205,8 @@ export default function Roadmap() {
                   <List items={s.points} />
                 </div>
               )}
-              {s.status === "current" && <CurrentStepDetail />}
+              {s.id === "wedge" && <WedgeStepDetail />}
+              {s.id === "market" && <MarketStepDetail />}
             </li>
           ))}
 
@@ -188,7 +217,7 @@ export default function Roadmap() {
             <p className="font-mono text-xs text-white/35">Step {STEPS.length + 1} onwards</p>
             <h2 className="mt-1 text-xl font-semibold tracking-tight text-white/50">Not known yet</h2>
             <p className="mt-1.5 max-w-3xl text-sm leading-relaxed text-white/45">
-              The steps after this one will be written as we discover them, once a wedge is validated. They are likely to cover building the first version and winning the first paying customers, but the order and shape are open.
+              Written once the step 4 gate is passed. Likely: design the product (flows, Part 11 requirements, clickable prototype), build document control and training first, and win 2–3 paid pilot factories. The order and shape are still open.
             </p>
             <div className="mt-4 grid gap-2 sm:grid-cols-3" aria-hidden>
               {[0, 1, 2].map((k) => (

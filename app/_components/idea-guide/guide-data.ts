@@ -390,4 +390,5 @@ export const CHANGELOG = [
   { date: "2026-12-12", text: "Method changed: the wedge must be a job the customer already pays for today. Four gates before scoring (paid for today, ₹50 Cr math, leads to degree 1, can go global); a \"map what they pay for\" step and no-pitch calls added. Small-lender wedge moved to KYC cleanup and upload" },
   { date: "2026-12-14", text: "Gate 4 tightened: the wedge itself must work worldwide, not only the later system. Small lenders parked (KYC / RBI wedge is India-only)" },
   { date: "2026-12-14", text: "Pharma GMP chosen: lightweight eQMS for small plants as the wedge, plant quality-and-manufacturing system as degree 1 (deep dive on /ideas/ph-gmp)" },
+  { date: "2026-12-15", text: "Pharma GMP eQMS finalised as the idea; foreign-first at $600/month per factory. Step 3 closed; step 4 (know the market: workflows, competitor products and sales, lead lists, outreach) started" },
 ];
