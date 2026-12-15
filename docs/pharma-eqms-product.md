@@ -8,7 +8,11 @@ Labels used below: **[proven]** = public data or people's own words, with the so
 
 ## 1. In one paragraph
 
-We build a **ready-to-use quality-records system (eQMS) for small drug, API and supplement factories**. It keeps SOPs and forms under version control so an outdated form can never be used, runs deviations, CAPA and change control, keeps training records tied to each SOP version, and produces an audit pack in one click. It is live in days, priced per factory (not per user), and sold first to Indian plants (revised Schedule M, export audits) and then to small plants in the US, EU and other countries. Later it grows into the factory's full quality-and-production system (batch records, equipment, suppliers), the path MasterControl already proved.
+We build a **ready-to-use quality-records system (eQMS) for small drug, API and supplement factories that sell into the US and EU**. It keeps SOPs and forms under version control so an outdated form can never be used, runs deviations, CAPA and change control, keeps training records tied to each SOP version, and produces an audit pack in one click. It is live in days and priced per factory (not per user), from **$600 a month**. Later it grows into the factory's full quality-and-production system (batch records, equipment, suppliers), the path MasterControl already proved.
+
+**Decision (15 Dec 2026): foreign-first.** We sell to factories under FDA or EU inspection, where prices are already high. Indian factories that export to the US (873 on FDA's register) count as foreign customers: same standards, same price. Indian factories selling only in India are parked for now. Goal per client: ≥ ₹50,000 a month.
+
+**The main obstacle:** factories stick with paper and folders until something forces them to change. So we sell at the moment of pressure (an FDA warning letter, an inspection finding, a new registration, a QA hire) and make switching almost no effort (section 8).
 
 ---
 
@@ -26,7 +30,13 @@ We build a **ready-to-use quality-records system (eQMS) for small drug, API and 
 
 **Our working market [plan]:** about **23,500 drug and API plants** (India 10,500 + EU 7,292 + US 3,334 + China ~1,300 + other FDA-listed 1,061), or **about 38,500** with US supplement makers. Plants that sell only at home in Brazil, Bangladesh, Pakistan, Indonesia and similar countries are not counted, so this is a floor.
 
-**Who exactly we sell to [plan, from the data]:** single-factory companies with 20–300 staff and a QA team of 2–10 people. FDA's register shows these are the majority (90% of registered companies have one factory).
+**Who exactly we sell to [plan, from the data]:** single-factory companies with 20–300 staff and a QA team of 2–10 people, selling into the US or EU. FDA's register shows these are the majority (90% of registered companies have one factory).
+
+**First targets, in order [plan]:**
+1. **Factories that just received an FDA warning letter for manufacturing quality (CGMP).** Drug makers got 27 such letters in 2021, 40 in 2022, 79 in 2024, 106 in 2025 and 118 in 2026; supplement makers 18 since 2025 **[proven: FDA warning-letter list, our count, 15 Dec 2026]**. 242 letters since January 2025 = our first lead list.
+2. **Indian factories registered with FDA: 873**, of which 541 are their company's only factory and 559 make APIs; mostly in Telangana (151), Gujarat (163), Maharashtra (100) and Andhra Pradesh (98) **[proven: FDA register, our count]**. Same time zone and language, so they are the fastest route to our first references.
+3. **US supplement makers** (~15,000 firms under 21 CFR 111): many small, paper-based and inspected by FDA.
+4. **Small US and EU drug and API factories** (3,334 US and 873 EU sites on FDA's register; 7,292 EU authorisations), once we have references.
 
 ---
 
@@ -49,6 +59,7 @@ We build a **ready-to-use quality-records system (eQMS) for small drug, API and 
 Six modules. Each one answers a problem above.
 
 ### 4.1 Document control (the heart)
+
 - SOPs, forms, specifications and batch-record templates with versions, review and approval by e-signature.
 - **Only the current version can be opened or printed.** When a new version goes live, the old one is withdrawn everywhere at once.
 - **Controlled paper copies:** every printed form carries a copy number, the version, a "valid until superseded" stamp and a QR code. Scanning the QR on the floor shows at once if the copy is still current. *(This targets the "outdated attachment" failure directly, and lets plants keep paper on the floor while the control moves to software.)*
@@ -56,33 +67,40 @@ Six modules. Each one answers a problem above.
 - Bulk import from Word, PDF, SharePoint or shared folders.
 
 ### 4.2 Training records
+
 - Training matrix: who must be trained on which SOP.
 - When an SOP changes, everyone affected is assigned "read and understood" with e-signature; a person can't be marked qualified until done.
 - Simple quizzes for critical SOPs; training records ready for the audit pack.
 - **Unlimited floor users** (operators read and sign only), so a plant with 150 operators doesn't pay per head.
 
 ### 4.3 Deviations and CAPA
+
 - Log a deviation from a phone or the floor terminal in under 2 minutes.
 - Guided investigation (5 Whys, fishbone) with a required root cause before closing, matching what FDA cites under 211.192.
 - CAPA with owners, due dates, effectiveness checks and escalation when overdue.
 
 ### 4.4 Change control
+
 - Change request → impact check (which SOPs, batch records, training, equipment are affected) → approvals → linked tasks → closure.
 - Approving a change automatically opens the document revisions and retraining it needs.
 
 ### 4.5 Audit and inspection readiness
+
 - **One-click audit pack:** current SOP list, training status, open deviations and CAPAs, change history, with audit trail.
 - **Inspection-readiness score** mapped to the rules FDA cites most (211.22(d), 211.192, 211.100, 211.188) and to Schedule M sections for India. Shows what an inspector would find today.
 - Internal audit and supplier audit checklists.
 
 ### 4.6 Part 11 / Annex 11 foundations and the validation pack
+
 - Audit trail on every record, e-signatures with meaning (author, reviewer, approver), role-based access, password and session rules, time-stamped records.
 - **Validation pack included**: requirements, risk assessment, IQ/OQ test scripts with our executed evidence, traceability matrix and release notes for every update, so the plant only runs a short PQ on its own processes. We show the evidence instead of saying "prevalidated".
 
 ### Ready-made content (day one)
+
 - **GMP SOP starter library**: ~60 SOP and form templates for drug, API and supplement (21 CFR 111) plants, plus a **revised Schedule M gap checklist** for India. *(Indian sellers already advertise paid SOP libraries on Meta [our data]; Greenlight Guru users value "how much free [material] they give you" [our data].)*
 
 ### What we do NOT build in the first version
+
 LIMS, a full MES, ERP, complaint handling for marketed products, regulatory submissions. These are later modules or integrations.
 
 ---
@@ -97,7 +115,7 @@ LIMS, a full MES, ERP, complaint handling for marketed products, regulatory subm
 | 4 | **Validation evidence included, shown openly** | Buyers distrust "prevalidated" claims; switching is "always painful not to mention the validation effort" **[our data]** | All, especially low-cost tools without validation support |
 | 5 | **Built for drug, API and supplement GMP** (21 CFR 211, 111, EU GMP, Schedule M) | The cheap end is aimed at medical devices: Greenlight Guru, Veeva QuickVault, Matrix One **[our data]** | Greenlight Guru, QuickVault, Matrix One, generic ISO tools (Effivity) |
 | 6 | **Inspection-readiness score tied to FDA's most-cited rules** | 211.22(d) and 211.192 lead FDA findings **[proven]** | Generic QMS tools |
-| 7 | **India-ready**: INR pricing with GST invoices, Schedule M checklist, Hindi screens for floor staff | No eQMS ads in India at all; QA staff learn CAPA and data integrity from Hindi videos (376K and 225K views) **[our data]** | AmpleLogic, Caliber (enterprise-only), foreign eQMS |
+| 7 | **India-built, FDA-ready**: Hindi screens for floor staff in Indian export plants, Schedule M checklist kept for later, Indian team in the same time zone as Indian export plants | No eQMS ads in India at all; QA staff learn CAPA and data integrity from Hindi videos (376K and 225K views) **[our data]** | AmpleLogic, Caliber (enterprise-only), foreign eQMS |
 | 8 | **AI helpers** for drafting deviation reports, root-cause prompts and SOP change impact **[plan]** | Writing investigations is the heaviest QA workload **[our data: YouTube]**; buyers expect cheaper software "in the age of AI" (YouTube comment) | All incumbents |
 | 9 | **Easy exit**: export everything (documents, records, audit trail) any time | Lock-in and painful switching are a known fear **[our data]** | All |
 
@@ -118,56 +136,62 @@ The proven path: MasterControl went from quality software to electronic batch re
 
 ---
 
-## 7. Pricing, India and worldwide [plan]
+## 7. Pricing, foreign-first [plan]
 
-**Principles:** priced per factory, monthly (annual = 10 months' price), unlimited floor users, price on the website. Benchmarks: Greenlight Guru from $1,000/month, SimplerQMS ≈$1,458, Qualio ≈$2,083, Intellect from $2,000, Effivity (generic ISO) $217 **[proven]**.
+**Principles:** priced per factory, monthly (annual = 10 months' price), unlimited floor users, price on the website, cancel anytime with full export. Benchmarks: Greenlight Guru from $1,000/month, SimplerQMS ≈$1,458, Qualio ≈$2,083, Intellect from $2,000, Effivity (generic ISO) $217 **[proven]**.
 
-### Plans
+### Plans (USD per factory per month)
 
-| Plan | What's included | Worldwide (USD / factory / month) | India (₹ / factory / month, + GST) |
+| Plan | What's included | Price | In ₹ (at ₹84/$) |
 | --- | --- | --- | --- |
-| **Docs** | Document control + training records, controlled paper copies, up to 10 approvers, unlimited floor users | **$350** | **₹7,500** |
-| **Core** (the wedge) | Docs + deviations, CAPA, change control, audit pack, readiness score, validation pack, 25 approvers | **$800** | **₹20,000** |
-| **Plant** (degree 1) | Core + electronic batch records, equipment and calibration, supplier qualification, unlimited approvers | **$2,000** | **₹50,000** |
-| Extra factory (same company) | Any plan | −30% per extra factory | −30% per extra factory |
-| Setup (optional, one-time) | SOP import, template set-up, validation support | **$2,000** | **₹40,000** |
+| **Docs** | Document control + training records, QR-controlled paper copies, unlimited floor users | **$300** | ₹25,200 |
+| **Core** (the wedge, main entry) | Docs + deviations, CAPA, change control, audit pack, readiness score, validation pack | **$600** | **₹50,400** |
+| **Plant** (degree 1) | Core + electronic batch records, equipment and calibration, supplier qualification | **$1,500** | ₹1.26 lakh |
+| Extra factory (same company) | Any plan | −30% per extra factory | — |
+| Setup (optional, one-time) | SOP import, template set-up, validation support | **$1,500** | ₹1.26 lakh |
+| **Warning-letter response kit** (optional, one-time) | CAPA plan for every FDA finding, tracking to closure, evidence pack for the response | **$2,500** | ₹2.1 lakh |
 
-**Why these prices:** Core at $800 sits below the cheapest published life-science eQMS (Greenlight Guru $1,000) and far below Qualio; Docs at $350 competes with "paper + SharePoint" and generic ISO tools. One document-control specialist costs a US plant $64,000+ a year; Core is $9,600 a year. In India, ₹20,000/month (₹2.4 lakh a year) is less than one QA executive's salary.
+**Why these prices:** Core at $600 meets the goal of ≥ ₹50,000 per client, and is 40% below the cheapest published life-science eQMS (Greenlight Guru, $1,000) and 70% below Qualio. One GMP document-control specialist costs a US plant $64,000+ a year; Core is $7,200 a year. Docs at $300 is the answer to "we'll stay on paper": less than a day of a consultant's time per month.
 
-**Indian export plants:** the 873 Indian factories on FDA's register face FDA audits; they are the first buyers for Core and the most likely to move to Plant.
+**Indian export factories** (873 on FDA's register) pay the same USD prices: they are judged by FDA's standards. *Parked:* an India-only price list for domestic-only factories (Docs ₹7,500, Core ₹20,000, Plant ₹50,000) for later.
 
 ### How the price per customer grows
 
-- **Land** with Docs or Core; **expand** to Plant as eBMR and equipment launch; add factories in groups.
+- **Land** with Core (or Docs for paper-loyal plants); **expand** to Plant as batch records and equipment launch; add factories in groups.
 - Early customers keep their price for 24 months; list prices rise as modules are added.
-- Expected average revenue per factory **[plan]**: worldwide $800 (year 1) → $1,100 (year 3) → $1,350 (year 5); India ₹20,000 → ₹25,000 → ₹30,000.
+- Expected average revenue per factory **[plan]**: $650 (year 1, mostly Core) → $900 (year 3) → $1,200 (year 5, a third on Plant).
 
 ### Path to ₹50 Cr a year [plan]
 
-At ₹84 per dollar. "Run-rate" = monthly revenue × 12 at the end of that year.
-
-| Year end | India factories × avg/month | Worldwide factories × avg/month | Monthly revenue | Annual run-rate |
+| Year end | Factories | Avg per factory / month | Monthly revenue | Annual run-rate |
 | --- | --- | --- | --- | --- |
-| 1 | 25 × ₹20,000 = ₹5.0 L | 5 × $800 = ₹3.4 L | ₹8.4 L | **≈ ₹1 Cr** |
-| 2 | 70 × ₹22,000 = ₹15.4 L | 40 × $900 = ₹30.2 L | ₹45.6 L | **≈ ₹5.5 Cr** |
-| 3 | 120 × ₹25,000 = ₹30 L | 140 × $1,100 = ₹1.29 Cr | ₹1.59 Cr | **≈ ₹19 Cr** |
-| 4 | 150 × ₹28,000 = ₹42 L | 260 × $1,300 = ₹2.84 Cr | ₹3.26 Cr | **≈ ₹39 Cr** |
-| 5 | 170 × ₹30,000 = ₹51 L | 330 × $1,350 = ₹3.74 Cr | ₹4.25 Cr | **≈ ₹51 Cr** |
+| 1 | 30 | $650 | $19,500 = ₹16.4 L | **≈ ₹2 Cr** |
+| 2 | 120 | $750 | $90,000 = ₹75.6 L | **≈ ₹9 Cr** |
+| 3 | 260 | $900 | $234,000 = ₹1.97 Cr | **≈ ₹24 Cr** |
+| 4 | 360 | $1,050 | $378,000 = ₹3.18 Cr | **≈ ₹38 Cr** |
+| 5 | 420 | $1,200 | $504,000 = ₹4.23 Cr | **≈ ₹51 Cr** |
 
-- **500 customers in year 5** = about **2.1% of ~23,500 drug and API plants**, or **1.3% of ~38,500** including US supplement makers.
-- **India gives ~12% of revenue** and is the proving ground; **~88% comes from abroad**. India alone can't reach ₹50 Cr: at ₹30,000/month it would need ~1,390 factories (13% of all Indian units).
-- **Reality check:** Qualio took about 7 years (2014–2021) to pass 250 customers **[proven]**. Reaching 500 in 5 years needs a faster channel than theirs (consultant partners and search), so treat this table as the target, not a forecast.
+- **420 customers in year 5** ≈ 1.8% of ~23,500 drug and API plants, or 1.1% of ~38,500 including US supplement makers.
+- Every client pays ≥ ₹50,000 a month from day one (Core), above the goal.
+- **Reality check:** Qualio took about 7 years (2014–2021) to pass 250 customers **[proven]**. This table is a target, not a forecast; check it after the first 10 paying customers.
 
 ---
 
-## 8. How we reach buyers [plan, from the data]
+## 8. How we get past "we'll stay on paper" [plan, from the data]
 
-- **Not Meta**: none of the big eQMS vendors advertise there **[our data]**.
-- **Google search**: "QMS software cost per month", "MasterControl alternative", "best eQMS for small pharma company", "is SharePoint an eQMS", "21 CFR Part 11 compliant document control" **[our data]**.
-- **GMP consultants as partners** (they run Schedule M gap assessments and FDA audit prep; they recommend tools) with a referral share.
-- **Public triggers**: FDA Form 483s and warning letters (85 drug-maker letters in 2025), new Schedule M inspections, FDA register (9,895 sites with registrant names).
-- **India first**: hubs found on Maps (Baddi, Ahmedabad, Vadodara, Hyderabad, Aurangabad); 83% of plants have a website and 90% list a phone **[our data]**.
-- **Communities**: r/MedicalDevices and r/biotech carry the buyer conversations abroad **[our data]**.
+1. **Sell at the moment they are forced to change.** Public triggers:
+   - **FDA warning letters** (CGMP): 118 to drug makers in 2026 so far, rising every year **[proven]**. Each must answer FDA and show corrective actions.
+   - **FDA Form 483s:** a factory has 15 business days to send FDA a credible response, including corrective actions tracked to closure.
+   - **New FDA registrations:** a new factory must set up its quality system.
+   - **Job ads for QA or document-control staff:** a company hiring someone to do this by hand already has the budget.
+2. **Control paper instead of banning it.** QR-controlled printed copies: the floor keeps paper; the failure inspectors punish (outdated copies) goes away.
+3. **Zero-effort switch.** "Send us your SOP folder, live in 48 hours." We do the import. Validation evidence comes ready. Monthly billing, cancel anytime, full export.
+4. **Give first.** A free inspection-readiness report: upload the SOP list and training records, see what an FDA inspector would flag (mapped to the most-cited rules). A concrete risk breaks inertia.
+5. **Consultant partners.** Remediation and audit-prep consultants are in the room after a warning letter; they refer us and earn a revenue share.
+6. **Start narrow.** Recent warning-letter recipients and Indian export factories first; US supplement makers next; larger drug and API plants once we have references.
+7. **Search, not Meta.** Buyers search "QMS software cost per month", "MasterControl alternative", "best eQMS for small pharma company", "is SharePoint an eQMS"; none of the big vendors advertise on Meta **[our data]**.
+
+**Trust is the hardest part of foreign-first.** A US QA head buying from an unknown Indian start-up will ask for references, Part 11 evidence and data security (hosting region, backups, SOC 2 later). The first 3–5 customers, ideally Indian export factories and recent warning-letter recipients, matter more than the first 50 leads.
 
 ---
 
@@ -175,17 +199,18 @@ At ₹84 per dollar. "Run-rate" = monthly revenue × 12 at the end of that year.
 
 | Risk | Answer |
 | --- | --- |
-| Small plants stay on paper on purpose | Docs plan at $350 / ₹7,500; QR-controlled paper so they don't have to drop paper |
+| Small plants stay on paper on purpose | Sell at trigger moments (section 8); Docs plan at $300; QR-controlled paper so they don't have to drop paper |
 | Cheap rivals entering (Matrix One, QuickVault) | Drug/API/supplement focus; India; published price; validation evidence |
 | Validation liability | Validation pack with real evidence; clear split of what the plant must still do |
-| Long, careful sales | Start with Indian export plants under audit pressure; consultant partners |
+| Long, careful sales | Start with warning-letter recipients and Indian export plants; consultant partners |
+| Trust: foreign buyer, unknown Indian vendor | References from first customers; validation evidence; clear data-security page |
 | ₹50 Cr pace | Keep the 5-year table as the target; check it against calls and first sales |
 
 ---
 
 ## 10. What to test before building
 
-10 no-pitch calls with QA heads (India first, then the US or EU):
+10 no-pitch calls with QA heads (Indian export factories first, then recent warning-letter recipients in the US or EU):
 1. What do you use today for SOPs, deviations, CAPA and training? What does it cost, including people?
 2. When did an outdated document or missing record last cause a finding or a scare?
 3. Have you looked at eQMS software? Why did you buy it or not?
