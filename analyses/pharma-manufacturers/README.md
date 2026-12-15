@@ -16,7 +16,7 @@
 
 Drug, API, supplement and cosmetic manufacturers that must follow GMP. Every plant must keep controlled SOPs and forms, batch records, deviations, CAPA, change control and training records, and show them to inspectors (US FDA, EU, WHO-GMP, India's CDSCO and revised Schedule M). The QA head or plant head owns this.
 
-**Sourced counts so far:** ~10,500 units in India (Business Standard, 29 Dec 2025); 4,676 drug manufacturing sites in FDA's catalogue (FY2018, RAPS); ~1,300–1,600 pharma manufacturers in China (IBISWorld 2025). Not yet counted: EU, US supplement and cosmetic makers. Detail and dates: the [idea page](../../app/_components/idea-detail/ph-gmp.ts).
+**Confirmed counts (15 Dec 2026):** FDA's live register lists 7,197 drug and API manufacturing sites in 80 countries (USA 3,334, China 1,056, India 873, EU 873); 4,556 of its 5,048 companies (90%) have one factory. India ~10,500 units; EU 7,292 manufacturing authorisations (third-party sum of EudraGMDP); China ~1,300–1,600; US supplement firms ~15,000 (FDA 2007 estimate). Working market ≈ 23,500 drug and API plants, ≈ 38,500 with US supplement makers. Product, edges and pricing: [docs/pharma-eqms-product.md](../../docs/pharma-eqms-product.md).
 
 ## 2. Can we reach them? Not through Meta
 
@@ -93,7 +93,7 @@ Google showed **no sponsored ads** for "eqms software price", "qms software for 
 - **US/EU job totals:** Indeed and LinkedIn totals are not reachable by our tools; only sample postings.
 - **Prices:** Matrix One, Veeva QuickVault, MasterControl, AmpleLogic and Caliber are not public.
 - **Buyers in India:** no Indian buyer voice yet (r/IndianPharma is private; YouTube is staff).
-- **Counts:** EU manufacturers, US supplement (21 CFR 111) and cosmetic makers.
+- **Counts:** EU figure is a third-party sum; US supplement figure is a 2007 FDA estimate; home-market-only plants in other countries are not counted.
 - **Play Store** is off-target for this group; skip in future runs.
 
 ## Earlier run (3 Nov 2026, India-led)
