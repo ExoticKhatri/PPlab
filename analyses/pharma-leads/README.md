@@ -55,3 +55,21 @@ Source: FDA Drug Establishments Current Registration Site, download file of 14 D
 
 - FDA inspection outcomes (Form 483s, "official action indicated" classifications) and new FDA registrations as further trigger lists.
 - GMP consultants who handle warning-letter responses (partner list).
+
+## Letters by product type (full text, read 16 Dec 2026)
+
+All 242 CGMP letters since Jan 2025:
+
+- OTC consumer drugs: 118 (US 68, China 19, India 6)
+- Sterile: 38 (US 17, India 5)
+- Other finished drugs: 37 (US 15, India 12)
+- APIs: 34 (India 16, China 12, US 4)
+- Dietary supplements: 15 (all US)
+
+Other counts:
+
+- 40 letters follow an FDA records request under 704(a)(4): China 22, India 6, US 5.
+- 43 letters mention records that were refused, delayed or not provided.
+- 45 letters mention contract manufacturing.
+
+Used to choose the first group: [docs/pharma-first-group.md](../../docs/pharma-first-group.md).

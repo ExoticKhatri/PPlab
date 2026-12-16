@@ -75,6 +75,25 @@ US small drug makers score one point higher on paper. **We still start with Indi
 - Factories are clustered in four states, so one trip can cover a whole cluster. We share their time zone and language. None of this is true for the US, China or EU groups.
 - Supplement facility registrations are not published by FDA, so there is no list to work from.
 
+## What the 242 warning letters say about each group (read 16 Dec 2026)
+
+We read the full text of all 242 CGMP warning letters issued since January 2025 and sorted them by product type and country.
+
+| Product type | All | US | India | China |
+|---|---|---|---|---|
+| OTC consumer drugs (sanitizer, sunscreen, antiseptic and similar) | 118 | 68 | 6 | 19 |
+| Sterile drugs (injectables, eye drops, outsourcing facilities) | 38 | 17 | 5 | 2 |
+| Other finished drugs | 37 | 15 | 12 | 4 |
+| APIs | 34 | 4 | 16 | 12 |
+| Dietary supplements | 15 | 15 | 0 | 0 |
+
+**[proven: FDA warning letters, our reading]**
+
+- **India's letters fit our first group.** Of the 39 Indian letters, 16 went to API makers and 17 to finished-dose makers (12 other finished drugs plus 5 sterile), with only 6 to OTC makers. These are the factories we picked.
+- **The US group is mostly OTC makers.** 68 of the 119 US letters went to OTC consumer-drug makers. When we move to the US (group 2), the pitch will be to small OTC and contract makers, not prescription-drug plants.
+- **Many letters come from records requests, not site visits.** 40 of the 242 letters (22 of China's 37, 6 of India's 39) follow FDA asking for records under section 704(a)(4). 43 letters mention records that were refused, delayed or not provided. A factory that can send clean, complete records the same day avoids this. That is exactly what document control plus the readiness score gives.
+- 45 letters mention contract manufacturing, so a factory's customers also feel the risk. We can use this as a referral angle later.
+
 ## What this changes in the plan
 
 1. **Product:** no change to the six modules. Add an **API (ICH Q7) template set** next to the Part 211 one. The SOP library and the readiness score must speak "FDA inspection of an Indian export plant": data integrity, investigations, quality-unit oversight.
@@ -87,7 +106,6 @@ US small drug makers score one point higher on paper. **We still start with Indi
 
 ## Still to collect
 
-- Split the 242 warning letters by product type: API, finished Rx, OTC, supplement. The full letter text is being re-read now.
 - The Indian sites currently on import alert 66-40, from FDA's import alert pages.
 - Which of the ~630 factories got a 483 in FY2025. FDA publishes 483s only for some firms, so this will be partial.
 
