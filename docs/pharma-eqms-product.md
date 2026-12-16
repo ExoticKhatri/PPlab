@@ -213,6 +213,50 @@ India is where we win references, not where we reach ₹50 Cr. A low Indian pric
 
 If 3 of 10 accept ₹50,000 or a paid pilot, keep the price. If most name ₹25,000–35,000, take the design-partner floor for the first five and move the main push to US small drug makers at $600.
 
+### Raising the odds they pay ₹50,000 (and what must change below ₹30,000) [plan, 16 Dec 2026]
+
+**Ways to make ₹50,000 easier to say yes to:**
+
+1. **Compare it with money they already spend, not with "software".**
+   - One QA or document executive costs ≈ ₹25–45k a month **[estimate]**.
+   - A QA manager costs ₹83k–1.67 lakh a month **[confirmed: AmbitionBox]**.
+   - Consultants' mock audits and remediation days cost more again.
+   - The free readiness report should end with their own numbers: hours spent compiling for an inspection, open CAPAs, overdue training.
+2. **Sell an outcome, not a tool: "inspection-ready service".** Core plus a monthly readiness review with our GMP advisor and a remote mock audit each quarter. Indian buyers pay for expert people more easily than for software, and this sits next to the consultant's fee rather than the software budget.
+3. **Ramp the price in the contract.** Year 1 ₹30,000, year 2 ₹40,000, year 3 ₹50,000, signed upfront. They start low; we reach list price without a second negotiation.
+4. **Land small, then expand.** Start with Docs at ₹20–25k (document control and training only). Add deviations/CAPA, change control and audit pack to reach Core at ₹50k. Later add batch records and equipment (Plant, ₹1.25 lakh).
+5. **Sell when a budget is already unlocked.** After a 483, a warning letter, an import alert or a Schedule M notice, money is already being spent on consultants. The response kit (₹2 lakh one-time) leads into Core.
+6. **Remind them about GST input credit.** A GST-registered factory claims back the 18% GST, so the real cost is ₹50,000, not ₹59,000.
+7. **Make it safe to try.** A 3-month paid pilot credited to year 1, cancel anytime, full export of their data, and data hosted in India.
+8. **Peer proof inside the cluster.** One respected factory in Bollaram or Parawada using it is worth more than any feature. Give the first 5 the design-partner deal in exchange for reference calls.
+9. **Let consultants resell it.** A consultant who includes the tool in their remediation fee makes the price part of a cost the factory has already accepted.
+
+**If we must go below ₹30,000, three things have to be true:**
+
+| Price per factory per month | Factories needed for ₹50 Cr a year |
+| --- | --- |
+| ₹50,000 | 833 |
+| ₹30,000 | 1,389 |
+| ₹25,000 | 1,667 |
+| ₹20,000 | 2,083 |
+
+1. **Revenue must come from outside this group.**
+   - The 663 Indian exporters can't reach ₹50 Cr at ₹30k, even if every one bought (₹24 Cr a year).
+   - Example mix: 400 Indian factories at ₹30k (₹1.2 Cr a month) plus 400 foreign factories at $900 (≈ ₹3.0 Cr a month) ≈ **₹50.6 Cr a year**.
+   - So the US push must start by year 2.
+   - Domestic Schedule M plants (~10,500 units) become a second Indian pool.
+2. **Cost to win and serve each factory must fall.**
+   - At ₹25–30k, we can spend at most about 6 months of revenue (₹1.5–1.8 lakh) to win a factory.
+   - That means self-serve onboarding with templates; a visit only for clusters, not for every client; and support handled in a shared channel.
+3. **Customers must grow into bigger plans.**
+   - Factories that land at ₹25–30k must reach ~₹50k within 2–3 years by adding modules.
+   - Target: revenue from existing customers grows at least 20% a year (net revenue retention 120%+).
+   - If it doesn't, a low price only makes a small business.
+
+**Keep India and US prices separate.** India gets "India plans" on an Indian page in rupees. Foreign buyers see USD prices. That way a low Indian price doesn't become what US buyers expect.
+
+**In the calls:** don't pick one price. Quote ₹50k to the first 5 and offer the ramp (₹30k → ₹50k) to the next 5. Record which one closes.
+
 ### How the price per customer grows
 
 - **Land** with Core (or Docs for paper-loyal plants); **expand** to Plant as batch records and equipment launch; add factories in groups.
