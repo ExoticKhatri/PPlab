@@ -157,6 +157,62 @@ The proven path: MasterControl went from quality software to electronic batch re
 
 **Indian export factories** (873 on FDA's register) pay the same USD prices: they are judged by FDA's standards. *Parked:* an India-only price list for domestic-only factories (Docs ₹7,500, Core ₹20,000, Plant ₹50,000) for later.
 
+### Price range for the first group: Indian FDA-registered exporters (16 Dec 2026)
+
+**What they would pay elsewhere for the same job** (₹ per factory per month, ₹84/$):
+
+| Option | ₹ / month | Source |
+| --- | --- | --- |
+| Effivity (Indian, generic ISO QMS, not pharma or Part 11) | ₹2,088 – ₹21,528 | published tiers (TechnologyCounter, undated) |
+| GMPPro (Hyderabad, pharma document control and CAPA), ₹25,000 per user per year | 15 QA users ≈ ₹31,000; 25 ≈ ₹52,000; 50 ≈ ₹1.04 lakh | published (Capterra India, undated) |
+| KOSA AI (Indian GxP SaaS), from ₹6 lakh | ≈ ₹50,000 if that is per year | published (Capterra India, undated; billing period unclear) |
+| Greenlight Guru, from $1,000 | ≈ ₹84,000 | published |
+| SimplerQMS starter, $17,500 a year, up to 15 users | ≈ ₹1.22 lakh | published (simplerqms.com/pricing) |
+| Global eQMS suites (MasterControl class) | ₹1.25 – 5 lakh (₹15–60 lakh a year) | Indian buyer guide (fastauditsoftware.com, undated) |
+| AmpleLogic (Indian, customers Biocon, Cipla, Serum Institute) | not public; G2 users rate cost at the top level; 8-month average setup | G2 / Capterra (undated) |
+
+**What the job costs them in people:**
+
+- A QA manager at an Indian pharma plant earns ₹10–20 lakh a year (≈ ₹83,000 – 1.67 lakh a month) **[confirmed: AmbitionBox, updated Feb 2025]**.
+- A QA or document-control executive costs about ₹25,000 – 45,000 a month **[estimate]**.
+- FDA inspected Indian facilities 256 times in CY2024, against 499 FDA-approved Indian plants **[confirmed: CareEdge report, 2025]**. An exporter should expect an inspection roughly every two years.
+- A 66-40 import alert stops all US shipments from that site.
+
+**The range:**
+
+| | ₹ / month (Core) | Why |
+| --- | --- | --- |
+| **Ceiling** | **₹1,00,000 – 1,20,000** | Close to SimplerQMS (₹1.22 lakh) and the bottom of the global suites. Above this, the buyer compares us with AmpleLogic and MasterControl, expects an enterprise vendor, and wants a long evaluation. |
+| **List price (ask)** | **₹50,000 ($600)** | The same as GMPPro for a 25-person QA team, but ours covers every user in the factory. Less than half of SimplerQMS. Below the monthly cost of one QA manager. Meets the ≥ ₹50,000-per-client goal. |
+| **Floor (first 5 design partners only)** | **₹30,000** | Annual prepaid, price locked for 24 months, in exchange for a case study and reference calls. Still above GMPPro for 15 users and every generic ISO tool. |
+| **Never below** | **₹25,000** | Below this we look like Effivity (a generic ISO tool), and the ₹50 Cr maths stops working (see below). The Docs-only plan sits here. |
+
+**Why not go low to win India:** the whole group is ~630 factories (873 with the big companies).
+
+| Core price | Revenue if all ~630 buy | Factories needed for ₹50 Cr a year |
+| --- | --- | --- |
+| ₹50,000 | ₹38 Cr a year | 833 |
+| ₹25,000 | ₹19 Cr a year | 1,667, more than India has |
+
+India is where we win references, not where we reach ₹50 Cr. A low Indian price would also become the price US buyers hear about.
+
+**How to quote in India:**
+
+- **Show three plans, every time.** Docs ₹25,000, **Core ₹50,000**, Plant ₹1,25,000. The middle plan is the one most buyers pick.
+- **Price per factory, unlimited users.** This is our clearest edge over per-user tools such as GMPPro, where training every floor operator costs more with each user.
+- **Annual prepay = 10 months.** Core is then ₹5 lakh a year. GST at 18% is extra; say so upfront.
+- **Setup fee:** ₹1,25,000 list. Waive it for annual prepay. Indian buyers resist one-time fees more than monthly ones.
+- **Paid pilot:** 3 months for ₹1,50,000, credited to the first year if they continue. A free pilot keeps them on paper.
+- **Trigger offer:** the warning-letter or 483 response kit at ₹2,00,000 one-time. It sells by itself after an inspection and leads into Core.
+
+**What to test in the 10 calls:**
+
+1. Quote ₹50,000 and record the reaction.
+2. Ask what they pay today for QA software, consultants and mock audits.
+3. Ask: "At what monthly price would this be too expensive to consider?" and "At what price would you doubt it is good enough?"
+
+If 3 of 10 accept ₹50,000 or a paid pilot, keep the price. If most name ₹25,000–35,000, take the design-partner floor for the first five and move the main push to US small drug makers at $600.
+
 ### How the price per customer grows
 
 - **Land** with Core (or Docs for paper-loyal plants); **expand** to Plant as batch records and equipment launch; add factories in groups.
