@@ -321,3 +321,42 @@ Prices and our range: [pharma-eqms-product.md §7](pharma-eqms-product.md#price-
 - [AmbitionBox: QA manager pay](https://ambitionbox.com/salaries/pharmaceutical-job-salaries/qa-manager)
 - [CPHI India 2026](https://www.indianpharmapost.com/news/cphi-india-2026-spotlights-indias-pharmaceutical-manufacturing-push-innovation-global-ambitions-22464)
 - [Pharmexcil members directory 2008](https://pharmexcil.com/data/uploads/Pharmexcil_Members_Directory_2008.pdf)
+
+---
+
+## 15. If the market is real, why isn't it crowded? (checked 16 Dec 2026)
+
+**It is not empty. It is served at the top.**
+
+- Two Hyderabad vendors already make real money selling this:
+  - **Caliber Technologies:** ₹83 crore revenue in FY2025, up 29%, ~700 staff;
+  - **AmpleLogic:** ₹55 crore in FY2024-25, 100+ life-science customers such as Serum Institute and Bharat Biotech.
+
+  **[confirmed: The Company Check / RegisterKaro / LeadIQ aggregators, not audited filings]**
+- Globally, MasterControl, Veeva, Qualio and others do the same.
+- So the job is paid for. What is thin is supply aimed at **small, single-factory exporters**.
+
+**Why small factories are under-served:**
+
+1. **The vendors' sales model doesn't pay at this size.** Field sales, demos, an 8-month implementation (AmpleLogic's average on G2) and custom validation cost about as much as a small factory would pay in a year. A 700-person vendor sensibly chases ₹15–60 lakh deals, not ₹5 lakh ones.
+2. **Demand comes in bursts.** Small plants buy after a crisis (an inspection, a 483, a warning letter, an import alert), not on a schedule. In one industry study, over half of the eQMS deals that fell out of vendors' pipelines did so because of "no budget" or "other priorities" **[confirmed: LNS Research via Pharma Manufacturing, 2014; old]**. Vendors prefer predictable big accounts.
+3. **Validation scares small teams.** GMP software has to be validated, and there is no official guidance on doing that simply for small companies **[confirmed: ISPE Pharmaceutical Engineering, Sep 2020]**. Small plants have no one to run it.
+4. **Paper is allowed, and paper is flexible.** No rule requires software. Paper "works" until an inspector finds a problem. Some firms also prefer records that can be quietly changed: 15 of 39 Indian letters cite torn, discarded or backdated records. Software with an audit trail removes that option.
+5. **Global vendors price in dollars and have no one on the ground.** Indian vendors chose top-down enterprise sales.
+
+**What we must do differently (otherwise we fail for the same reasons):**
+
+| Their problem | Our answer |
+| --- | --- |
+| Costly sales | Clusters we can visit cheaply, consultants as referrers, trigger lists, search ads |
+| Long implementation | Templates and a 48-hour go-live; we import their SOP folder |
+| Validation | A ready validation pack in the price |
+| Demand only after a crisis | Be in front of them at the trigger: warning letters, import alerts, 483s, surprise-inspection risk, Schedule M |
+| Paper loyalty | QR-controlled paper on the floor |
+| High price | Per factory, not per user; ₹50k with all users |
+
+**What this check does not prove:**
+
+- The data proves three things: the job is paid for (QA staff, consultants), vendors earn well from bigger plants, and small plants are under-served.
+- It does **not** prove that small exporters will pay ₹50,000 a month for software. "They won't pay enough" is also a possible reason the space is quiet.
+- Only the 10 calls and the first paid pilots can settle that (see the gate in section 13).
