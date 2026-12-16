@@ -5,7 +5,7 @@ import type { IdeaDetail } from "./details";
 
 export const PH_GMP: IdeaDetail = {
   status: "Researching",
-  updated: "2026-12-15",
+  updated: "2026-12-16",
   factsAdded: "2026-12-14",
   summary:
     "Every drug, API, supplement and cosmetic plant must keep GMP quality records: controlled SOPs and forms, deviations and corrective actions (CAPA), change control and training. FDA inspectors cite these failures more than anything else. The wedge is a lightweight electronic quality system (eQMS) for small plants. It passes our three rules on public proof: standalone eQMS products already have hundreds to a thousand paying customers (Qualio, MasterControl, Greenlight Guru); GMP is the same job worldwide; and MasterControl has already grown from quality records into production records and equipment, the bigger product. Qualio reached ~$10M a year with ~250 customers, so ₹50 Cr (≈$6M) needs a few hundred customers, not thousands. The risks: many competitors (cheaper ones are now entering the small end), validation (21 CFR Part 11) work, slow, careful buyers, and small firms that stay on paper on purpose because eQMS costs $12,000–25,000 a year.",
@@ -151,7 +151,8 @@ export const PH_GMP: IdeaDetail = {
     { text: "Deep dive: offer, proof of standalone payment, bigger product, problem, workflow, tools (done 14 Dec 2026).", done: true },
     { text: "Count GMP plants worldwide from public registers: FDA register counted (7,197 drug/API sites, 90% of companies single-factory), EU 7,292, India ~10,500, US supplements ~15,000 (done 15 Dec 2026).", done: true },
     { text: "Product document: modules, edges over competitors, pricing and scaling for India and worldwide (docs/pharma-eqms-product.md, 15 Dec 2026).", done: true },
-    { text: "Collect FDA warning letters and Form 483 data as a public trigger list (plants with quality-system findings).", done: false },
+    { text: "Collect FDA warning letters and Form 483 data as a public trigger list: 242 CGMP letters since 2025 read; FY2025 483 data shows 713 drug sites cited, 44% of citations on rules we cover (16 Dec 2026).", done: true },
+    { text: "Choose the first group: small and mid Indian FDA-registered drug and API exporters, ~630 factories, $600/month (docs/pharma-first-group.md, 16 Dec 2026).", done: true },
     { text: "Get real prices: request quotes or find published prices for Qualio, Scilife, QT9, AmpleLogic.", done: false },
     { text: "10 no-pitch calls with QA heads: what they pay for today, what fails in audits, why paper persists.", done: false },
   ],

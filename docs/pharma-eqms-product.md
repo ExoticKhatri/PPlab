@@ -32,6 +32,8 @@ We build a **ready-to-use quality-records system (eQMS) for small drug, API and 
 
 **Who exactly we sell to [plan, from the data]:** single-factory companies with 20–300 staff and a QA team of 2–10 people, selling into the US or EU. FDA's register shows these are the majority (90% of registered companies have one factory).
 
+**First group (decided 16 Dec 2026, see [pharma-first-group.md](pharma-first-group.md)):** small and mid Indian FDA-registered drug and API exporters (~630 factories: 487 single-site makers plus ~145 small groups), priced in USD at $600/month. Then small US drug makers (823 single-site), then US supplement makers. India first because the "stay on paper" problem is beaten with trust, and trust is built in person.
+
 **First targets, in order [plan]:**
 1. **Factories that just received an FDA warning letter for manufacturing quality (CGMP).** Drug makers got 27 such letters in 2021, 40 in 2022, 79 in 2024, 106 in 2025 and 118 in 2026; supplement makers 18 since 2025 **[proven: FDA warning-letter list, our count, 15 Dec 2026]**. 242 letters since January 2025 = our first lead list: US 119 (18 supplement makers), India 39, China 37, 22 other countries; **76% cite a rule our first product covers** (records 44%, quality-unit procedures 43%, written procedures 33%, investigations 29%) **[proven: our reading of the letters]**.
 2. **Indian factories registered with FDA: 873**, of which 541 are their company's only factory and 559 make APIs; mostly in Telangana (151), Gujarat (163), Maharashtra (100) and Andhra Pradesh (98) **[proven: FDA register, our count]**. Same time zone and language, so they are the fastest route to our first references.

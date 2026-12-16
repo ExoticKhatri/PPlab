@@ -391,4 +391,5 @@ export const CHANGELOG = [
   { date: "2026-12-14", text: "Gate 4 tightened: the wedge itself must work worldwide, not only the later system. Small lenders parked (KYC / RBI wedge is India-only)" },
   { date: "2026-12-14", text: "Pharma GMP chosen: lightweight eQMS for small plants as the wedge, plant quality-and-manufacturing system as degree 1 (deep dive on /ideas/ph-gmp)" },
   { date: "2026-12-15", text: "Pharma GMP eQMS finalised as the idea; foreign-first at $600/month per factory. Step 3 closed; step 4 (know the market: workflows, competitor products and sales, lead lists, outreach) started" },
+  { date: "2026-12-16", text: "First group for pharma eQMS: small and mid Indian FDA-registered drug and API exporters (~630 factories, $600/month); US small drug makers second, US supplement makers third" },
 ];

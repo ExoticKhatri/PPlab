@@ -12,7 +12,7 @@ export interface Step {
   points?: string[];
 }
 
-export const UPDATED = "2026-12-15";
+export const UPDATED = "2026-12-16";
 
 export const STEPS: Step[] = [
   {
@@ -123,6 +123,7 @@ export const MARKET_WORK: Workstream[] = [
     title: "5. Find the people",
     why: "Lists of factories at a trigger moment, and the person to talk to in each.",
     tasks: [
+      { text: "First group chosen (16 Dec): small and mid Indian FDA-registered drug and API exporters, ~630 factories at $600/month; US small drug makers next, then US supplement makers. See docs/pharma-first-group.md.", status: "done", who: "us" },
       { text: "873 Indian factories registered with FDA (541 single-factory, 559 make APIs) from FDA's register.", status: "done", who: "us" },
       { text: "242 factories with CGMP warning letters since Jan 2025: US 119 (18 supplement), India 39, China 37, 22 other countries.", status: "done", who: "us" },
       { text: "FDA inspection results (factories found with problems) and new FDA registrations as further trigger lists.", status: "todo", who: "us" },
@@ -156,6 +157,7 @@ export const DID: string[] = [
   "Rule tightened (14 Dec): the wedge itself must work worldwide. Small lenders parked: its KYC / RBI wedge is India-only.",
   "Pharma GMP chosen (14 Dec): deep dive on a lightweight quality system (eQMS) for small plants: wedge, problem, what they use today, other tools, the 1st-degree product and the revenue math.",
   "Pharma GMP researched in depth (14–15 Dec): second collector run, published competitor prices, factory counts from FDA's register, product document with modules, edges and pricing.",
+  "Chose the first group (16 Dec): small and mid Indian FDA-registered drug and API exporters (~630 factories). FDA FY2025 data: 713 drug sites got a 483, and 44% of their citations are on rules our product covers.",
   "Decided (15 Dec): pharma GMP eQMS is the idea; foreign-first at $600/month per factory (≥ ₹50,000 per client); Indian export factories count as foreign.",
 ];
 

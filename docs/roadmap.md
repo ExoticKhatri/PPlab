@@ -151,6 +151,7 @@ Before designing anything: learn how a factory's quality team works today, how e
 - [ ] Map their channels: Google search ads and SEO pages, review sites (G2, Capterra), webinars, trade shows, consultant partners, content (templates, YouTube). *(research)*
 
 ### 4.5 Find the people
+- [x] **First group chosen (16 Dec):** small and mid Indian FDA-registered drug and API exporters, ~630 factories, $600/month. Scored against US drug makers, US supplement makers, China and EU. See [pharma-first-group.md](pharma-first-group.md). *(research)*
 - [x] 873 Indian factories registered with FDA (541 single-factory, 559 make APIs). *(research)*
 - [x] 242 factories with CGMP warning letters since Jan 2025: US 119 (18 supplement), India 39, China 37, 22 other countries. *(research)*
 - [ ] FDA inspection results and new FDA registrations as further trigger lists. *(research)*
