@@ -1,5 +1,7 @@
 # Pharma eQMS: the first group we build for
 
+Full research on this group: [pharma-target-group.md](pharma-target-group.md).
+
 Decided 16 Dec 2026. Part of roadmap step 4 ("Know the market"). Product: [pharma-eqms-product.md](pharma-eqms-product.md).
 
 ## The answer
