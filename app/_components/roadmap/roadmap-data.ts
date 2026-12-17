@@ -12,7 +12,7 @@ export interface Step {
   points?: string[];
 }
 
-export const UPDATED = "2026-12-16";
+export const UPDATED = "2026-12-17";
 
 export const STEPS: Step[] = [
   {
@@ -138,7 +138,10 @@ export const MARKET_WORK: Workstream[] = [
     tasks: [
       { text: "Call script: 6 no-pitch questions (in docs/pharma-eqms-product.md).", status: "done", who: "us" },
       { text: "Free inspection-readiness report as the reason to talk (give first).", status: "todo", who: "us" },
-      { text: "Messages for LinkedIn, email and phone, opened with a fact about their factory (their letter, their FDA registration).", status: "todo", who: "us" },
+      { text: "Messages for LinkedIn, email, phone and WhatsApp plus the call guide (docs/outreach/messages.md, 17 Dec).", status: "done", who: "us" },
+      { text: "Give-first brief: what FDA found at Indian plants 2025–26 (docs/outreach/fda-india-brief.md, 17 Dec).", status: "done", who: "us" },
+      { text: "First 50 leads ranked: Hyderabad belt 34 + Vizag 16, all single-site, 47 API makers, 6 with FDA action; named FDA contact for each (private, raw/first-50.csv, 17 Dec).", status: "done", who: "us" },
+      { text: "Set up LinkedIn headline, own-domain email (SPF/DKIM), start 20 invites a day.", status: "todo", who: "you" },
       { text: "10 calls: Indian export factories first, then recent warning-letter recipients abroad.", status: "todo", who: "you" },
       { text: "Score the calls against the gate; decide go, change or stop.", status: "todo", who: "both" },
     ],
