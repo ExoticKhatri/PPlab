@@ -52,12 +52,22 @@ export const STEPS: Step[] = [
   },
   {
     id: "market",
-    title: "Know the market: how they work, how competitors build and sell, who to reach",
-    status: "current",
-    summary: "Before designing anything: learn how a factory's quality team works today, how existing products work and how they are sold, build the lists of people to reach, and talk to them. Ends with a pass/fail gate.",
+    title: "Know the market: who to sell to, at what price, how to reach them",
+    status: "done",
+    summary: "Done 17 Dec 2026. First group chosen (663 small Indian FDA-registered drug and API exporters), price set (ask ₹50,000 a month; ₹30,000 on a 3-year ramp as fallback), people and fears mapped, outreach kit and first 50 leads ready. Unfinished tasks (advisor, competitor trials, calls) continue in step 5.",
     points: [
-      "Main obstacle to beat: factories stay on paper until something forces them to change.",
-      "Gate to the next step: 6 of 10 calls describe the pain in their own words, 3 would pay $600/month or take a paid pilot, and 1 consultant agrees to refer.",
+      "Demand is proven: Indian vendors Caliber (~₹83 Cr) and AmpleLogic (~₹55 Cr) already sell this to bigger plants; small plants are under-served because the vendors' sales model doesn't pay at their size.",
+      "Open question moved to step 5: will small exporters pay ₹50,000? Answered by selling, not by more research.",
+    ],
+  },
+  {
+    id: "build",
+    title: "Build and sell together",
+    status: "current",
+    summary: "From 17 Dec 2026: build version 1 (Docs: document control, controlled paper copies with QR, training, audit trail and e-signatures) in 6 weeks, while selling to QA heads and learning from the people who will use it. Design: docs/pharma-eqms-design.md.",
+    points: [
+      "Buyers (QA head, MD) decide which problem we solve first and what they pay; users (QA executives, IPQA, operators) decide how the screens work; regulations decide what must be true.",
+      "Target by the time Core (₹50k) is ready, around week 14: 3 factories in a paid pilot and 1 consultant referring.",
     ],
   },
 ];
@@ -75,7 +85,75 @@ export interface Workstream {
   tasks: Task[];
 }
 
-// Step 4 work, in the order it should start. "us" = research Claude can do; "you" = needs a person.
+// Step 5 work: build and sell in parallel. "us" = Claude can do it; "you" = needs a person.
+export const BUILD_WORK: Workstream[] = [
+  {
+    id: "design",
+    title: "1. Product design",
+    why: "Every feature traced to evidence: FDA findings, regulations, what buyers and users told us.",
+    tasks: [
+      { text: "Design doc: evidence → requirements, roles, Part 11 rules, v1/v2 scope, workflows, screens, tech, validation pack, 6-week plan (docs/pharma-eqms-design.md, 17 Dec).", status: "done", who: "us" },
+      { text: "Competitor trials: SimplerQMS, QT9, Scilife; record SOP, training, printing and audit-trail flows into the design doc.", status: "todo", who: "you" },
+      { text: "Screen sketches for version 1 (Today, Documents, Sign, Issue copies, Reconcile, QR check, My training).", status: "todo", who: "us" },
+    ],
+  },
+  {
+    id: "build-v1",
+    title: "2. Build version 1 (Docs, ₹25k): 6 weeks",
+    why: "The smallest thing a plant can pay for, with our edge (controlled paper copies) inside.",
+    tasks: [
+      { text: "Week 1: new repo, login, companies, sites, roles, database audit trail, e-signature service.", status: "todo", who: "us" },
+      { text: "Week 2: document control (versions, review, approve, effective, superseded).", status: "todo", who: "us" },
+      { text: "Week 3: controlled copies: issue, PDF with QR, public check page, reconciliation.", status: "todo", who: "us" },
+      { text: "Week 4: training matrix, auto-assign, read and sign, Hindi floor screens. Demo ready.", status: "todo", who: "us" },
+      { text: "Week 5: import, audit pack, export, backups.", status: "todo", who: "us" },
+      { text: "Week 6: validation pack v1 from our tests; first design partner onboarded.", status: "todo", who: "both" },
+    ],
+  },
+  {
+    id: "users",
+    title: "3. Learn from the people who will use it",
+    why: "QA executives, IPQA and operators decide whether it gets used; they are not the buyers, so we recruit them separately.",
+    tasks: [
+      { text: "Recruit a user panel of 8–12 QA executives and IPQA people on LinkedIn (₹500–1,000 voucher per 30-minute session).", status: "todo", who: "you" },
+      { text: "3 workflow interviews in week 1 (document cell, IPQA): forms, logbooks, numbering, approvals.", status: "todo", who: "both" },
+      { text: "Weekly screen tests on the prototype; operator test on phones in week 5.", status: "todo", who: "both" },
+    ],
+  },
+  {
+    id: "buyers",
+    title: "4. Sell to the buyers",
+    why: "QA heads and MDs decide what is worth paying for and how much; from week 4 the ask is a paid pilot.",
+    tasks: [
+      { text: "Outreach kit and first 50 leads (done in step 4).", status: "done", who: "us" },
+      { text: "LinkedIn profile, own-domain email, 20 invites a day; calls with QA heads.", status: "todo", who: "you" },
+      { text: "Show the demo from week 4; offer paid pilots (₹1.5 lakh for 3 months, credited to year 1).", status: "todo", who: "you" },
+      { text: "Board phone numbers for the first 50 from Google Maps; 20-question readiness check; contact tracker.", status: "todo", who: "us" },
+      { text: "GMP consultants list (partners who refer at the trigger moment).", status: "todo", who: "us" },
+    ],
+  },
+  {
+    id: "partners",
+    title: "5. Design-partner plants",
+    why: "2–3 plants using it daily: users give feedback, the QA head and MD judge value every month.",
+    tasks: [
+      { text: "Sign 2–3 design partners (₹30k design-partner price, 24-month lock, case study and references).", status: "todo", who: "you" },
+      { text: "In-app feedback button, usage per role, monthly readiness report to the MD.", status: "todo", who: "us" },
+      { text: "Weekly 30-minute user call; monthly buyer review: is this worth ₹50k?", status: "todo", who: "both" },
+    ],
+  },
+  {
+    id: "advisor",
+    title: "6. GMP quality advisor",
+    why: "An ex-QA head checks compliance, opens doors and makes us credible.",
+    tasks: [
+      { text: "Find an ex-QA head with FDA inspection experience (Hyderabad ideal); agree a small fee or equity.", status: "todo", who: "you" },
+      { text: "Advisor reviews the design doc and the validation pack (week 5).", status: "todo", who: "both" },
+    ],
+  },
+];
+
+// Step 4 work (done), in the order it started. "us" = research Claude can do; "you" = needs a person.
 export const MARKET_WORK: Workstream[] = [
   {
     id: "advisor",
@@ -160,6 +238,7 @@ export const DID: string[] = [
   "Rule tightened (14 Dec): the wedge itself must work worldwide. Small lenders parked: its KYC / RBI wedge is India-only.",
   "Pharma GMP chosen (14 Dec): deep dive on a lightweight quality system (eQMS) for small plants: wedge, problem, what they use today, other tools, the 1st-degree product and the revenue math.",
   "Pharma GMP researched in depth (14–15 Dec): second collector run, published competitor prices, factory counts from FDA's register, product document with modules, edges and pricing.",
+  "Moved to step 5 (17 Dec): build version 1 and sell in parallel; design doc written; people and fears mapped; outreach kit and first 50 leads ready.",
   "Chose the first group (16 Dec): small and mid Indian FDA-registered drug and API exporters (~630 factories). FDA FY2025 data: 713 drug sites got a 483, and 44% of their citations are on rules our product covers.",
   "Decided (15 Dec): pharma GMP eQMS is the idea; foreign-first at $600/month per factory (≥ ₹50,000 per client); Indian export factories count as foreign.",
 ];

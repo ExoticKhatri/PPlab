@@ -1,14 +1,15 @@
 # Roadmap: from goal to first customers
 
-Where the search for our business stands, what we have learned, and what comes next. Written 26 Nov 2026, updated 15 Dec 2026. The detailed method lives in [product-degrees.md](product-degrees.md) (the selection guide and change log); this file is the map.
+Where the search for our business stands, what we have learned, and what comes next. Written 26 Nov 2026, updated 17 Dec 2026. The detailed method lives in [product-degrees.md](product-degrees.md) (the selection guide and change log); this file is the map.
 
 ```text
 Step 1  Goal and rules ............................ done
 Step 2  Strategy: paid-for, worldwide wedge → degree 1  done
 Step 3  Pick the industry and the wedge ........... done (15 Dec): pharma GMP eQMS
-Step 4  Know the market: how they work, how
-        competitors build and sell, who to reach .. IN PROGRESS
-Step 5+ Not known yet: written once step 4's gate is passed
+Step 4  Know the market: who to sell to, price,
+        how to reach them ......................... done (17 Dec)
+Step 5  Build and sell together ................... IN PROGRESS (from 17 Dec)
+Step 6+ Not known yet
 ```
 
 Also shown in pplab's Roadmap tab (`app/_components/roadmap/roadmap-data.ts`); update both together.
@@ -123,7 +124,16 @@ The first four are gates (must pass); the last two make the test fast:
 
 Pharma GMP and freight forwarders pass the four gates on our earlier research; both need a deep dive. Every India-compliance wedge fails gate 4.
 
-## Step 4. Know the market (in progress, from 15 Dec 2026)
+## Step 4. Know the market (done, 15–17 Dec 2026)
+
+**Outcome:**
+
+- First group: 663 small Indian FDA-registered drug and API exporters ([pharma-first-group.md](pharma-first-group.md), [pharma-target-group.md](pharma-target-group.md)).
+- Price: ask ₹50,000 a month; fallback ₹30,000 on a 3-year ramp.
+- People and fears mapped ([pharma-persona.md](pharma-persona.md)).
+- Outreach kit and first 50 leads ready ([outreach/](outreach/)).
+- Demand is proven (Caliber ~₹83 Cr, AmpleLogic ~₹55 Cr), so we stop validating and build. The ₹50k question is answered by selling.
+- Unfinished tasks below (advisor, trials, calls) continue in step 5.
 
 Before designing anything: learn how a factory's quality team works today, how existing products work and how they are sold, build the lists of people to reach, and talk to them. The main obstacle to beat: factories stay on paper until something forces them to change.
 
@@ -173,3 +183,49 @@ Contact details stay in `analyses/pharma-leads/raw/` (not committed).
 - 1 GMP consultant agrees to refer clients.
 
 If most say "paper works fine" or nobody pays more than ~$100/month: change the offer or stop.
+
+---
+
+## Step 5. Build and sell together (in progress, from 17 Dec 2026)
+
+Build version 1 in 6 weeks while selling to QA heads and learning from the people who will use it.
+
+- **Design:** [pharma-eqms-design.md](pharma-eqms-design.md).
+- **Version 1 ("Docs", ₹25k):** document control, controlled paper copies with QR and reconciliation, training, audit trail and Part 11 e-signatures, import, audit pack.
+- **Version 2 ("Core", ₹50k, target week 14):** deviations and CAPA, change control, readiness score, monthly report to the MD.
+
+**Who tells us what:**
+
+- Regulations decide what must be true.
+- Buyers (QA head, MD) decide which problem we solve first and what they pay.
+- Users (QA executives, IPQA, operators) decide how the screens work.
+
+### 5.1 Product design
+- [x] Design doc (17 Dec). *(research)*
+- [ ] Competitor trials: SimplerQMS, QT9, Scilife. *(you)*
+- [ ] Screen sketches for version 1. *(research)*
+
+### 5.2 Build version 1 (6 weeks)
+- [ ] Week 1: repo, login, roles, database audit trail, e-signatures.
+- [ ] Week 2: document control.
+- [ ] Week 3: controlled copies with QR and reconciliation.
+- [ ] Week 4: training, Hindi floor screens. **Demo ready.**
+- [ ] Week 5: import, audit pack, export, backups.
+- [ ] Week 6: validation pack v1; first design partner onboarded.
+
+### 5.3 Learn from users
+- [ ] User panel: 8–12 QA executives and IPQA people (₹500–1,000 voucher per session). *(you)*
+- [ ] Workflow interviews in week 1; weekly screen tests; operator phone test in week 5. *(together)*
+
+### 5.4 Sell to buyers
+- [ ] LinkedIn, own-domain email, 20 invites a day; calls with QA heads. *(you)*
+- [ ] Demo from week 4; paid pilots (₹1.5 lakh for 3 months, credited to year 1). *(you)*
+- [ ] Board numbers for the first 50, 20-question readiness check, tracker, consultant list. *(research)*
+
+### 5.5 Design-partner plants
+- [ ] 2–3 plants at the design-partner price; feedback button, usage per role, monthly MD report; weekly user call, monthly buyer review. *(together)*
+
+### 5.6 Advisor
+- [ ] Ex-QA head with FDA experience; reviews design and validation pack. *(you)*
+
+**Target by week 14:** 3 factories in a paid pilot, 1 consultant referring, version 2 (Core) live.

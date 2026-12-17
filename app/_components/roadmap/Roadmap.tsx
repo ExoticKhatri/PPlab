@@ -2,7 +2,8 @@
 
 import type { ReactNode } from "react";
 import type { IdeaStatus, Step, Task } from "./roadmap-data";
-import { CHOOSER, CHOOSER_TESTS, DID, GATE_COUNT, IDEA_STATUS, LADDER, LESSONS, MARKET_WORK, STEPS, UPDATED } from "./roadmap-data";
+import { BUILD_WORK, CHOOSER, CHOOSER_TESTS, DID, GATE_COUNT, IDEA_STATUS, LADDER, LESSONS, MARKET_WORK, STEPS, UPDATED } from "./roadmap-data";
+import type { Workstream } from "./roadmap-data";
 
 const STATUS_TONE: Record<IdeaStatus["status"], string> = {
   chosen: "border-emerald-300/60 bg-emerald-300/20 text-emerald-100",
@@ -70,11 +71,11 @@ const TASK_TONE: Record<Task["status"], string> = {
 const TASK_MARK: Record<Task["status"], string> = { done: "✓", doing: "…", todo: "" };
 const WHO: Record<Task["who"], string> = { us: "research", you: "you", both: "together" };
 
-// Step 4: the workstreams of the step we're on.
-function MarketStepDetail() {
+// Workstream cards with task checkboxes.
+function WorkGrid({ work }: { work: Workstream[] }) {
   return (
     <div className="mt-5 grid gap-4 lg:grid-cols-2">
-      {MARKET_WORK.map((w) => (
+      {work.map((w) => (
         <Card key={w.id} title={w.title}>
           <p className="text-xs leading-relaxed text-white/50">{w.why}</p>
           <ul className="mt-3 space-y-2">
@@ -94,6 +95,21 @@ function MarketStepDetail() {
       ))}
     </div>
   );
+}
+
+// Step 4 (done): folded away by default.
+function MarketStepDetail() {
+  return (
+    <details className="group mt-4">
+      <summary className="cursor-pointer text-xs text-emerald-300/80 hover:text-emerald-200">What we did: research, leads and outreach kit</summary>
+      <WorkGrid work={MARKET_WORK} />
+    </details>
+  );
+}
+
+// Step 5 (current): build and sell together.
+function BuildStepDetail() {
+  return <WorkGrid work={BUILD_WORK} />;
 }
 
 // Step 3 (done): how we picked the idea. Folded away by default.
@@ -207,6 +223,7 @@ export default function Roadmap() {
               )}
               {s.id === "wedge" && <WedgeStepDetail />}
               {s.id === "market" && <MarketStepDetail />}
+              {s.id === "build" && <BuildStepDetail />}
             </li>
           ))}
 
