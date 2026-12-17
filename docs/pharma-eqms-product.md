@@ -257,6 +257,8 @@ If 3 of 10 accept ₹50,000 or a paid pilot, keep the price. If most name ₹25,
 
 **In the calls:** don't pick one price. Quote ₹50k to the first 5 and offer the ramp (₹30k → ₹50k) to the next 5. Record which one closes.
 
+**Decided (17 Dec 2026):** ask ₹50,000. If they refuse, offer ₹30,000 on a 3-year contract that reaches ₹50,000 in year 3. **Parked, decide later:** grow the price through add-ons instead of a fixed ramp. Factories start at ₹30k and reach ₹50k+ by switching on modules they want (batch records, equipment, the readiness service).
+
 ### How the price per customer grows
 
 - **Land** with Core (or Docs for paper-loyal plants); **expand** to Plant as batch records and equipment launch; add factories in groups.
