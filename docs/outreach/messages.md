@@ -1,6 +1,6 @@
 # Outreach messages: Indian export plants (first 50)
 
-Leads are in `analyses/pharma-leads/raw/first-50.csv` (private, not committed). The brief to offer is [fda-india-brief.md](fda-india-brief.md).
+Leads are in `analyses/pharma-leads/raw/first-50.csv` (private, not committed). The brief to offer is [fda-india-brief.md](fda-india-brief.md). For who these people are and the fear-based versions of these messages, see [pharma-persona.md](../pharma-persona.md).
 
 ## Rules
 
