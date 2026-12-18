@@ -191,6 +191,7 @@ If most say "paper works fine" or nobody pays more than ~$100/month: change the 
 Build version 1 in 6 weeks while selling to QA heads and learning from the people who will use it.
 
 - **Design:** [pharma-eqms-design.md](pharma-eqms-design.md).
+- **Build repo (from 18 Dec):** the product is named **SureBatch** and is built in a separate monorepo (`C:\mislenious\medbay\surebatch`). Its `docs/` folder (product, customers, glossary, requirements, compliance, architecture, build plan, decisions) is now the source of truth for building; pplab keeps research and sales.
 - **Version 1 ("Docs", ₹25k):** document control, controlled paper copies with QR and reconciliation, training, audit trail and Part 11 e-signatures, import, audit pack.
 - **Version 2 ("Core", ₹50k, target week 14):** deviations and CAPA, change control, readiness score, monthly report to the MD.
 
