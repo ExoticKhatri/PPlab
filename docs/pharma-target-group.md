@@ -233,6 +233,8 @@ Prices and our range: [pharma-eqms-product.md §7](pharma-eqms-product.md#price-
 
 ## 10. How to reach them
 
+Every path from paper to an eQMS, ranked with proof (31 Dec 2026): [pharma-conversion-paths.md](pharma-conversion-paths.md).
+
 1. **Named list in hand.**
    - 663 factories, each with a named contact and email from FDA's register (kept in `analyses/pharma-leads/raw/`, never committed);
    - 640 use a company domain;
