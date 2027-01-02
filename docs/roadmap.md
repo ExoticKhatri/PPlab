@@ -201,6 +201,41 @@ Build version 1 in 6 weeks while selling to QA heads and learning from the peopl
 - Buyers (QA head, MD) decide which problem we solve first and what they pay.
 - Users (QA executives, IPQA, operators) decide how the screens work.
 
+### 5.0 Start here: demo first (from 2 Jan 2027)
+
+**The question:** find a factory before building (right direction, hard to start), or build first and then pitch (easy to start, may be the wrong product)?
+
+**The answer: neither. Build a small clickable demo, show it to QA people, and build only what they confirm.**
+
+- A factory does not have to trust an idea. It can see one.
+- A wrong demo costs days. A wrong product costs months.
+- QA staff are easier to reach than factory owners, and they know the daily problems. Start with them; they lead to the factory.
+
+**The demo:** one story with invented data. An SOP changes → numbered QR copies are issued → an old copy is scanned and shows SUPERSEDED → the missing copy is found. No real login, database or settings.
+
+| By | Build | People | Move on when |
+| --- | --- | --- | --- |
+| **16 Jan** | Clickable demo of the one story | Talk to 3 QA / IPQA people about how they work, before showing anything | Demo works on a phone and a laptop |
+| **30 Jan** | Fix the demo after each talk | 10 QA people in total have talked to us and seen it | 6 of 10 describe the lost or outdated copy problem before we mention it |
+| **13 Feb** | Build the real version of the confirmed flow | Ask the interested ones for a small trial: one department, 30 days, beside their paper | 1 factory agrees to a start date |
+| **After** | Rest of version 1, in the order the factory needs it | Weekly call with that factory; then the paid pilot | They ask to keep it |
+
+**If a check fails:**
+
+- Fewer than 10 talks by 30 Jan: the problem is outreach. Change the channel (consultants, ex-QA advisor, paid sessions). Do not go back to building.
+- Talks happen but the problem is not there: ask what hurts more, and change the demo.
+- They like it but no factory will try it: find out who said no and why before building more.
+
+**Safe to build meanwhile,** because the rules require it whoever the customer is: login and roles, audit trail, e-signatures, document versions. **Wait for feedback on:** approval steps, copy issue and return, floor screens, training, reports. **Pause:** more work on themes, notifications, loading and error screens.
+
+- [ ] Clickable demo. *(together)*
+- [ ] Message QA / IPQA people on LinkedIn: ask for 20 minutes to learn, offer the ₹500–1,000 voucher. *(you)*
+- [ ] 10 talks, each written down the same day. *(you)*
+- [ ] Ex-QA advisor. *(you)*
+- [ ] One factory trial agreed. *(you)*
+
+The six-week plan in 5.2 starts after the 30 Jan check; its weeks are an order of work, not dates.
+
 ### 5.1 Product design
 - [x] Design doc (17 Dec). *(research)*
 - [ ] Competitor trials: SimplerQMS, QT9, Scilife. *(you)*

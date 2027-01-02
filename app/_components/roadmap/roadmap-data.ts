@@ -12,7 +12,7 @@ export interface Step {
   points?: string[];
 }
 
-export const UPDATED = "2026-12-17";
+export const UPDATED = "2027-01-02";
 
 export const STEPS: Step[] = [
   {
@@ -66,6 +66,7 @@ export const STEPS: Step[] = [
     status: "current",
     summary: "From 17 Dec 2026: build version 1 (Docs: document control, controlled paper copies with QR, training, audit trail and e-signatures) in 6 weeks, while selling to QA heads and learning from the people who will use it. Design: docs/pharma-eqms-design.md.",
     points: [
+      "Now (2 Jan 2027): demo first. Show QA people a small clickable demo, then build only what they confirm. Checks on 16 Jan, 30 Jan and 13 Feb.",
       "Buyers (QA head, MD) decide which problem we solve first and what they pay; users (QA executives, IPQA, operators) decide how the screens work; regulations decide what must be true.",
       "Target by the time Core (₹50k) is ready, around week 14: 3 factories in a paid pilot and 1 consultant referring.",
     ],
@@ -87,6 +88,19 @@ export interface Workstream {
 
 // Step 5 work: build and sell in parallel. "us" = Claude can do it; "you" = needs a person.
 export const BUILD_WORK: Workstream[] = [
+  {
+    id: "demo-first",
+    title: "Start here: demo first (from 2 Jan 2027)",
+    why: "Finding a factory with nothing to show is too hard; building everything first may build the wrong thing. A small demo costs days and gives people something to react to.",
+    tasks: [
+      { text: "By 16 Jan: clickable demo with invented data. SOP changes → QR copies issued → old copy scanned shows SUPERSEDED → missing copy found.", status: "todo", who: "both" },
+      { text: "By 16 Jan: talk to 3 QA or IPQA people about how they work, before showing anything.", status: "todo", who: "you" },
+      { text: "By 30 Jan: 10 QA people talked to and shown the demo. Check: 6 of 10 describe the lost or outdated copy problem before we mention it.", status: "todo", who: "you" },
+      { text: "By 13 Feb: one factory agrees to a small trial: one department, 30 days, beside their paper.", status: "todo", who: "you" },
+      { text: "Meanwhile build only what the rules require anyway: login and roles, audit trail, e-signatures, document versions. Pause themes, notifications and error screens.", status: "todo", who: "us" },
+      { text: "Fewer than 10 talks by 30 Jan: change the outreach channel; don't go back to building.", status: "todo", who: "both" },
+    ],
+  },
   {
     id: "design",
     title: "1. Product design",
